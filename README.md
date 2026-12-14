@@ -13,7 +13,7 @@ The app links to the two privacy policy addresses, so they must not change.
 
 ## Home page
 
-Both home pages use `_layouts/home.html` with `assets/home.css`. All their texts are in `_data/home.yml`, one block per language (`cs`, `en`), so a text change or a new language never touches the layout. Pictures are in `assets/home/`: app screenshots from the app's screen gallery (branch `ui-screens-main` of the app repository) at 412 × 915 px, and food photos generated with Recraft. The privacy pages and the 404 page use `_layouts/default.html`; both layouts share `_includes/head.html` and `_includes/footer.html`.
+Both home pages use `_layouts/home.html` with `assets/home.css`. All their texts are in `_data/home.yml`, one block per language (`cs`, `en`), so a text change or a new language never touches the layout. Pictures are in `assets/home/`: food photos generated with Recraft, and app screenshots per language in `assets/home/cs/` and `assets/home/en/` (Home light and dark, Add meal, photo check). The screenshots come from the app's web export (`EXPO_PUBLIC_DEBUG_MENU=1 npx expo export --platform web`) in the page's language, with the debug menu's Mock meals, Font size 1.3× (like a typical phone setting) and test profile Tomáš, and the food photo picked from the gallery; a phone status bar is then drawn on top, so each is 412 × 947 px. The privacy pages and the 404 page use `_layouts/default.html`; both layouts share `_includes/head.html` and `_includes/footer.html`.
 
 The font is Literata, the app's font, served from `assets/fonts/` (SIL Open Font License, `assets/fonts/OFL.txt`), so the site loads nothing from other servers. The site follows the phone's or computer's light or dark mode.
 

@@ -16,8 +16,8 @@ cs:
   how_link: Jak to funguje
   checks: [Bez reklam, Bez účtu, Data jen v telefonu]
   chip_today: Dnes
-  chip_today_num: 1 245
-  chip_today_of: z 2 100 kcal
+  chip_today_num: 1 855
+  chip_today_of: kcal zbývá
   chip_meal: Svíčková, 450 g
   chip_meal_note: poznáno z fotky
   chip_kcal: 878 kcal
@@ -30,10 +30,9 @@ cs:
   how_eyebrow: Jak to funguje
   how_h2: Tři kroky, žádné vážení
   how_lead: Zapsat oběd trvá kratší dobu, než ho dojíst.
-  camera_hint: Vyfoťte celé jídlo shora
   steps:
-    - [Vyfoťte, Jedna fotka talíře. Nebo jídlo řekněte nahlas či naskenujte kód., camera.webp, "Fotoaparát v Misce"]
-    - [Zkontrolujte, Miska navrhne jídla a porce. Opravíte jedním klepnutím., photo-review.webp, "Kontrola jídla z fotky"]
+    - [Vyfoťte, Jedna fotka talíře. Nebo jídlo řekněte nahlas či naskenujte kód., add.webp, "Přidat jídlo: fotka, hlas nebo čárový kód"]
+    - [Zkontrolujte, Miska navrhne jídla a porce. Opravíte jedním klepnutím., review.webp, "Kontrola jídla z fotky"]
     - [Mějte přehled, "Denní cíl, bílkoviny, tuky a sacharidy na jednom místě.", home.webp, "Přehled dne"]
   food_eyebrow: Česká kuchyně
   food_h2: Ví, co je svíčková
@@ -73,9 +72,9 @@ en:
   how_link: How it works
   checks: [No ads, No account, Data stays on your phone]
   chip_today: Today
-  chip_today_num: "1,245"
-  chip_today_of: of 2,100 kcal
-  chip_meal: Beef in cream sauce, 450 g
+  chip_today_num: "1,855"
+  chip_today_of: kcal left
+  chip_meal: Svíčková, 450 g
   chip_meal_note: recognised from a photo
   chip_kcal: 878 kcal
   phone_alt: "Miska: checking a meal from a photo"
@@ -87,10 +86,9 @@ en:
   how_eyebrow: How it works
   how_h2: Three steps, no scales
   how_lead: Logging lunch takes less time than eating it.
-  camera_hint: Take the whole meal from above
   steps:
-    - [Snap, One photo of your plate. Or say the meal aloud or scan a barcode., camera.webp, "The Miska camera"]
-    - [Check, Miska suggests the dishes and portions. One tap fixes a mistake., photo-review.webp, "Checking a meal from a photo"]
+    - [Snap, One photo of your plate. Or say the meal aloud or scan a barcode., add.webp, "Add meal: photo, voice or barcode"]
+    - [Check, Miska suggests the dishes and portions. One tap fixes a mistake., review.webp, "Checking a meal from a photo"]
     - [Stay on track, "Your daily target, protein, fat and carbohydrates in one place.", home.webp, "The day at a glance"]
   food_eyebrow: Real food
   food_h2: Knows dishes, not just ingredients

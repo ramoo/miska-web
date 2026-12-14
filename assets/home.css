@@ -63,7 +63,7 @@
 .c2 .ring { display: flex; align-items: center; gap: 12px; margin-top: 8px; font-size: 14px; }
 .c2 .ring svg { width: 54px; height: 54px; transform: rotate(-90deg); }
 .c2 .ring circle { fill: none; stroke: var(--mint); stroke-width: 14; }
-.c2 .ring .arc { stroke: #177733; stroke-linecap: round; stroke-dasharray: 59 100; }
+.c2 .ring .arc { stroke: #177733; stroke-linecap: round; stroke-dasharray: 33 100; }
 .c2 .ring strong { display: block; font-size: 22px; color: var(--ink); font-weight: 600; line-height: 1.1; }
 
 /* Four strengths */
@@ -87,9 +87,6 @@
 .home .steps h3 { margin: 0 0 8px; font-size: 26px; }
 .steps p { color: var(--muted); font-size: 17px; line-height: 1.5; min-height: 3em; margin-bottom: 30px; }
 .steps .phone { width: 270px; margin: 0 auto; }
-.cam .hint { position: absolute; top: 11%; left: 50%; transform: translateX(-50%); white-space: nowrap; background: rgba(20, 30, 22, .72); color: #fff; font-size: 12px; padding: 6px 12px; border-radius: 999px; }
-.cam .frame { position: absolute; inset: 22% 14% 40%; border: 3px solid rgba(255, 255, 255, .9); border-radius: 22px; }
-.cam .shut { position: absolute; left: 50%; bottom: 26%; transform: translateX(-50%); width: 62px; height: 62px; border-radius: 50%; border: 5px solid #fff; background: rgba(255, 255, 255, .35); }
 
 /* Food */
 .food { display: grid; grid-template-columns: 1fr 1.3fr; gap: 60px; align-items: center; margin-top: 130px; }
@@ -138,11 +135,11 @@
   .hgrid { grid-template-columns: 1fr; padding: 10px 0 50px; gap: 10px; }
   .home h1 { font-size: 44px; }
   .home .lead { font-size: 18px; }
-  .art { height: 500px; }
+  .art { height: 540px; }
   .art .photo { width: 88%; height: 380px; top: 0; border-radius: 30px; }
-  .art .phone { width: 190px; right: 0; top: 70px; }
+  .art .phone { width: 190px; right: 0; top: 40px; }
   .c2 { display: none; }
-  .c1 { left: 0; bottom: 10px; }
+  .c1 { left: 0; bottom: 40px; }
   .trust { grid-template-columns: 1fr 1fr; margin-top: 0; }
   .trust > div { flex-direction: column; align-items: flex-start; padding: 16px; }
   .sec-h { margin: 80px auto 36px; }
@@ -160,6 +157,10 @@
   .bar .pill { display: none; }
 }
 @media (max-width: 420px) {
-  .c1 .k { font-size: 20px; }
-  .chip b { font-size: 15px; }
+  .c1 { gap: 10px; padding: 10px 14px; font-size: 13px; }
+  .c1 .ok { width: 30px; height: 30px; }
+  .c1 .ok svg { width: 18px; height: 18px; }
+  .c1 .k { font-size: 19px; white-space: nowrap; }
+  .chip b { font-size: 14px; white-space: nowrap; }
+  .art .phone { width: 180px; }
 }
