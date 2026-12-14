@@ -57,7 +57,11 @@ When the app does not know a scanned product, you can photograph its nutrition t
 
 ### Barcode scanning
 
-When you scan the barcode of a packaged food, the app sends **only the code** directly to **Open Food Facts** (a non-profit association in France), which returns the product's nutrition values. Like any website, Open Food Facts sees your phone's IP address. Products you have already scanned are looked up on the phone first.
+When you scan the barcode of a packaged food, the app sends **only the code** directly to **Open Food Facts** (a non-profit association in France), which returns the product's nutrition values. Like any website, Open Food Facts sees your phone's IP address. Products you have already scanned, and the products of the product packs on your phone (below), are looked up on the phone first, so their codes are not sent at all.
+
+### Product packs
+
+So that packaged products are found in the search and by barcode quickly and without a connection, the app downloads a **product pack** of your country (the packaged products of Open Food Facts sold there) from our server (Supabase, EU) when it first starts, and then looks for the pack's weekly update. In **Settings → Data and privacy → Product packs** you can add or remove countries, and after a day in another country the app may offer you that country's pack. A download sends nothing about you: everyone gets the same public files. Like any web server, our server sees your phone's IP address and which country's pack is downloaded, and keeps them only in its technical logs for a short time. Which country is your home is worked out on the phone (from the SIM, the time zone and the phone's region) and is not sent.
 
 ### Premium subscription
 
@@ -99,6 +103,7 @@ This website (miska.ramoo.cz) uses no cookies, no analytics and no fonts or scri
 - Records of analyses and the anonymous user ID: until you use **Delete my data**, or until 12 months pass without you using the app, when we delete them automatically, including the record at RevenueCat.
 - The count of free photos used on your phone (stored only as the keyed hash of the device identifier): 12 months after the last photo, also after Delete my data, so deleting your data does not renew the free photos.
 - Crash reports: at most 90 days in Sentry.
+- Downloads of product packs: only in the server's technical logs, for a short time.
 - Problem reports: until 180 days after we close them (fixed, not a bug or already known), or until you use **Delete my data**; a screenshot is deleted as soon as its report is closed. The daily count of reports: 7 days.
 - Counts of searches that found nothing: 12 months; they are linked to no one, so Delete my data cannot find them. The daily count of sends: 7 days.
 - Emails to support: until the matter is settled, at most 2 years.
