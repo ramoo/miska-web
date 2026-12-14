@@ -57,7 +57,11 @@ Když aplikace naskenovaný výrobek nezná, můžete vyfotit jeho tabulku nutri
 
 ### Skenování čárových kódů
 
-Když naskenujete čárový kód balené potraviny, aplikace pošle **jen kód** přímo službě **Open Food Facts** (nezisková organizace ve Francii), která vrátí nutriční hodnoty výrobku. Jako každý web vidí Open Food Facts IP adresu vašeho telefonu. Výrobky, které jste už naskenovali, se nejdřív hledají přímo v telefonu.
+Když naskenujete čárový kód balené potraviny, aplikace pošle **jen kód** přímo službě **Open Food Facts** (nezisková organizace ve Francii), která vrátí nutriční hodnoty výrobku. Jako každý web vidí Open Food Facts IP adresu vašeho telefonu. Výrobky, které jste už naskenovali, a výrobky z balíčků výrobků v telefonu (viz níže) se nejdřív hledají přímo v telefonu, takže se jejich kód vůbec neposílá.
+
+### Balíčky výrobků
+
+Aby se balené výrobky našly ve vyhledávání i podle čárového kódu rychle a bez připojení, aplikace při prvním spuštění stáhne z našeho serveru (Supabase, EU) **balíček výrobků** vaší země (balené výrobky z Open Food Facts, které se tam prodávají) a pak hledá jeho týdenní aktualizaci. V **Nastavení → Data a soukromí → Balíčky výrobků** můžete země přidat nebo odebrat a po dni stráveném v jiné zemi vám aplikace může nabídnout balíček té země. Stažení o vás nic neposílá: všichni dostávají stejné veřejné soubory. Jako každý webový server vidí náš server IP adresu vašeho telefonu a balíček které země se stahuje, a uchovává je jen krátce ve svých technických záznamech (lozích). Kterou zemi máte jako domovskou, se určuje přímo v telefonu (podle SIM, časového pásma a oblasti telefonu) a neposílá se.
 
 ### Předplatné Premium
 
@@ -99,6 +103,7 @@ Tento web (miska.ramoo.cz) nepoužívá cookies, analytiku ani písma či skript
 - Záznamy o analýzách a anonymní ID: dokud nepoužijete **Smazat moje data**, nebo 12 měsíců od chvíle, kdy jste aplikaci naposledy použili; pak je automaticky smažeme, včetně záznamu ve službě RevenueCat.
 - Počet využitých fotek zdarma ve vašem telefonu (uložený jen jako klíčovaný otisk identifikátoru zařízení): 12 měsíců od poslední fotky, i po Smazat moje data, aby se smazáním dat nedaly fotky zdarma obnovit.
 - Hlášení o pádech: nejvýš 90 dní ve službě Sentry.
+- Stahování balíčků výrobků: jen krátce v technických záznamech serveru.
 - Hlášení problému: do 180 dní od chvíle, kdy je uzavřeme (opraveno, není chyba nebo už víme), nebo dokud nepoužijete **Smazat moje data**; snímek obrazovky se smaže hned při uzavření hlášení. Denní počet hlášení: 7 dní.
 - Počty hledání, která nic nenašla: 12 měsíců; nejsou spojené s nikým, takže je Smazat moje data nemůže najít. Denní počet odeslání: 7 dní.
 - E-maily podpoře: do vyřízení, nejvýš 2 roky.
