@@ -1,15 +1,7 @@
 <!DOCTYPE html>
 <html lang="{{ page.lang }}">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{% if page.title %}{{ page.title }} · {% endif %}Miska</title>
-  <meta name="description" content="{{ page.description }}">
-  <meta name="color-scheme" content="light dark">
-  <link rel="icon" href="/assets/favicon.png" type="image/png">
-  <link rel="apple-touch-icon" href="/assets/icon.png">
-  <link rel="stylesheet" href="/assets/style.css">
-  {% if page.alternate %}<link rel="alternate" hreflang="{% if page.lang == 'cs' %}en{% else %}cs{% endif %}" href="{{ site.url }}{{ page.alternate }}">{% endif %}
+{% include head.html %}
 </head>
 <body>
   <header class="top">
@@ -30,8 +22,6 @@
   <main>
 {{ content }}
   </main>
-  <footer>
-    <p>{% if page.lang == 'cs' %}Provozovatel{% else %}Operator{% endif %}: Ing. Ivan Procházka, Jabloňová 2866/1, 106 00 Praha 10, {% if page.lang == 'cs' %}Česká republika{% else %}Czech Republic{% endif %}, IČO 05190657 · <a href="mailto:support@ramoo.cz">support@ramoo.cz</a></p>
-  </footer>
+{% include footer.html %}
 </body>
 </html>

@@ -1,6 +1,6 @@
 # miska.ramoo.cz
 
-The public website of the Miska app: a short introduction, the contact and the privacy policy in English and Czech. GitHub Pages builds it with Jekyll from this repository (branch `main`, root folder); there is no build step of our own.
+The public website of the Miska app: a presentation home page, the contact and the privacy policy in English and Czech. GitHub Pages builds it with Jekyll from this repository (branch `main`, root folder); there is no build step of our own.
 
 | Page | Address | Source |
 |------|---------|--------|
@@ -10,6 +10,14 @@ The public website of the Miska app: a short introduction, the contact and the p
 | Privacy policy (Czech) | https://miska.ramoo.cz/cs/soukromi/ | `cs/soukromi.md` |
 
 The app links to the two privacy policy addresses, so they must not change.
+
+## Home page
+
+Both home pages use `_layouts/home.html` with `assets/home.css`. All their texts are in `_data/home.yml`, one block per language (`cs`, `en`), so a text change or a new language never touches the layout. Pictures are in `assets/home/`: app screenshots from the app's screen gallery (branch `ui-screens-main` of the app repository) at 412 × 915 px, and food photos generated with Recraft. The privacy pages and the 404 page use `_layouts/default.html`; both layouts share `_includes/head.html` and `_includes/footer.html`.
+
+The font is Literata, the app's font, served from `assets/fonts/` (SIL Open Font License, `assets/fonts/OFL.txt`), so the site loads nothing from other servers. The site follows the phone's or computer's light or dark mode.
+
+There is no Google Play link yet: the store buttons lead to the "coming soon" card, whose button opens an e-mail to support@ramoo.cz. When the app is on Google Play, they get the store link and the official badge.
 
 ## Where the policy text comes from
 

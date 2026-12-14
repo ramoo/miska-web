@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+{%- assign t = site.data.home[page.lang] -%}
+{%- assign home_url = '/' -%}{%- if page.lang == 'cs' -%}{%- assign home_url = '/cs/' -%}{%- endif -%}
+<html lang="{{ page.lang }}">
+<head>
+{% include head.html %}
+  <link rel="stylesheet" href="/assets/home.css">
+  <link rel="preload" href="/assets/home/svickova.webp" as="image">
+</head>
+<body class="home">
+{% include home-icons.html %}
+<header class="hero">
+  <div class="wrap">
+    <div class="bar">
+      <a class="brand" href="{{ home_url }}" aria-label="Miska">
+        <img class="logo logo-light" src="/assets/miska-light.svg" alt="Miska" width="160" height="48">
+        <img class="logo logo-dark" src="/assets/miska-dark.svg" alt="" width="160" height="48">
+      </a>
+      <nav>
+        <a class="wide" href="#how">{{ t.nav_how }}</a>
+        <a class="wide" href="#coaches">{{ t.nav_coaches }}</a>
+        <a href="{{ t.privacy_url }}">{{ t.nav_privacy }}</a>
+        <a href="{{ page.alternate }}" hreflang="{{ t.other_lang_code }}" lang="{{ t.other_lang_code }}">{{ t.other_lang }}</a>
+        <a class="pill" href="#soon">{{ t.nav_cta }}</a>
+      </nav>
+    </div>
+    <div class="hgrid">
+      <div>
+        <span class="tag"><i></i>{{ t.tag }}</span>
+        <h1>{{ t.h1_before }} <em>{{ t.h1_em }}<svg viewBox="0 0 300 16" preserveAspectRatio="none" aria-hidden="true"><path d="M3 11C70 3 160 2 297 8" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round"/></svg></em>{{ t.h1_after }}</h1>
+        <p class="lead">{{ t.lead }}</p>
+        <div class="ctas">
+          <a class="play" href="#soon"><svg aria-hidden="true"><use href="#i-play"/></svg><span><small>{{ t.play_small }}</small><b>Google Play</b></span></a>
+          <a class="more" href="#how">{{ t.how_link }} ↓</a>
+        </div>
+        <ul class="checks">{% for c in t.checks %}<li><svg aria-hidden="true"><use href="#i-check"/></svg>{{ c }}</li>{% endfor %}</ul>
+      </div>
+      <div class="art" aria-hidden="true">
+        <div class="photo"></div>
+        <div class="phone"><img src="/assets/home/photo-review.webp" alt="" width="412" height="915"></div>
+        <div class="chip c2"><b>{{ t.chip_today }}</b>{{ t.chip_today_value }}<span class="bars"><i></i><i></i><i></i></span></div>
+        <div class="chip c1"><span class="ok"><svg><use href="#i-check"/></svg></span><span><b>{{ t.chip_meal }}</b>{{ t.chip_meal_note }}</span><span class="k">{{ t.chip_kcal }}</span></div>
+      </div>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+  <section class="trust">
+    {% for i in t.trust %}<div><span class="ic"><svg aria-hidden="true"><use href="#i-{{ i[0] }}"/></svg></span><p><b>{{ i[1] }}</b>{{ i[2] }}</p></div>
+    {% endfor %}
+  </section>
+
+  <div class="sec-h" id="how">
+    <span class="eyebrow">{{ t.how_eyebrow }}</span>
+    <h2>{{ t.how_h2 }}</h2>
+    <p>{{ t.how_lead }}</p>
+  </div>
+  <ol class="steps">
+    {% for s in t.steps %}<li>
+      <span class="num">{{ forloop.index }}</span>
+      <h3>{{ s[0] }}</h3>
+      <p>{{ s[1] }}</p>
+      <div class="phone{% if forloop.first %} cam{% endif %}"><img src="/assets/home/{{ s[2] }}" alt="{{ s[3] }}" width="412" height="915" loading="lazy">{% if forloop.first %}<span class="hint">{{ t.camera_hint }}</span><span class="frame"></span><span class="shut"></span>{% endif %}</div>
+    </li>
+    {% endfor %}
+  </ol>
+
+  <section class="food">
+    <div>
+      <span class="eyebrow">{{ t.food_eyebrow }}</span>
+      <h2>{{ t.food_h2 }}</h2>
+      <p>{{ t.food_text }}</p>
+      <ul class="tags">{% for x in t.food_tags %}<li>{{ x }}</li>{% endfor %}</ul>
+    </div>
+    <div class="dishes">
+      {% assign files = "svickova,gulas,rizek,kase" | split: "," %}
+      {% for f in files %}<figure><img src="/assets/home/{{ f }}.webp" alt="" loading="lazy"><figcaption>{{ t.dishes[forloop.index0] }}</figcaption></figure>
+      {% endfor %}
+    </div>
+  </section>
+
+  <section class="calm">
+    <div>
+      <h2>{{ t.calm_h2 }}</h2>
+      <p class="l">{{ t.calm_text }}</p>
+      <ul>
+        {% for c in t.calm %}<li><span class="ic"><svg aria-hidden="true"><use href="#i-{{ c[0] }}"/></svg></span><p><b>{{ c[1] }}</b>{{ c[2] }}</p></li>
+        {% endfor %}
+      </ul>
+    </div>
+    <div class="phone"><img src="/assets/home/home-dark.webp" alt="{{ t.calm_alt }}" width="412" height="915" loading="lazy"></div>
+  </section>
+
+  <section class="duo">
+    <div class="soon" id="soon">
+      <h2>{{ t.cta_h2 }}</h2>
+      <p>{{ t.cta_text }}</p>
+      <a class="play" href="mailto:support@ramoo.cz?subject={{ t.cta_subject | uri_escape }}"><svg aria-hidden="true"><use href="#i-play"/></svg><span><small>Google Play</small><b>{{ t.cta_button }}</b></span></a>
+      <img class="bowl" src="/assets/home/kase.webp" alt="" loading="lazy">
+    </div>
+    <div class="coach" id="coaches">
+      <span class="eyebrow">{{ t.coach_eyebrow }}</span>
+      <h3>{{ t.coach_h3 }}</h3>
+      <p>{{ t.coach_text }}</p>
+      <a href="mailto:support@ramoo.cz?subject={{ t.coach_subject | uri_escape }}">{{ t.coach_link }} →</a>
+    </div>
+  </section>
+</main>
+{% include footer.html %}
+</body>
+</html>
