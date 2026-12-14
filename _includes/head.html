@@ -1,0 +1,10 @@
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title %}{{ page.title }} · {% endif %}Miska</title>
+  <meta name="description" content="{{ page.description }}">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="/assets/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="/assets/icon.png">
+  <link rel="preload" href="/assets/fonts/literata-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/style.css">
+  {% if page.alternate %}<link rel="alternate" hreflang="{% if page.lang == 'cs' %}en{% else %}cs{% endif %}" href="{{ site.url }}{{ page.alternate }}">{% endif %}
