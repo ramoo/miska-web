@@ -32,6 +32,10 @@ jekyll serve
 
 Then open http://localhost:4000.
 
+## Checks on pull requests
+
+`.github/workflows/check-site.yml` runs on every pull request: it builds the site the way GitHub Pages does, checks that every link and picture inside the site exists (`scripts/preview/check_links.py`), and posts one comment with before | after screenshots of the pages that changed (home pages in both languages, desktop and phone, light and dark, and the Czech privacy policy; `scripts/preview/`). The images are kept on a branch `site-preview-pr-<number>`, deleted when the pull request closes. The repository is public, so these Actions minutes are free.
+
 ## Domain
 
 `CNAME` sets the custom domain `miska.ramoo.cz`. At the domain registrar, `miska.ramoo.cz` has a CNAME record pointing to `ramoo.github.io`.

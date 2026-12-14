@@ -1,0 +1,130 @@
+# Checks every pull request before it reaches miska.ramoo.cz:
+#  1. builds the site the way GitHub Pages does (actions/jekyll-build-pages),
+#  2. checks that every link and picture inside the site exists (scripts/preview/check_links.py),
+#  3. takes screenshots of the home pages and the Czech privacy policy (desktop and phone, light
+#     and dark) on the base branch and on the pull request, and posts the changed ones side by
+#     side (before | after) in one comment on the pull request, updated on every push.
+# The images live on a branch per pull request, site-preview-pr-<number>, deleted when it closes.
+# The repository is public, so Actions minutes are free.
+name: Check site
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, closed]
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: check-site-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+env:
+  PR: ${{ github.event.pull_request.number }}
+  IMAGES_BRANCH: site-preview-pr-${{ github.event.pull_request.number }}
+  PLAYWRIGHT_VERSION: 1.66.0
+
+jobs:
+  check:
+    if: github.event.action != 'closed'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          path: head
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          path: base
+
+      - name: Build the pull request like GitHub Pages
+        uses: actions/jekyll-build-pages@v1
+        with:
+          source: ./head
+          destination: ./site-head
+      - name: Build the base like GitHub Pages
+        uses: actions/jekyll-build-pages@v1
+        with:
+          source: ./base
+          destination: ./site-base
+
+      - name: Check links and pictures
+        run: python3 head/scripts/preview/check_links.py site-head
+
+      - name: Install Playwright (uses the runner's Chrome)
+        run: |
+          mkdir -p "$RUNNER_TEMP/pw" && cd "$RUNNER_TEMP/pw"
+          npm init -y > /dev/null
+          npm install --no-audit --no-fund --silent "playwright@$PLAYWRIGHT_VERSION"
+          python3 -m pip install --quiet pillow
+
+      - name: Screenshots before and after
+        env:
+          PW_DIR: ${{ runner.temp }}/pw
+          PW_CHANNEL: chrome
+        run: |
+          node head/scripts/preview/shoot.mjs site-base shots/base
+          node head/scripts/preview/shoot.mjs site-head shots/head
+          python3 head/scripts/preview/compare.py shots/base shots/head shots/compare
+
+      - name: Publish the changed screenshots
+        id: publish
+        run: |
+          cd shots/compare
+          if [ ! -s changed.txt ]; then echo "sha=" >> "$GITHUB_OUTPUT"; exit 0; fi
+          git init -q -b "$IMAGES_BRANCH"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add *.png
+          git commit -q -m "Site preview for pull request $PR"
+          git push -q --force "https://x-access-token:${{ github.token }}@github.com/${GITHUB_REPOSITORY}.git" "HEAD:refs/heads/$IMAGES_BRANCH"
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+
+      - name: Comment on the pull request
+        env:
+          GH_TOKEN: ${{ github.token }}
+          IMAGES_SHA: ${{ steps.publish.outputs.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: |
+          body="$RUNNER_TEMP/body.md"
+          {
+            echo "<!-- site-preview -->"
+            echo "### Site preview"
+            echo
+            echo "Built like GitHub Pages and links checked at ${HEAD_SHA:0:7}."
+            echo
+            if [ -s shots/compare/changed.txt ]; then
+              while read -r name; do
+                echo "<details open><summary><b>$name</b> (before | after)</summary>"
+                echo
+                echo "<img src=\"https://raw.githubusercontent.com/${GITHUB_REPOSITORY}/${IMAGES_SHA}/${name}.png\" width=\"100%\">"
+                echo
+                echo "</details>"
+              done < shots/compare/changed.txt
+            else
+              echo "No visible change on the pages checked."
+            fi
+            if [ -s shots/compare/unchanged.txt ]; then
+              echo
+              echo "Unchanged: $(paste -sd ',' shots/compare/unchanged.txt | sed 's/,/, /g')."
+            fi
+          } > "$body"
+          id=$(gh api "repos/$GITHUB_REPOSITORY/issues/$PR/comments?per_page=100" \
+            --jq '.[] | select(.user.login == "github-actions[bot]" and (.body | startswith("<!-- site-preview -->"))) | .id' | head -n 1)
+          if [ -n "$id" ]; then
+            gh api -X PATCH "repos/$GITHUB_REPOSITORY/issues/comments/$id" -F "body=@$body" > /dev/null
+          else
+            gh api "repos/$GITHUB_REPOSITORY/issues/$PR/comments" -F "body=@$body" > /dev/null
+          fi
+
+  cleanup:
+    if: github.event.action == 'closed'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Delete the preview images branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X DELETE "repos/$GITHUB_REPOSITORY/git/refs/heads/$IMAGES_BRANCH" || echo "No $IMAGES_BRANCH branch."
