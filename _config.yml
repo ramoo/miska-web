@@ -1,0 +1,10 @@
+# GitHub Pages builds this site with Jekyll; no build step of our own.
+title: Miska
+url: https://miska.ramoo.cz
+markdown: kramdown
+kramdown:
+  input: GFM
+  auto_ids: true
+exclude:
+  - README.md
+  - scripts

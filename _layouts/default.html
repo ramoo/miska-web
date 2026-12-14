@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="{{ page.lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title %}{{ page.title }} · {% endif %}Miska</title>
+  <meta name="description" content="{{ page.description }}">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="/assets/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="/assets/icon.png">
+  <link rel="stylesheet" href="/assets/style.css">
+  {% if page.alternate %}<link rel="alternate" hreflang="{% if page.lang == 'cs' %}en{% else %}cs{% endif %}" href="{{ site.url }}{{ page.alternate }}">{% endif %}
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="{% if page.lang == 'cs' %}/cs/{% else %}/{% endif %}" aria-label="Miska">
+      <img class="logo logo-light" src="/assets/miska-light.svg" alt="Miska" width="160" height="48">
+      <img class="logo logo-dark" src="/assets/miska-dark.svg" alt="" width="160" height="48">
+    </a>
+    <nav>
+      {% if page.lang == 'cs' %}
+      <a href="/cs/soukromi/">Soukromí</a>
+      <a href="{{ page.alternate | default: '/' }}" hreflang="en" lang="en">English</a>
+      {% else %}
+      <a href="/privacy/">Privacy</a>
+      <a href="{{ page.alternate | default: '/cs/' }}" hreflang="cs" lang="cs">Česky</a>
+      {% endif %}
+    </nav>
+  </header>
+  <main>
+{{ content }}
+  </main>
+  <footer>
+    <p>{% if page.lang == 'cs' %}Provozovatel{% else %}Operator{% endif %}: Ing. Ivan Procházka, IČO 05190657 · <a href="mailto:support@ramoo.cz">support@ramoo.cz</a></p>
+  </footer>
+</body>
+</html>
