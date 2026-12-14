@@ -37,7 +37,7 @@
       </div>
       <div class="art" aria-hidden="true">
         <div class="photo"></div>
-        <div class="phone"><img src="/assets/home/photo-review.webp" alt="" width="412" height="947"></div>
+        <div class="phone"><img src="/assets/home/{{ page.lang }}/review.webp" alt="" width="412" height="947"></div>
         <div class="chip c2"><b>{{ t.chip_today }}</b><span class="ring"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="50"/><circle class="arc" cx="60" cy="60" r="50" pathLength="100"/></svg><span><strong>{{ t.chip_today_num }}</strong>{{ t.chip_today_of }}</span></span></div>
         <div class="chip c1"><span class="ok"><svg><use href="#i-check"/></svg></span><span><b>{{ t.chip_meal }}</b>{{ t.chip_meal_note }}</span><span class="k">{{ t.chip_kcal }}</span></div>
       </div>
@@ -60,7 +60,7 @@
       <span class="num">0{{ forloop.index }}</span>
       <h3>{{ s[0] }}</h3>
       <p>{{ s[1] }}</p>
-      <div class="phone{% if forloop.first %} cam{% endif %}"><img src="/assets/home/{{ s[2] }}" alt="{{ s[3] }}" width="412" height="947" loading="lazy">{% if forloop.first %}<span class="hint">{{ t.camera_hint }}</span><span class="frame"></span><span class="shut"></span>{% endif %}</div>
+      <div class="phone"><img src="/assets/home/{{ page.lang }}/{{ s[2] }}" alt="{{ s[3] }}" width="412" height="947" loading="lazy"></div>
     </li>
     {% endfor %}
   </ol>
@@ -88,7 +88,7 @@
         {% endfor %}
       </ul>
     </div>
-    <div class="phone"><img src="/assets/home/home-dark.webp" alt="{{ t.calm_alt }}" width="412" height="947" loading="lazy"></div>
+    <div class="phone"><img src="/assets/home/{{ page.lang }}/home-dark.webp" alt="{{ t.calm_alt }}" width="412" height="947" loading="lazy"></div>
   </section>
 
   <section class="duo">
