@@ -32,7 +32,7 @@
 @media (prefers-color-scheme: dark) { .play { background: #f3f1ea; color: #0e3d1f; } }
 
 /* Phone frame around app screenshots */
-.phone { width: 270px; aspect-ratio: 412 / 915; border-radius: 40px; background: #111; padding: 9px; box-shadow: 0 30px 60px -20px rgba(20, 60, 30, .35), 0 10px 20px -10px rgba(0, 0, 0, .25); position: relative; }
+.phone { width: 270px; aspect-ratio: 412 / 947; border-radius: 40px; background: #111; padding: 9px; box-shadow: 0 30px 60px -20px rgba(20, 60, 30, .35), 0 10px 20px -10px rgba(0, 0, 0, .25); position: relative; }
 .phone img { display: block; width: 100%; height: 100%; border-radius: 32px; object-fit: cover; object-position: top; }
 
 /* Hero */
