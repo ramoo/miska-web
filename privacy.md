@@ -11,7 +11,7 @@ alternate: /cs/soukromi/
 
 <p class="meta">Miska · Last updated: 14 December 2026</p>
 
-Miska is an app for keeping track of what you eat. This policy says what data the app handles, where the data goes and what rights you have. In short: your meals, weight and profile stay on your phone. Only the things needed for a feature leave the phone: a meal photo you want analysed, the text of a meal you say aloud, a scanned barcode, a problem report you send, and technical crash reports, which you can turn off. We show no ads and we do not sell data.
+Miska is an app for keeping track of what you eat. This policy says what data the app handles, where the data goes and what rights you have. In short: your meals, weight and profile stay on your phone. Only the things needed for a feature leave the phone: a meal photo you want analysed, the text of a meal you say aloud, a scanned barcode, a problem report you send, and technical crash reports and anonymous usage counts, which you can turn off. We show no ads and we do not sell data.
 
 ## Who is responsible
 
@@ -83,6 +83,10 @@ If you use **Settings → Report a problem**, the app sends over an encrypted co
 
 When you search for a food in Add meal and leave without picking one, the app keeps what you typed, so we learn which foods people miss. Once a day it sends these searches to our server (Supabase, EU), at most 50 a day: each with whether it found nothing or found foods you did not pick, the app language, the country of the phone's region and the day. A search is first changed to lower case without accents, and searches shorter than 3 or longer than 40 characters, made only of numbers, or looking like an email address or a phone number are never kept. The server stores only **how many times** each search was made per language, country and day, never who made it: no user ID, device identifier or time. The request uses the anonymous user ID and the device identifier only to check the daily limit, and they are not stored with the searches. Without a connection the searches wait on the phone for a week at most. You can turn this off in **Settings → Data and privacy → Help improve the food list**; the searches not sent yet are then deleted.
 
+### Usage counts
+
+So we can see where people stop using the app, it counts a few steps of its own use: the first start, finishing the setup, the first meal, the first meal from a photo, the first spoken meal, opening the Premium screen, starting the free trial, and each day you open the app, with the number of days since the first start (exactly up to 60 days, then by weeks up to a year). Once a day it sends the steps of the days before to our server (Supabase, EU), each with the week of the first start (e.g. 2026-W51), the app version, the app language and the country of the phone's region. Nothing else is counted: no screens, taps, times of day, meals, values or searches. The server stores only **how many** of each step there were per week of first start, days, version, language, country and the day they arrived, never who sent them: no user ID, device identifier or exact time. The request uses the anonymous user ID and the device identifier only to check the daily limit, and they are not stored with the counts. Without a connection the steps wait on the phone. You can turn this off in **Settings → Data and privacy → Share anonymous usage counts**; the steps not sent yet are then deleted.
+
 ### This website
 
 This website (miska.ramoo.cz) uses no cookies, no analytics and no fonts or scripts from other sites. It is hosted on **GitHub Pages** (GitHub Inc., USA), which, like any web server, processes your IP address to deliver the pages and keep the service secure.
@@ -93,6 +97,7 @@ This website (miska.ramoo.cz) uses no cookies, no analytics and no fonts or scri
 - Meal photos, the text of spoken meals and the analysis results may reveal health information. We analyse them only with your **explicit consent** (Art. 9(2)(a)), which you give in the app once, before the first photo or spoken meal is analysed, and which you can withdraw at any time with the **AI analysis** switch in Settings → Data and privacy, or with Delete my data.
 - Problem reports: our legitimate interest in fixing the app you report about (Art. 6(1)(f)). If what you write or show reveals health information, you send it with your **explicit consent** (Art. 9(2)(a)), given by tapping Send; you can withdraw it with Delete my data or by writing to us.
 - Searches that find nothing: our legitimate interest in adding the foods people miss (Art. 6(1)(f)); the stored counts are not linked to you. You can turn it off.
+- Usage counts: our legitimate interest in learning where the app loses people, so we can improve it (Art. 6(1)(f)); the stored counts are not linked to you. You can turn it off.
 - Limits against abuse, the app check and crash reports: our legitimate interest in keeping the app working and its costs under control (Art. 6(1)(f)). You can turn crash reports off.
 
 ## How long we keep data
@@ -106,6 +111,7 @@ This website (miska.ramoo.cz) uses no cookies, no analytics and no fonts or scri
 - Downloads of product packs: only in the server's technical logs, for a short time.
 - Problem reports: until 180 days after we close them (fixed, not a bug or already known), or until you use **Delete my data**; a screenshot is deleted as soon as its report is closed. The daily count of reports: 7 days.
 - Counts of searches that found nothing: 12 months; they are linked to no one, so Delete my data cannot find them. The daily count of sends: 7 days.
+- Usage counts: 24 months; they are linked to no one, so Delete my data cannot find them. The daily count of sends: 7 days.
 - Emails to support: until the matter is settled, at most 2 years.
 - Data on the phone: until you delete it, delete the app or use Delete my data.
 

@@ -11,7 +11,7 @@ alternate: /privacy/
 
 <p class="meta">Miska · Poslední změna: 14. 12. 2026</p>
 
-Miska je aplikace pro sledování toho, co jíte. Tyto zásady popisují, s jakými údaji aplikace pracuje, kam je posílá a jaká máte práva. Zkráceně: jídla, váha a profil zůstávají ve vašem telefonu. Ven odchází jen to, co je pro danou funkci potřeba: fotka jídla, kterou chcete analyzovat, text jídla, které řeknete nahlas, naskenovaný čárový kód, hlášení problému, které pošlete, a technická hlášení o pádech, která můžete vypnout. Nezobrazujeme reklamy a údaje neprodáváme.
+Miska je aplikace pro sledování toho, co jíte. Tyto zásady popisují, s jakými údaji aplikace pracuje, kam je posílá a jaká máte práva. Zkráceně: jídla, váha a profil zůstávají ve vašem telefonu. Ven odchází jen to, co je pro danou funkci potřeba: fotka jídla, kterou chcete analyzovat, text jídla, které řeknete nahlas, naskenovaný čárový kód, hlášení problému, které pošlete, a technická hlášení o pádech a anonymní statistiky používání, které můžete vypnout. Nezobrazujeme reklamy a údaje neprodáváme.
 
 ## Kdo za údaje odpovídá
 
@@ -83,6 +83,10 @@ Pokud použijete **Nastavení → Nahlásit problém**, aplikace pošle šifrova
 
 Když v Přidat jídlo hledáte potravinu a odejdete, aniž byste nějakou vybrali, aplikace si zapamatuje, co jste napsali, abychom věděli, jaké potraviny lidem chybějí. Jednou denně tato hledání pošle na náš server (Supabase, EU), nejvýš 50 za den: každé s tím, jestli nic nenašlo, nebo našlo potraviny, které jste nevybrali, s jazykem aplikace, zemí podle oblasti telefonu a dnem. Hledání se nejdřív převede na malá písmena bez diakritiky a hledání kratší než 3 nebo delší než 40 znaků, jen z číslic, nebo podobná e-mailové adrese či telefonnímu číslu se nikdy neukládají. Server ukládá jen **kolikrát** se dané hledání v daném jazyce, zemi a dni objevilo, nikdy kdo ho zadal: žádné ID uživatele, identifikátor zařízení ani čas. Požadavek používá anonymní ID a identifikátor zařízení jen ke kontrole denního limitu a s hledáními se neukládají. Bez připojení hledání počkají v telefonu nejvýš týden. Vypnout to můžete v **Nastavení → Data a soukromí → Pomáhat vylepšovat seznam jídel**; dosud neodeslaná hledání se pak smažou.
 
+### Statistiky používání
+
+Abychom viděli, kde lidé s aplikací přestávají, počítá aplikace několik kroků svého používání: první spuštění, dokončení nastavení, první jídlo, první jídlo z fotky, první řečené jídlo, otevření obrazovky Premium, začátek zkušební verze zdarma a každý den, kdy aplikaci otevřete, s počtem dní od prvního spuštění (přesně do 60 dní, pak po týdnech do jednoho roku). Jednou denně pošle kroky z předchozích dní na náš server (Supabase, EU), každý s týdnem prvního spuštění (např. 2026-W51), verzí aplikace, jazykem aplikace a zemí podle oblasti telefonu. Nic dalšího se nepočítá: žádné obrazovky, klepnutí, denní doba, jídla, hodnoty ani hledání. Server ukládá jen **kolik** jednotlivých kroků bylo v daném týdnu prvního spuštění, počtu dní, verzi, jazyku, zemi a dni doručení, nikdy kdo je poslal: žádné ID uživatele, identifikátor zařízení ani přesný čas. Požadavek používá anonymní ID a identifikátor zařízení jen ke kontrole denního limitu a s počty se neukládají. Bez připojení kroky počkají v telefonu. Vypnout to můžete v **Nastavení → Data a soukromí → Posílat anonymní statistiky používání**; dosud neodeslané kroky se pak smažou.
+
 ### Tento web
 
 Tento web (miska.ramoo.cz) nepoužívá cookies, analytiku ani písma či skripty z jiných webů. Běží na **GitHub Pages** (GitHub Inc., USA), které jako každý webový server zpracovává vaši IP adresu, aby stránky doručilo a udrželo službu bezpečnou.
@@ -93,6 +97,7 @@ Tento web (miska.ramoo.cz) nepoužívá cookies, analytiku ani písma či skript
 - Fotky jídla, text řečených jídel a výsledky analýzy mohou vypovídat o zdraví. Analyzujeme je proto jen s vaším **výslovným souhlasem** (čl. 9 odst. 2 písm. a)), který dáte v aplikaci jednou, před analýzou první fotky nebo prvního řečeného jídla. Můžete ho kdykoli odvolat přepínačem **Analýza AI** v Nastavení → Data a soukromí, nebo přes Smazat moje data.
 - Hlášení problému: náš oprávněný zájem na opravě aplikace, o které píšete (čl. 6 odst. 1 písm. f)). Pokud to, co napíšete nebo ukážete, vypovídá o zdraví, posíláte to s **výslovným souhlasem** (čl. 9 odst. 2 písm. a)), který dáte klepnutím na Odeslat; odvolat ho můžete přes Smazat moje data nebo tím, že nám napíšete.
 - Hledání, které nic nenajde: náš oprávněný zájem na doplnění potravin, které lidem chybějí (čl. 6 odst. 1 písm. f)); uložené počty nejsou spojené s vámi. Můžete to vypnout.
+- Statistiky používání: náš oprávněný zájem zjistit, kde aplikace ztrácí lidi, abychom ji mohli zlepšit (čl. 6 odst. 1 písm. f)); uložené počty nejsou spojené s vámi. Můžete to vypnout.
 - Limity proti zneužití, ověření aplikace a hlášení o pádech: náš oprávněný zájem na tom, aby aplikace fungovala a její náklady zůstaly pod kontrolou (čl. 6 odst. 1 písm. f)). Hlášení o pádech můžete vypnout.
 
 ## Jak dlouho údaje uchováváme
@@ -106,6 +111,7 @@ Tento web (miska.ramoo.cz) nepoužívá cookies, analytiku ani písma či skript
 - Stahování balíčků výrobků: jen krátce v technických záznamech serveru.
 - Hlášení problému: do 180 dní od chvíle, kdy je uzavřeme (opraveno, není chyba nebo už víme), nebo dokud nepoužijete **Smazat moje data**; snímek obrazovky se smaže hned při uzavření hlášení. Denní počet hlášení: 7 dní.
 - Počty hledání, která nic nenašla: 12 měsíců; nejsou spojené s nikým, takže je Smazat moje data nemůže najít. Denní počet odeslání: 7 dní.
+- Statistiky používání: 24 měsíců; nejsou spojené s nikým, takže je Smazat moje data nemůže najít. Denní počet odeslání: 7 dní.
 - E-maily podpoře: do vyřízení, nejvýš 2 roky.
 - Data v telefonu: dokud je nesmažete, neodinstalujete aplikaci nebo nepoužijete Smazat moje data.
 
