@@ -8,12 +8,16 @@ The public website of the Miska app: a presentation home page, the contact and t
 | Home (Czech) | https://miska.ramoo.cz/cs/ | `cs/index.md` |
 | Privacy policy (English) | https://miska.ramoo.cz/privacy/ | `privacy.md` |
 | Privacy policy (Czech) | https://miska.ramoo.cz/cs/soukromi/ | `cs/soukromi.md` |
+| Operator (English) | https://miska.ramoo.cz/operator/ | `operator.md` |
+| Operator (Czech) | https://miska.ramoo.cz/cs/provozovatel/ | `cs/provozovatel.md` |
 
 The app links to the two privacy policy addresses, so they must not change.
 
+The operator's details (name, address, IČO, as § 435 of the Czech Civil Code requires) are on the Operator pages, linked from the footer of every page; the footer itself shows only links and the contact e-mail. The privacy policies name the controller separately.
+
 ## Home page
 
-Both home pages use `_layouts/home.html` with `assets/home.css`. All their texts are in `_data/home.yml`, one block per language (`cs`, `en`), so a text change or a new language never touches the layout. Pictures are in `assets/home/`: food photos generated with Recraft, and app screenshots per language in `assets/home/cs/` and `assets/home/en/` (Home light and dark, Add meal, photo check). The screenshots come from the app's web export (`EXPO_PUBLIC_DEBUG_MENU=1 npx expo export --platform web`) in the page's language, with the debug menu's Mock meals, Font size 1.3× (like a typical phone setting) and test profile Tomáš, and the food photo picked from the gallery; a phone status bar is then drawn on top, so each is 412 × 947 px. The privacy pages and the 404 page use `_layouts/default.html`; both layouts share `_includes/head.html` and `_includes/footer.html`.
+Both home pages use `_layouts/home.html` with `assets/home.css`. All their texts are in `_data/home.yml`, one block per language (`cs`, `en`), so a text change or a new language never touches the layout. Pictures are in `assets/home/`: food photos generated with Recraft, and app screenshots per language in `assets/home/cs/` and `assets/home/en/` (Home light and dark, Add meal, photo check). The screenshots come from the app's web export (`EXPO_PUBLIC_DEBUG_MENU=1 npx expo export --platform web`) in the page's language, with the debug menu's Mock meals, Font size 1.3× (like a typical phone setting) and test profile Tomáš, and the food photo picked from the gallery; a phone status bar is then drawn on top, so each is 412 × 947 px. The privacy pages, the Operator pages and the 404 page use `_layouts/default.html`; both layouts share `_includes/head.html` and `_includes/footer.html`.
 
 The font is Literata, the app's font, served from `assets/fonts/` (SIL Open Font License, `assets/fonts/OFL.txt`), so the site loads nothing from other servers. The site follows the phone's or computer's light or dark mode.
 
