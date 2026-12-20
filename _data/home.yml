@@ -38,13 +38,15 @@ cs:
   food_h2: Ví, co je svíčková
   food_text: Zahraniční aplikace často neznají jídla, která u nás jíme každý den. Miska zná stovky českých jídel a hodnoty bere z ověřených databází, ne z náhodných záznamů na internetu.
   food_tags: [svíčková, guláš, řízek, bramborový salát, knedlíky, chlebíčky, buchty, a tisíce dalších]
+  hero_photo: svickova
+  dish_photos: [svickova, gulas, rizek, kase]
   dishes: [Svíčková, Guláš s knedlíkem, Řízek se salátem, Ovesná kaše]
   calm_h2: Klidný pomocník,<br>ne dozorce
   calm_text: Žádná červená čísla a žádné výčitky. Když se daří, Miska vás pochválí. Když ne, prostě pokračujete zítra.
   calm:
     - [leaf, Pochvala místo alarmů, "Hodnotí týden, ne jeden horší den."]
     - [noad, Žádné reklamy, "Platí se předplatným, ne vašimi daty. Základ je zdarma."]
-    - [lock, Data zůstávají u vás, "Bez registrace. Co sníte, víte jen vy."]
+    - [lock, Data zůstávají u vás, "Bez registrace. Jídla, váha i profil zůstávají v telefonu."]
   calm_alt: Miska v tmavém režimu
   cta_h2: Buďte u toho od prvního dne
   cta_text: Miska brzy vyjde na Google Play. Napište nám a dáme vám vědět, až bude ke stažení.
@@ -67,20 +69,20 @@ en:
   h1_before: Calories from<br>
   h1_em: one photo
   h1_after: .
-  lead: Take a photo of your plate. Miska recognises the dishes, estimates the portion and logs it to your day. All you do is check it.
+  lead: Take a photo of your plate. Miska recognizes the food, estimates the portion and logs it to your day. All you do is check it.
   play_small: Coming soon to
   how_link: How it works
   checks: [No ads, No account, Data stays on your phone]
   chip_today: Today
   chip_today_num: "1,855"
   chip_today_of: kcal left
-  chip_meal: Svíčková, 450 g
-  chip_meal_note: recognised from a photo
-  chip_kcal: 878 kcal
+  chip_meal: Spaghetti bolognese, 350 g
+  chip_meal_note: recognized from a photo
+  chip_kcal: 438 kcal
   phone_alt: "Miska: checking a meal from a photo"
   trust:
     - [cam, From a photo, "or by voice or barcode"]
-    - [bowl, Real dishes, with checked values]
+    - [bowl, Real dishes, with trusted values]
     - [leaf, Calm, no alarms or guilt]
     - [lock, Private, "no account, no ads"]
   how_eyebrow: How it works
@@ -92,22 +94,24 @@ en:
     - [Stay on track, "Your daily target, protein, fat and carbohydrates in one place.", home.webp, "The day at a glance"]
   food_eyebrow: Real food
   food_h2: Knows dishes, not just ingredients
-  food_text: Miska recognises whole dishes, from Czech beef in cream sauce and goulash to lasagne and sushi, and takes the values from checked food databases, not from random entries on the internet.
-  food_tags: [goulash, schnitzel, lasagne, pizza, sushi, porridge, dumplings, and thousands more]
-  dishes: [Beef in cream sauce, Goulash with dumplings, Schnitzel with potato salad, Porridge with berries]
+  food_text: Miska recognizes whole dishes, from spaghetti bolognese and chicken curry to sushi and Caesar salad, and takes the values from trusted nutrition databases, not from random entries on the internet.
+  food_tags: [pasta, curry, burgers, salads, sushi, pizza, oatmeal, and thousands more]
+  hero_photo: bolognese
+  dish_photos: [bolognese, curry, caesar, kase]
+  dishes: [Spaghetti bolognese, Chicken curry with rice, Chicken Caesar salad, Oatmeal with berries]
   calm_h2: A calm helper,<br>not a watchdog
-  calm_text: No red numbers and no guilt. When it goes well, Miska praises you. When it does not, you simply carry on tomorrow.
+  calm_text: No red numbers and no guilt. On a good day, Miska gives you a nod. On a bad one, you just pick up again tomorrow.
   calm:
     - [leaf, Praise instead of alarms, "It looks at your week, not one bad day."]
-    - [noad, No ads, "Paid by subscription, not by your data. The basics are free."]
-    - [lock, Your data stays with you, No sign-up. What you eat is yours alone.]
+    - [noad, No ads, "Paid for by subscriptions, not by your data. The basics are free."]
+    - [lock, Your data stays with you, "No sign-up. Your meals, weight and profile stay on your phone."]
   calm_alt: Miska in dark mode
-  cta_h2: Be there from day one
-  cta_text: Miska is coming to Google Play soon. Write to us and we will let you know when you can download it.
+  cta_h2: Be among the first
+  cta_text: Miska is coming to Google Play soon. Drop us a line and we'll let you know when it's out.
   cta_button: Let me know
   cta_subject: Miska – let me know
   coach_eyebrow: For coaches and nutritionists
   coach_h3: Do you plan meals with clients?
-  coach_text: We are preparing a version where you see what your clients eat and send them a plan. Write to us and you will hear first.
-  coach_link: I am interested
+  coach_text: We're working on a version where you can see what your clients eat and send them a meal plan. Get in touch and you'll hear first.
+  coach_link: I'm interested
   coach_subject: Miska for coaches and nutritionists
