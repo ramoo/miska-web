@@ -5,7 +5,7 @@
 <head>
 {% include head.html %}
   <link rel="stylesheet" href="/assets/home.css">
-  <link rel="preload" href="/assets/home/svickova.webp" as="image">
+  <link rel="preload" href="/assets/home/{{ t.hero_photo }}.webp" as="image">
 </head>
 <body class="home">
 {% include home-icons.html %}
@@ -38,7 +38,7 @@
         <ul class="checks">{% for c in t.checks %}<li><svg aria-hidden="true"><use href="#i-check"/></svg>{{ c }}</li>{% endfor %}</ul>
       </div>
       <div class="art" aria-hidden="true">
-        <div class="photo"></div>
+        <div class="photo" style="background-image: url('/assets/home/{{ t.hero_photo }}.webp')"></div>
         <div class="phone"><img src="/assets/home/{{ page.lang }}/review.webp" alt="" width="412" height="947"></div>
         <div class="chip c2"><b>{{ t.chip_today }}</b><span class="ring"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="50"/><circle class="arc" cx="60" cy="60" r="50" pathLength="100"/></svg><span><strong>{{ t.chip_today_num }}</strong>{{ t.chip_today_of }}</span></span></div>
         <div class="chip c1"><span class="ok"><svg><use href="#i-check"/></svg></span><span><b>{{ t.chip_meal }}</b>{{ t.chip_meal_note }}</span><span class="k">{{ t.chip_kcal }}</span></div>
@@ -75,8 +75,7 @@
       <ul class="tags">{% for x in t.food_tags %}<li>{{ x }}</li>{% endfor %}</ul>
     </div>
     <div class="dishes">
-      {% assign files = "svickova,gulas,rizek,kase" | split: "," %}
-      {% for f in files %}<figure><img src="/assets/home/{{ f }}.webp" alt="" loading="lazy"><figcaption>{{ t.dishes[forloop.index0] }}</figcaption></figure>
+      {% for f in t.dish_photos %}<figure><img src="/assets/home/{{ f }}.webp" alt="" loading="lazy"><figcaption>{{ t.dishes[forloop.index0] }}</figcaption></figure>
       {% endfor %}
     </div>
   </section>
