@@ -1,6 +1,6 @@
 # miska.ramoo.cz
 
-The public website of the Miska app: a presentation home page, the contact and the privacy policy in English and Czech. GitHub Pages builds it with Jekyll from this repository (branch `main`, root folder); there is no build step of our own.
+The public website of the Miska app: a presentation home page, the contact, the privacy policy and the terms of use in English and Czech. GitHub Pages builds it with Jekyll from this repository (branch `main`, root folder); there is no build step of our own.
 
 | Page | Address | Source |
 |------|---------|--------|
@@ -8,10 +8,12 @@ The public website of the Miska app: a presentation home page, the contact and t
 | Home (Czech) | https://miska.ramoo.cz/cs/ | `cs/index.md` |
 | Privacy policy (English) | https://miska.ramoo.cz/privacy/ | `privacy.md` |
 | Privacy policy (Czech) | https://miska.ramoo.cz/cs/soukromi/ | `cs/soukromi.md` |
+| Terms of use (English) | https://miska.ramoo.cz/terms/ | `terms.md` |
+| Terms of use (Czech) | https://miska.ramoo.cz/cs/podminky/ | `cs/podminky.md` |
 | Operator (English) | https://miska.ramoo.cz/operator/ | `operator.md` |
 | Operator (Czech) | https://miska.ramoo.cz/cs/provozovatel/ | `cs/provozovatel.md` |
 
-The app links to the two privacy policy addresses, so they must not change.
+The app links to the two privacy policy addresses and the two terms of use addresses (Premium screen; the English one is also in Google Play), so they must not change.
 
 The operator's details (name, address, IČO, as § 435 of the Czech Civil Code requires) are on the Operator pages, linked from the footer of every page; the footer itself shows only links and the contact e-mail. The privacy policies name the controller separately.
 
@@ -25,7 +27,7 @@ There is no Google Play link yet: the store buttons lead to the "coming soon" ca
 
 ## Where the policy text comes from
 
-The privacy policy is written in the (private) app repository, `docs/legal/privacy-policy.{en,cs}.md`, next to the features it describes. This repository holds the published copy, with the real controller and contact and a short section on this website. When the policy changes in the app repository, the same change comes here, with a new date at the top of both pages.
+The privacy policy and the terms of use are written in the (private) app repository, `docs/legal/privacy-policy.{en,cs}.md` and `docs/legal/terms-of-use.{en,cs}.md`, next to the features they describe. This repository holds the published copies, with the real controller and contact and a short section on this website. When either changes in the app repository, the same change comes here, with a new date at the top of both pages.
 
 ## Preview locally
 
