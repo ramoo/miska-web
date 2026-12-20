@@ -4,20 +4,22 @@
 {% include head.html %}
 </head>
 <body>
-  <header class="top">
-    <a class="brand" href="{% if page.lang == 'cs' %}/cs/{% else %}/{% endif %}" aria-label="Miska">
-      <img class="logo logo-light" src="/assets/miska-light.svg" alt="Miska" width="160" height="48">
-      <img class="logo logo-dark" src="/assets/miska-dark.svg" alt="" width="160" height="48">
-    </a>
-    <nav>
-      {% if page.lang == 'cs' %}
-      <a href="/cs/soukromi/">Soukromí</a>
-      <a href="{{ page.alternate | default: '/' }}" hreflang="en" lang="en">English</a>
-      {% else %}
-      <a href="/privacy/">Privacy</a>
-      <a href="{{ page.alternate | default: '/cs/' }}" hreflang="cs" lang="cs">Česky</a>
-      {% endif %}
-    </nav>
+  <header class="site-top">
+    <div class="top">
+      <a class="brand" href="{% if page.lang == 'cs' %}/cs/{% else %}/{% endif %}" aria-label="Miska">
+        <img class="logo logo-light" src="/assets/miska-light.svg" alt="Miska" width="160" height="48">
+        <img class="logo logo-dark" src="/assets/miska-dark.svg" alt="" width="160" height="48">
+      </a>
+      <nav>
+        {% if page.lang == 'cs' %}
+        <a href="/cs/soukromi/">Soukromí</a>
+        <a href="{{ page.alternate | default: '/' }}" hreflang="en" lang="en">English</a>
+        {% else %}
+        <a href="/privacy/">Privacy</a>
+        <a href="{{ page.alternate | default: '/cs/' }}" hreflang="cs" lang="cs">Česky</a>
+        {% endif %}
+      </nav>
+    </div>
   </header>
   <main>
 {{ content }}

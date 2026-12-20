@@ -18,7 +18,9 @@
 .home li { margin: 0; }
 
 /* Top bar */
-.bar { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 22px 0; }
+.topbar { position: sticky; top: 0; z-index: 50; background: var(--cream); border-bottom: 1px solid var(--rule); }
+@supports (animation-timeline: scroll()) { .topbar { border-bottom-color: transparent; } }
+.home .bar { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-top: 18px; padding-bottom: 18px; }
 .bar nav { display: flex; align-items: center; gap: 24px; }
 .bar nav a { text-decoration: none; font-weight: 600; font-size: 16px; }
 .bar nav a:hover, .bar nav a:focus-visible { text-decoration: underline; }
@@ -132,6 +134,8 @@
   .art .photo { width: 100%; }
 }
 @media (max-width: 860px) {
+  html:has(body.home) { scroll-padding-top: 76px; }
+  .home .bar { padding-top: 12px; padding-bottom: 12px; }
   .home .wrap, .home footer { padding-left: 20px; padding-right: 20px; }
   .hgrid { grid-template-columns: 1fr; padding: 10px 0 50px; gap: 10px; }
   .home h1 { font-size: 44px; }

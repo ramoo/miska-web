@@ -9,21 +9,23 @@
 </head>
 <body class="home">
 {% include home-icons.html %}
-<header class="hero">
+<header class="topbar">
+  <div class="wrap bar">
+    <a class="brand" href="{{ home_url }}" aria-label="Miska">
+      <img class="logo logo-light" src="/assets/miska-light.svg" alt="Miska" width="160" height="48">
+      <img class="logo logo-dark" src="/assets/miska-dark.svg" alt="" width="160" height="48">
+    </a>
+    <nav>
+      <a class="wide" href="#how">{{ t.nav_how }}</a>
+      <a class="wide" href="#coaches">{{ t.nav_coaches }}</a>
+      <a href="{{ t.privacy_url }}">{{ t.nav_privacy }}</a>
+      <a href="{{ page.alternate }}" hreflang="{{ t.other_lang_code }}" lang="{{ t.other_lang_code }}">{{ t.other_lang }}</a>
+      <a class="pill" href="#soon">{{ t.nav_cta }}</a>
+    </nav>
+  </div>
+</header>
+<section class="hero">
   <div class="wrap">
-    <div class="bar">
-      <a class="brand" href="{{ home_url }}" aria-label="Miska">
-        <img class="logo logo-light" src="/assets/miska-light.svg" alt="Miska" width="160" height="48">
-        <img class="logo logo-dark" src="/assets/miska-dark.svg" alt="" width="160" height="48">
-      </a>
-      <nav>
-        <a class="wide" href="#how">{{ t.nav_how }}</a>
-        <a class="wide" href="#coaches">{{ t.nav_coaches }}</a>
-        <a href="{{ t.privacy_url }}">{{ t.nav_privacy }}</a>
-        <a href="{{ page.alternate }}" hreflang="{{ t.other_lang_code }}" lang="{{ t.other_lang_code }}">{{ t.other_lang }}</a>
-        <a class="pill" href="#soon">{{ t.nav_cta }}</a>
-      </nav>
-    </div>
     <div class="hgrid">
       <div>
         <span class="tag"><i></i>{{ t.tag }}</span>
@@ -43,7 +45,7 @@
       </div>
     </div>
   </div>
-</header>
+</section>
 <main class="wrap">
   <section class="trust">
     {% for i in t.trust %}<div><span class="ic"><svg aria-hidden="true"><use href="#i-{{ i[0] }}"/></svg></span><p><b>{{ i[1] }}</b>{{ i[2] }}</p></div>

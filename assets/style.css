@@ -22,7 +22,7 @@
   }
 }
 * { box-sizing: border-box; }
-html { -webkit-text-size-adjust: 100%; }
+html { -webkit-text-size-adjust: 100%; scroll-padding-top: 96px; }
 body {
   margin: 0;
   background: var(--bg);
@@ -32,6 +32,14 @@ body {
 .top, main, footer { max-width: 44rem; margin: 0 auto; padding: 0 1.25rem; }
 .top { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-top: 1.25rem; padding-bottom: 1.25rem; }
 .brand { display: block; line-height: 0; }
+/* The top bar stays at the top of the window while the page scrolls. It gets a hairline and a soft shadow
+   once the page has moved, where the browser can tie that to the scroll; elsewhere the hairline is always there. */
+.site-top { position: sticky; top: 0; z-index: 50; background: var(--bg); border-bottom: 1px solid var(--line); }
+@supports (animation-timeline: scroll()) {
+  .site-top, .topbar { animation: top-lift linear both; animation-timeline: scroll(root); animation-range: 0 48px; }
+  .site-top { border-bottom-color: transparent; }
+}
+@keyframes top-lift { to { border-bottom-color: var(--line); box-shadow: 0 6px 18px -12px rgba(0, 0, 0, .35); } }
 .logo { height: 40px; width: auto; }
 .logo-dark { display: none; }
 @media (prefers-color-scheme: dark) {
