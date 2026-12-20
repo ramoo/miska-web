@@ -23,6 +23,13 @@
       <a class="pill" href="#soon">{{ t.nav_cta }}</a>
     </nav>
   </div>
+  <nav class="chips" aria-label="{{ t.chips_label }}">
+    <a href="#how">{{ t.nav_how }}</a>
+    <a href="#more">{{ t.more_eyebrow }}</a>
+    <a href="#price">{{ t.price_eyebrow }}</a>
+    <a href="#faq">{{ t.faq_eyebrow }}</a>
+    <a href="#coaches">{{ t.nav_coaches }}</a>
+  </nav>
 </header>
 <section class="hero">
   <div class="wrap">
@@ -148,5 +155,33 @@
   </section>
 </main>
 {% include footer.html %}
+<script>
+/* Section row (phone and tablet): mark the section in view and keep its chip visible. */
+(() => {
+  const row = document.querySelector('.chips');
+  if (!row) return;
+  const chips = [...row.querySelectorAll('a')].map(a => [a, document.getElementById(a.hash.slice(1))]).filter(c => c[1]);
+  let cur, queued = false;
+  const update = () => {
+    queued = false;
+    if (getComputedStyle(row).display === 'none') return;
+    const atEnd = innerHeight + scrollY >= document.documentElement.scrollHeight - 4;
+    let next = null;
+    for (const [a, el] of chips) if (atEnd || el.getBoundingClientRect().top < innerHeight * 0.4) next = a;
+    if (next === cur) return;
+    if (cur) cur.classList.remove('on');
+    cur = next;
+    if (!cur) return;
+    cur.classList.add('on');
+    const l = cur.offsetLeft - 20, r = cur.offsetLeft + cur.offsetWidth + 20 - row.clientWidth;
+    if (row.scrollLeft > l) row.scrollTo({ left: l, behavior: 'smooth' });
+    else if (row.scrollLeft < r) row.scrollTo({ left: r, behavior: 'smooth' });
+  };
+  const queue = () => { if (!queued) { queued = true; requestAnimationFrame(update); } };
+  addEventListener('scroll', queue, { passive: true });
+  addEventListener('resize', queue);
+  update();
+})();
+</script>
 </body>
 </html>
