@@ -9,17 +9,17 @@ import difflib
 import sys
 from pathlib import Path
 
-from PIL import Image, ImageChops, ImageDraw
+from PIL import Image, ImageChops, ImageDraw, ImageFilter
 
 RED, GREEN = (214, 48, 49), (23, 150, 60)
 
 
 def row_keys(img):
     """One key per pixel row; rows that look the same get the same key."""
-    small = img.convert("L").resize((max(1, img.width // 8), img.height), Image.BOX)
+    small = img.convert("L").resize((max(1, img.width // 2), img.height), Image.BOX)
     data, w = small.tobytes(), small.width
-    # Rounding to 4 levels hides tiny antialiasing differences between the two builds.
-    return [bytes(v >> 6 for v in data[y * w:(y + 1) * w]) for y in range(small.height)]
+    # Rounding to 8 levels hides tiny antialiasing differences between the two builds.
+    return [bytes(v >> 5 for v in data[y * w:(y + 1) * w]) for y in range(small.height)]
 
 
 def bands(rows, gap=16, least=8):
@@ -49,7 +49,8 @@ def frame(img, rows, color):
     over = Image.new("RGBA", img.size, (0, 0, 0, 0))
     draw = ImageDraw.Draw(over)
     pad, stroke = 6, max(3, img.width // 360)
-    for top, bottom in bands(rows):
+    # Pieces of one change close together (a blank row between them matches anything) get one frame.
+    for top, bottom in bands(rows, gap=48):
         left, right = columns(img, top, bottom)
         box = (max(0, left - pad), max(0, top - pad), min(img.width - 1, right + pad), min(img.height - 1, bottom + pad))
         draw.rectangle(box, fill=color + (28,), outline=color + (255,), width=stroke)
@@ -63,33 +64,36 @@ def looks_same(before, after, rows_a, rows_b):
     if abs(ha - hb) > 3 or before.width != after.width:
         return False
     h = min(ha, hb)
-    pa = before.crop((0, rows_a[0], before.width, rows_a[0] + h)).convert("L")
-    pb = after.crop((0, rows_b[0], after.width, rows_b[0] + h)).convert("L")
-    diff = ImageChops.difference(pa, pb).point(lambda v: 255 if v > 60 else 0)
-    # Changed text or pictures leave many strongly different pixels; a shifted edge leaves few.
-    return sum(diff.histogram()[255:]) < pa.width * h * 0.004
+    # Blurred, an edge that moved by part of a pixel differs only a little; new text still a lot.
+    soft = ImageFilter.GaussianBlur(2)
+    pa = before.crop((0, rows_a[0], before.width, rows_a[0] + h)).convert("L").filter(soft)
+    pb = after.crop((0, rows_b[0], after.width, rows_b[0] + h)).convert("L").filter(soft)
+    diff = ImageChops.difference(pa, pb).point(lambda v: 255 if v > 40 else 0)
+    # One changed letter leaves 35 or more strongly different pixels; a shifted edge, under 30.
+    return sum(diff.histogram()[255:]) < 30
 
 
-def unchanged_band(src, dst, top, bottom, shift):
-    """True when rows top..bottom of src appear in dst a few px from top + shift."""
+def unchanged_band(src, dst, top, bottom, shifts):
+    """True when rows top..bottom of src appear in dst at one of the page's shifts (how far
+    matching parts moved between the two screenshots), give or take a few px."""
     h = bottom - top + 1
-    for d in range(-4, 5):
-        t = top + shift + d
-        if t < 0 or t + h > dst.height:
-            continue
-        if looks_same(src, dst, (top, top + h), (t, t + h)):
-            return True
+    for shift in shifts:
+        for d in range(-4, 5):
+            t = top + shift + d
+            if 0 <= t and t + h <= dst.height and looks_same(src, dst, (top, top + h), (t, t + h)):
+                return True
     return False
 
 
 def frame_changes(src, dst, rows, shifts, color):
-    """Frames the bands of src rows that changed, leaving out bands found in dst nearby."""
+    """Frames the bands of src rows that changed, leaving out bands found in dst."""
     keep = set()
     for top, bottom in bands(rows):
-        # How far src rows had moved in dst just above this band.
-        shift = next((sh for start, sh in reversed(shifts) if start <= top), 0)
-        if not unchanged_band(src, dst, top, bottom, shift):
-            keep.update(range(top, bottom + 1))
+        # In slices, so a moved section next to a new one is not framed with it.
+        for t in range(top, bottom + 1, 32):
+            b = min(bottom, t + 31)
+            if not unchanged_band(src, dst, t, b, shifts):
+                keep.update(range(t, b + 1))
     return frame(src, keep, color)
 
 
@@ -98,14 +102,14 @@ def highlight(before, after):
     a, b = row_keys(before), row_keys(after)
     gone, new, shift_a, shift_b = set(), set(), [], []
     for tag, i1, i2, j1, j2 in difflib.SequenceMatcher(None, a, b, autojunk=False).get_opcodes():
-        if tag == "equal":
-            shift_a.append((i1, j1 - i1))
-            shift_b.append((j1, i1 - j1))
+        if tag == "equal" and i2 - i1 >= 20:
+            shift_a.append(j1 - i1)
+            shift_b.append(i1 - j1)
         if tag in ("replace", "delete"):
             gone.update(range(i1, i2))
         if tag in ("replace", "insert"):
             new.update(range(j1, j2))
-    return frame_changes(before, after, gone, shift_a, RED), frame_changes(after, before, new, shift_b, GREEN)
+    return frame_changes(before, after, gone, sorted(set(shift_a)), RED), frame_changes(after, before, new, sorted(set(shift_b)), GREEN)
 
 
 base, head, out = (Path(a) for a in sys.argv[1:4])
