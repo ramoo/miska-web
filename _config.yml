@@ -8,3 +8,6 @@ kramdown:
 exclude:
   - README.md
   - scripts
+# Sitemap for search engines (/sitemap.xml), a plugin GitHub Pages supports; robots.txt points to it.
+plugins:
+  - jekyll-sitemap
