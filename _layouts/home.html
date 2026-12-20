@@ -4,7 +4,7 @@
 <html lang="{{ page.lang }}">
 <head>
 {% include head.html %}
-  <link rel="stylesheet" href="/assets/home.css">
+  <link rel="stylesheet" href="/assets/home.css?v={{ site.time | date: '%s' }}">
   <link rel="preload" href="/assets/home/{{ t.hero_photo }}.webp" as="image">
 </head>
 <body class="home">
