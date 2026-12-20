@@ -57,6 +57,47 @@ cs:
   coach_text: Chystáme verzi, ve které uvidíte, co klienti jedí, a pošlete jim plán. Napište nám a ozveme se jako prvním.
   coach_link: Mám zájem
   coach_subject: Miska pro trenéry a nutriční specialisty
+  more_eyebrow: Co dalšího umí
+  more_h2: Zapisování bez námahy
+  more:
+    - [barcode, Čárový kód, "Výrobek se nenašel? Vyfoťte nutriční tabulku."]
+    - [mic, Hlasem, "Řekněte, co jste snědli, třeba „2 rohlíky“."]
+    - [copy, Jedním klepnutím, "Nedávná a oblíbená jídla, nebo celý včerejšek."]
+    - [bolt, Rychlý zápis, Spěcháte? Zapište rovnou jen kalorie.]
+    - [chart, Historie, "Tři měsíce týden po týdnu, i dny v cíli."]
+    - [scale, Váha, Zapisujte si váhu a sledujte trend.]
+    - [bell, Večerní připomínka, "Jemná, a jen když o ni stojíte."]
+    - [backup, Záloha, Uložte ji do souboru a obnovte v novém telefonu.]
+    - [palette, Po vašem, "Světlý i tmavý režim, tři barevné motivy, kcal nebo kJ."]
+  price_eyebrow: Zdarma i Premium
+  price_h2: Základ je zdarma
+  price_lead: Bez reklam v obou verzích. Cenu ve vaší měně ukáže Google Play.
+  free_name: Zdarma
+  free_note: navždy
+  free:
+    - Ruční zápis, vyhledávání a čárové kódy
+    - Nutriční tabulka z fotky
+    - Historie, graf a váha
+    - Jedno jídlo hlasem („2 rohlíky“) bez omezení
+    - 5 rozpoznání z fotky a 3 zápisy celého jídla hlasem na vyzkoušení
+  premium_name: Premium
+  premium_note: měsíčně nebo ročně
+  premium:
+    - Rozpoznání z fotky bez počítání
+    - Hlasový zápis, který pochopí celé jídlo v jedné větě
+    - Prvních 7 dní zdarma
+    - Zrušíte kdykoli v Google Play
+  faq_eyebrow: Časté otázky
+  faq_h2: Na co se lidé ptají
+  faq:
+    - [Je Miska zdarma?, "Ano, základ je zdarma a bez reklam. Rozpoznání z fotky a zápis celého jídla hlasem si můžete vyzkoušet a s Premium je máte bez omezení."]
+    - [Bude Miska i na iPhone?, "Zatím je jen pro Android. Verze pro iPhone má přijít brzy po ní."]
+    - [Potřebuji účet?, Ne. Miska funguje bez registrace a všechno si pamatuje ve vašem telefonu.]
+    - [Jak přesné je to z fotky?, "Je to odhad. Miska pozná jídlo a běžnou porci a hodnoty bere z ověřených databází. Vy výsledek zkontrolujete a porci případně upravíte jedním klepnutím."]
+    - [Co z telefonu odchází?, "Jen to, co je potřeba: fotka nebo vyslovená věta k rozpoznání, bez vašeho jména a profilu, a po rozpoznání se smaže. Dále anonymní hlášení o pádech a počty používání, které můžete v Nastavení vypnout. Podrobně v <a href=\"/cs/soukromi/\">zásadách ochrany soukromí</a>."]
+    - [Funguje bez internetu?, "Vyhledávání a ruční zápis ano. Rozpoznání fotky nebo vysloveného jídla a dohledání čárového kódu potřebují připojení."]
+    - [Je to lékařská aplikace?, "Ne. Miska dává odhady, které pomáhají jíst s větším rozmyslem. Máte-li zdravotní potíže, poraďte se o stravě s lékařem nebo nutričním terapeutem."]
+
 en:
   nav_how: How it works
   nav_coaches: For coaches and nutritionists
@@ -115,3 +156,43 @@ en:
   coach_text: We're working on a version where you can see what your clients eat and send them a meal plan. Get in touch and you'll hear first.
   coach_link: I'm interested
   coach_subject: Miska for coaches and nutritionists
+  more_eyebrow: More ways to log
+  more_h2: Logging without the effort
+  more:
+    - [barcode, Barcodes, Product not found? Snap the nutrition label.]
+    - [mic, Voice, "Say what you ate, like “2 rolls”."]
+    - [copy, One tap, "Recent and favorite meals, or all of yesterday."]
+    - [bolt, Quick add, In a hurry? Log just the calories.]
+    - [chart, History, "Three months, week by week, with your days on target."]
+    - [scale, Weight, Log your weight and follow the trend.]
+    - [bell, Evening reminder, "A gentle one, only if you want it."]
+    - [backup, Backup, Save it to a file and restore it on a new phone.]
+    - [palette, Your way, "Light and dark mode, three color themes, metric or US units, kcal or kJ."]
+  price_eyebrow: Free and Premium
+  price_h2: The basics are free
+  price_lead: No ads in either. Google Play shows the price in your currency.
+  free_name: Free
+  free_note: forever
+  free:
+    - Manual logging, search and barcodes
+    - Nutrition labels from a photo
+    - History, chart and weight
+    - One food at a time by voice (“2 rolls”), no limit
+    - 5 photo recognitions and 3 whole-meal voice entries to try
+  premium_name: Premium
+  premium_note: monthly or yearly
+  premium:
+    - Photo recognition without counting
+    - Voice entries that understand a whole meal in one sentence
+    - First 7 days free
+    - Cancel any time in Google Play
+  faq_eyebrow: Questions
+  faq_h2: What people ask
+  faq:
+    - [Is Miska free?, "Yes, the basics are free and there are no ads. You can try photo recognition and whole-meal voice entries, and Premium makes them unlimited."]
+    - [Is there an iPhone version?, Not yet. Miska starts on Android and an iPhone version is planned to follow soon after.]
+    - [Do I need an account?, No. Miska works without signing up and keeps everything on your phone.]
+    - [How accurate is the photo?, "It's an estimate. Miska recognizes the dish and a typical portion and takes the values from trusted nutrition databases. You check the result and adjust the portion with one tap if needed."]
+    - [What leaves my phone?, "Only what a feature needs: the photo or spoken sentence to recognize, without your name or profile, deleted once it's done. Plus anonymous crash reports and usage counts, which you can turn off in Settings. The details are in the <a href=\"/privacy/\">privacy policy</a>."]
+    - [Does it work offline?, "Search and manual logging do. Recognizing a photo or a spoken meal and looking up a barcode need a connection."]
+    - [Is it a medical app?, "No. Miska gives estimates to help you eat more mindfully. If you have a health condition, talk to a doctor or a dietitian about your diet."]

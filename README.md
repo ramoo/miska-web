@@ -23,6 +23,10 @@ Both home pages use `_layouts/home.html` with `assets/home.css`. All their texts
 
 The font is Literata, the app's font, served from `assets/fonts/` (SIL Open Font License, `assets/fonts/OFL.txt`), so the site loads nothing from other servers. The site follows the phone's or computer's light or dark mode. On every page the top bar with the logo and the links stays at the top of the window while the page scrolls; links to a section on the page stop below it.
 
+Below the food section the home pages list the other ways to log (`more`), then, after the calm band, Free and Premium (`free`, `premium`; what each includes follows the store listing in the app repository, `docs/store/google-play.md`, and the terms of use; no prices, Google Play shows them) and the questions (`faq`). When the free counts or Premium change in the app, these lines change too.
+
+Shared links show a preview card (`og:` tags in `_includes/head.html`) with `assets/og-en.jpg` or `assets/og-cs.jpg` (1200 × 630 px: logo, headline and the page's hero photo). `jekyll-sitemap`, a plugin GitHub Pages supports, writes `/sitemap.xml`, and `robots.txt` points to it.
+
 There is no Google Play link yet: the store buttons lead to the "coming soon" card, whose button opens an e-mail to support@ramoo.cz. When the app is on Google Play, they get the store link and the official badge.
 
 ## Where the policy text comes from
@@ -40,7 +44,7 @@ Then open http://localhost:4000.
 
 ## Checks on pull requests
 
-`.github/workflows/check-site.yml` runs on every pull request: it builds the site the way GitHub Pages does, checks that every link and picture inside the site exists (`scripts/preview/check_links.py`), and posts one comment with before | after screenshots of the pages that changed (home pages in both languages, desktop and phone, light and dark, and the Czech privacy policy; `scripts/preview/`). The images are kept on a branch `site-preview-pr-<number>`, deleted when the pull request closes. The repository is public, so these Actions minutes are free.
+`.github/workflows/check-site.yml` runs on every pull request: it builds the site the way GitHub Pages does, checks that every link and picture inside the site exists (`scripts/preview/check_links.py`), and posts one comment with before | after screenshots of the pages that changed (home pages in both languages, desktop and phone, light and dark, and the Czech privacy policy; `scripts/preview/`), with the changed places framed, red in before and green in after (`compare.py` matches the rows of the two screenshots like lines in a text diff, so a section added in the middle frames only that section). The images are kept on a branch `site-preview-pr-<number>`, deleted when the pull request closes. The repository is public, so these Actions minutes are free.
 
 ## Domain
 

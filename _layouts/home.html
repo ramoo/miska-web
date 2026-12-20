@@ -80,6 +80,17 @@
     </div>
   </section>
 
+  <section class="more" id="more">
+    <div class="sec-h">
+      <span class="eyebrow">{{ t.more_eyebrow }}</span>
+      <h2>{{ t.more_h2 }}</h2>
+    </div>
+    <ul class="feats">
+      {% for f in t.more %}<li><span class="ic"><svg aria-hidden="true"><use href="#i-{{ f[0] }}"/></svg></span><p><b>{{ f[1] }}</b>{{ f[2] }}</p></li>
+      {% endfor %}
+    </ul>
+  </section>
+
   <section class="calm">
     <div>
       <h2>{{ t.calm_h2 }}</h2>
@@ -90,6 +101,35 @@
       </ul>
     </div>
     <div class="phone"><img src="/assets/home/{{ page.lang }}/home-dark.webp" alt="{{ t.calm_alt }}" width="412" height="947" loading="lazy"></div>
+  </section>
+
+  <section class="price" id="price">
+    <div class="sec-h">
+      <span class="eyebrow">{{ t.price_eyebrow }}</span>
+      <h2>{{ t.price_h2 }}</h2>
+      <p>{{ t.price_lead }}</p>
+    </div>
+    <div class="plans">
+      <div class="plan">
+        <h3>{{ t.free_name }} <small>{{ t.free_note }}</small></h3>
+        <ul>{% for x in t.free %}<li><svg aria-hidden="true"><use href="#i-check"/></svg>{{ x }}</li>{% endfor %}</ul>
+      </div>
+      <div class="plan prem">
+        <h3><svg aria-hidden="true"><use href="#i-star"/></svg>{{ t.premium_name }} <small>{{ t.premium_note }}</small></h3>
+        <ul>{% for x in t.premium %}<li><svg aria-hidden="true"><use href="#i-check"/></svg>{{ x }}</li>{% endfor %}</ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq" id="faq">
+    <div class="sec-h">
+      <span class="eyebrow">{{ t.faq_eyebrow }}</span>
+      <h2>{{ t.faq_h2 }}</h2>
+    </div>
+    <div class="qs">
+      {% for q in t.faq %}<details><summary>{{ q[0] }}</summary><p>{{ q[1] }}</p></details>
+      {% endfor %}
+    </div>
   </section>
 
   <section class="duo">
