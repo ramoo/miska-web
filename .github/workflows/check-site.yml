@@ -97,6 +97,8 @@ jobs:
             echo "Built like GitHub Pages and links checked at ${HEAD_SHA:0:7}."
             echo
             if [ -s shots/compare/changed.txt ]; then
+              echo "Changed places are framed: red in before (gone or changed), green in after (new or changed)."
+              echo
               while read -r name; do
                 echo "<details open><summary><b>$name</b> (before | after)</summary>"
                 echo
