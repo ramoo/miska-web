@@ -5,6 +5,7 @@ title: Privacy policy
 description: What data Miska handles, where it goes and what rights you have.
 permalink: /privacy/
 alternate: /cs/soukromi/
+alternate_sk: /sk/sukromie/
 ---
 
 # Privacy policy

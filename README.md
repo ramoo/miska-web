@@ -1,6 +1,6 @@
 # miska.ramoo.cz
 
-The public website of the Miska app: a presentation home page, the contact, the privacy policy and the terms of use in English and Czech. GitHub Pages builds it with Jekyll from this repository (branch `main`, root folder); there is no build step of our own.
+The public website of the Miska app: a presentation home page, the contact, the privacy policy and the terms of use in English and Czech, and the legal pages also in Slovak (Slovakia asks for Slovak in trade with consumers). GitHub Pages builds it with Jekyll from this repository (branch `main`, root folder); there is no build step of our own.
 
 | Page | Address | Source |
 |------|---------|--------|
@@ -12,8 +12,11 @@ The public website of the Miska app: a presentation home page, the contact, the 
 | Terms of use (Czech) | https://miska.ramoo.cz/cs/podminky/ | `cs/podminky.md` |
 | Operator (English) | https://miska.ramoo.cz/operator/ | `operator.md` |
 | Operator (Czech) | https://miska.ramoo.cz/cs/provozovatel/ | `cs/provozovatel.md` |
+| Privacy policy (Slovak) | https://miska.ramoo.cz/sk/sukromie/ | `sk/sukromie.md` |
+| Terms of use (Slovak) | https://miska.ramoo.cz/sk/podmienky/ | `sk/podmienky.md` |
+| Operator (Slovak) | https://miska.ramoo.cz/sk/prevadzkovatel/ | `sk/prevadzkovatel.md` |
 
-The app links to the two privacy policy addresses and the two terms of use addresses (Premium screen; the English one is also in Google Play), so they must not change.
+The app links to the two privacy policy addresses and the two terms of use addresses (Premium screen; the English one is also in Google Play), so they must not change. The Slovak pages have no home page of their own: their logo leads to the Czech home page, their top bar links to Czech, and the English and Czech legal pages name them only as `hreflang` alternates (`alternate_sk` in the front matter), so the top bar keeps two links on a phone.
 
 The operator's details (name, address, IČO, as § 435 of the Czech Civil Code requires) are on the Operator pages, linked from the footer of every page; the footer itself shows only links and the contact e-mail. The privacy policies name the controller separately.
 
@@ -31,7 +34,7 @@ There is no Google Play link yet: the store buttons lead to the "coming soon" ca
 
 ## Where the policy text comes from
 
-The privacy policy and the terms of use are written in the (private) app repository, `docs/legal/privacy-policy.{en,cs}.md` and `docs/legal/terms-of-use.{en,cs}.md`, next to the features they describe. This repository holds the published copies, with the real controller and contact and a short section on this website. When either changes in the app repository, the same change comes here, with a new date at the top of both pages.
+The privacy policy and the terms of use are written in the (private) app repository, `docs/legal/privacy-policy.{en,cs,sk}.md` and `docs/legal/terms-of-use.{en,cs,sk}.md`, next to the features they describe. This repository holds the published copies, with the real controller and contact and a short section on this website. When either changes in the app repository, the same change comes here, with a new date at the top of every language's page.
 
 ## Preview locally
 

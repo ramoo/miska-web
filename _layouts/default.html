@@ -6,12 +6,15 @@
 <body>
   <header class="site-top">
     <div class="top">
-      <a class="brand" href="{% if page.lang == 'cs' %}/cs/{% else %}/{% endif %}" aria-label="Miska">
+      <a class="brand" href="{% if page.lang == 'cs' or page.lang == 'sk' %}/cs/{% else %}/{% endif %}" aria-label="Miska">
         <img class="logo logo-light" src="/assets/miska-light.svg" alt="Miska" width="160" height="48">
         <img class="logo logo-dark" src="/assets/miska-dark.svg" alt="" width="160" height="48">
       </a>
       <nav>
-        {% if page.lang == 'cs' %}
+        {% if page.lang == 'sk' %}
+        <a href="/sk/sukromie/">Súkromie</a>
+        <a href="{{ page.alternate_cs }}" hreflang="cs" lang="cs">Česky</a>
+        {% elsif page.lang == 'cs' %}
         <a href="/cs/soukromi/">Soukromí</a>
         <a href="{{ page.alternate | default: '/' }}" hreflang="en" lang="en">English</a>
         {% else %}

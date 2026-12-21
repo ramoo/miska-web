@@ -5,6 +5,7 @@ title: Zásady ochrany soukromí
 description: S jakými údaji Miska pracuje, kam je posílá a jaká máte práva.
 permalink: /cs/soukromi/
 alternate: /privacy/
+alternate_sk: /sk/sukromie/
 ---
 
 # Zásady ochrany soukromí
