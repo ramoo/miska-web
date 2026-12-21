@@ -5,6 +5,7 @@ title: Operator
 description: Who runs the Miska app and this website, and how to reach us.
 permalink: /operator/
 alternate: /cs/provozovatel/
+alternate_sk: /sk/prevadzkovatel/
 ---
 
 # Operator

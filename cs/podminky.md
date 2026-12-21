@@ -5,6 +5,7 @@ title: Podmínky užívání
 description: Co je v Misce zdarma, jak funguje Premium a jeho zkušební doba a co můžete očekávat.
 permalink: /cs/podminky/
 alternate: /terms/
+alternate_sk: /sk/podmienky/
 ---
 
 # Podmínky užívání

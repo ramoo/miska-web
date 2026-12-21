@@ -5,6 +5,7 @@ title: Terms of use
 description: What is free in Miska, how Premium and its free trial work, and what we and you can expect.
 permalink: /terms/
 alternate: /cs/podminky/
+alternate_sk: /sk/podmienky/
 ---
 
 # Terms of use
