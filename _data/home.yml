@@ -95,7 +95,7 @@ cs:
     - [Bude Miska i na iPhone?, "Zatím je jen pro Android. Verze pro iPhone má přijít brzy po ní."]
     - [Potřebuji účet?, Ne. Miska funguje bez registrace a všechno si pamatuje ve vašem telefonu.]
     - [Jak přesné je to z fotky?, "Je to odhad. Miska pozná jídlo a běžnou porci a hodnoty bere z ověřených databází. Vy výsledek zkontrolujete a porci případně upravíte jedním klepnutím."]
-    - [Co z telefonu odchází?, "Jen to, co je potřeba: fotka nebo vyslovená věta k rozpoznání, bez vašeho jména a profilu, a po rozpoznání se smaže. Dále anonymní hlášení o pádech a počty používání, které můžete v Nastavení vypnout. Podrobně v <a href=\"/cs/soukromi/\">zásadách ochrany soukromí</a>."]
+    - [Co z telefonu odchází?, "Jen to, co je potřeba: fotka nebo vyslovená věta k rozpoznání, bez vašeho jména a profilu, a po rozpoznání se smaže. Dále anonymní hlášení o pádech a počty používání, jen pokud je povolíte, a v Nastavení je můžete kdykoli vypnout. Podrobně v <a href=\"/cs/soukromi/\">zásadách ochrany soukromí</a>."]
     - [Funguje bez internetu?, "Vyhledávání a ruční zápis ano. Rozpoznání fotky nebo vysloveného jídla a dohledání čárového kódu potřebují připojení."]
     - [Je to lékařská aplikace?, "Ne. Miska dává odhady, které pomáhají jíst s větším rozmyslem. Máte-li zdravotní potíže, poraďte se o stravě s lékařem nebo nutričním terapeutem."]
 
@@ -195,6 +195,6 @@ en:
     - [Is there an iPhone version?, Not yet. Miska starts on Android and an iPhone version is planned to follow soon after.]
     - [Do I need an account?, No. Miska works without signing up and keeps everything on your phone.]
     - [How accurate is the photo?, "It's an estimate. Miska recognizes the dish and a typical portion and takes the values from trusted nutrition databases. You check the result and adjust the portion with one tap if needed."]
-    - [What leaves my phone?, "Only what a feature needs: the photo or spoken sentence to recognize, without your name or profile, deleted once it's done. Plus anonymous crash reports and usage counts, which you can turn off in Settings. The details are in the <a href=\"/privacy/\">privacy policy</a>."]
+    - [What leaves my phone?, "Only what a feature needs: the photo or spoken sentence to recognize, without your name or profile, deleted once it's done. Plus anonymous crash reports and usage counts, only if you allow them, and you can turn them off in Settings any time. The details are in the <a href=\"/privacy/\">privacy policy</a>."]
     - [Does it work offline?, "Search and manual logging do. Recognizing a photo or a spoken meal and looking up a barcode need a connection."]
     - [Is it a medical app?, "No. Miska gives estimates to help you eat more mindfully. If you have a health condition, talk to a doctor or a dietitian about your diet."]
