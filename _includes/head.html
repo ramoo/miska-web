@@ -7,17 +7,18 @@
   <link rel="apple-touch-icon" href="/assets/icon.png">
   <link rel="preload" href="/assets/fonts/literata-400.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/style.css?v={{ site.time | date: '%s' }}">
-  {% if page.lang == 'sk' %}<link rel="alternate" hreflang="en" href="{{ site.url }}{{ page.alternate }}">
+  {% if page.lang == 'sk' or page.lang == 'pl' %}<link rel="alternate" hreflang="en" href="{{ site.url }}{{ page.alternate }}">
   <link rel="alternate" hreflang="cs" href="{{ site.url }}{{ page.alternate_cs }}">{% elsif page.alternate %}<link rel="alternate" hreflang="{% if page.lang == 'cs' %}en{% else %}cs{% endif %}" href="{{ site.url }}{{ page.alternate }}">{% endif %}
   {% if page.alternate_sk %}<link rel="alternate" hreflang="sk" href="{{ site.url }}{{ page.alternate_sk }}">{% endif %}
-  {%- assign og_lang = page.lang | default: 'en' %}{% if og_lang == 'sk' %}{% assign og_lang = 'cs' %}{% endif %}
+  {% if page.alternate_pl %}<link rel="alternate" hreflang="pl" href="{{ site.url }}{{ page.alternate_pl }}">{% endif %}
+  {%- assign og_lang = page.lang | default: 'en' %}{% if og_lang == 'sk' %}{% assign og_lang = 'cs' %}{% elsif og_lang == 'pl' %}{% assign og_lang = 'en' %}{% endif %}
   <link rel="canonical" href="{{ site.url }}{{ page.url }}">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Miska">
   <meta property="og:title" content="{% if page.title %}{{ page.title }} · {% endif %}Miska">
   <meta property="og:description" content="{{ page.description }}">
   <meta property="og:url" content="{{ site.url }}{{ page.url }}">
-  <meta property="og:locale" content="{% if page.lang == 'sk' %}sk_SK{% elsif og_lang == 'cs' %}cs_CZ{% else %}en_US{% endif %}">
+  <meta property="og:locale" content="{% if page.lang == 'sk' %}sk_SK{% elsif page.lang == 'pl' %}pl_PL{% elsif og_lang == 'cs' %}cs_CZ{% else %}en_US{% endif %}">
   <meta property="og:image" content="{{ site.url }}/assets/og-{{ og_lang }}.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">

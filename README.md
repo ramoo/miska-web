@@ -15,8 +15,11 @@ The public website of the Miska app: a presentation home page, the contact, the 
 | Privacy policy (Slovak) | https://miska.ramoo.cz/sk/sukromie/ | `sk/sukromie.md` |
 | Terms of use (Slovak) | https://miska.ramoo.cz/sk/podmienky/ | `sk/podmienky.md` |
 | Operator (Slovak) | https://miska.ramoo.cz/sk/prevadzkovatel/ | `sk/prevadzkovatel.md` |
+| Privacy policy (Polish) | https://miska.ramoo.cz/pl/prywatnosc/ | `pl/prywatnosc.md` |
+| Terms of use (Polish) | https://miska.ramoo.cz/pl/warunki/ | `pl/warunki.md` |
+| Operator (Polish) | https://miska.ramoo.cz/pl/operator/ | `pl/operator.md` |
 
-The app links to the two privacy policy addresses and the two terms of use addresses (Premium screen; the English one is also in Google Play), so they must not change. The Slovak pages have no home page of their own: their logo leads to the Czech home page, their top bar links to Czech, and the English and Czech legal pages name them only as `hreflang` alternates (`alternate_sk` in the front matter), so the top bar keeps two links on a phone.
+The app links to the two privacy policy addresses and the two terms of use addresses (Premium screen; the English one is also in Google Play), so they must not change. The Slovak pages have no home page of their own: their logo leads to the Czech home page, their top bar links to Czech, and the English and Czech legal pages name them only as `hreflang` alternates (`alternate_sk` in the front matter), so the top bar keeps two links on a phone. The Polish pages work the same way, except that their logo leads to the English home page and their top bar links to English (`alternate_pl`).
 
 The operator's details (name, address, IČO, as § 435 of the Czech Civil Code requires) are on the Operator pages, linked from the footer of every page; the footer itself shows only links and the contact e-mail. The privacy policies name the controller separately.
 

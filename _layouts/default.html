@@ -14,6 +14,9 @@
         {% if page.lang == 'sk' %}
         <a href="/sk/sukromie/">Súkromie</a>
         <a href="{{ page.alternate_cs }}" hreflang="cs" lang="cs">Česky</a>
+        {% elsif page.lang == 'pl' %}
+        <a href="/pl/prywatnosc/">Prywatność</a>
+        <a href="{{ page.alternate | default: '/' }}" hreflang="en" lang="en">English</a>
         {% elsif page.lang == 'cs' %}
         <a href="/cs/soukromi/">Soukromí</a>
         <a href="{{ page.alternate | default: '/' }}" hreflang="en" lang="en">English</a>
