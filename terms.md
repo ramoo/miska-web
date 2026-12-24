@@ -6,6 +6,7 @@ description: What is free in Miska, how Premium and its free trial work, and wha
 permalink: /terms/
 alternate: /cs/podminky/
 alternate_sk: /sk/podmienky/
+alternate_pl: /pl/warunki/
 ---
 
 # Terms of use

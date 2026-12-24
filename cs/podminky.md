@@ -6,6 +6,7 @@ description: Co je v Misce zdarma, jak funguje Premium a jeho zkušební doba a 
 permalink: /cs/podminky/
 alternate: /terms/
 alternate_sk: /sk/podmienky/
+alternate_pl: /pl/warunki/
 ---
 
 # Podmínky užívání

@@ -6,6 +6,7 @@ description: Kdo provozuje aplikaci Miska a tento web a jak nás kontaktovat.
 permalink: /cs/provozovatel/
 alternate: /operator/
 alternate_sk: /sk/prevadzkovatel/
+alternate_pl: /pl/operator/
 ---
 
 # Provozovatel

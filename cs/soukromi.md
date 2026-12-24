@@ -6,6 +6,7 @@ description: S jakými údaji Miska pracuje, kam je posílá a jaká máte práv
 permalink: /cs/soukromi/
 alternate: /privacy/
 alternate_sk: /sk/sukromie/
+alternate_pl: /pl/prywatnosc/
 ---
 
 # Zásady ochrany soukromí
