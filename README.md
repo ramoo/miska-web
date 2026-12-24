@@ -18,10 +18,16 @@ The public website of the Miska app: a presentation home page, the contact, the 
 | Privacy policy (Polish) | https://miska.ramoo.cz/pl/prywatnosc/ | `pl/prywatnosc.md` |
 | Terms of use (Polish) | https://miska.ramoo.cz/pl/warunki/ | `pl/warunki.md` |
 | Operator (Polish) | https://miska.ramoo.cz/pl/operator/ | `pl/operator.md` |
+| Product packs (English) | https://miska.ramoo.cz/product-packs/ | `product-packs.md` |
+| Product packs (Czech) | https://miska.ramoo.cz/cs/balicky-vyrobku/ | `cs/balicky-vyrobku.md` |
+| Product packs (Slovak) | https://miska.ramoo.cz/sk/balicky-vyrobkov/ | `sk/balicky-vyrobkov.md` |
+| Product packs (Polish) | https://miska.ramoo.cz/pl/pakiety-produktow/ | `pl/pakiety-produktow.md` |
 
 The app links to the two privacy policy addresses and the two terms of use addresses (Premium screen; the English one is also in Google Play), so they must not change. The Slovak pages have no home page of their own: their logo leads to the Czech home page, their top bar links to Czech, and the English and Czech legal pages name them only as `hreflang` alternates (`alternate_sk` in the front matter), so the top bar keeps two links on a phone. The Polish pages work the same way, except that their logo leads to the English home page and their top bar links to English (`alternate_pl`).
 
 The operator's details (name, address, IČO, as § 435 of the Czech Civil Code requires) are on the Operator pages, linked from the footer of every page; the footer itself shows only links and the contact e-mail. The privacy policies name the controller separately.
+
+The Product packs pages say what the app's product packs are, credit Open Food Facts and offer the packs for download under the ODbL, as that licence asks for a database made from another one. They link to the public files on the app's production backend, so they change if that address changes (`packsBaseUrl` in `src/foods/productPacks.ts` of the app repository). The app's About screen is to link to them, so their addresses must not change either.
 
 ## Home page
 
