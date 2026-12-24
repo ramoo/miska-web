@@ -2,7 +2,7 @@
 layout: default
 lang: en
 title: Consumer health data privacy policy
-description: For residents of Washington and other US states with consumer health data laws: what health-related data Miska handles and your rights.
+description: "For residents of Washington and other US states with consumer health data laws: what health-related data Miska handles and your rights."
 permalink: /consumer-health-data/
 ---
 
