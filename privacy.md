@@ -11,7 +11,7 @@ alternate_pl: /pl/prywatnosc/
 
 # Privacy policy
 
-<p class="meta">Miska · Last updated: 21 December 2026</p>
+<p class="meta">Miska · Last updated: 26 December 2026</p>
 
 Miska is an app for keeping track of what you eat. This policy says what data the app handles, where the data goes and what rights you have. In short: your meals, weight and profile stay on your phone. Only the things needed for a feature leave the phone: a meal photo you want analysed, the text of a meal you say aloud, a scanned barcode, a problem report you send, and technical crash reports and anonymous usage counts, which you can turn off. We show no ads and we do not sell data.
 
@@ -108,6 +108,7 @@ This website (miska.ramoo.cz) uses no cookies, no analytics and no fonts or scri
 - Daily counts of analyses (how many photos, spoken meals and label photos you sent that day): 7 days.
 - Records of analyses and the anonymous user ID: until you use **Delete my data**, or until 12 months pass without you using the app, when we delete them automatically, including the record at RevenueCat.
 - The count of free photos used on your phone (stored only as the keyed hash of the device identifier): 12 months after the last photo, also after Delete my data, so deleting your data does not renew the free photos.
+- The count of photos the AI provider refused as harmful, and a pause of photos it caused (stored as the keyed hash of the device identifier, never the photo): 30 days after the last such photo, also after Delete my data. We keep it to protect the service from abuse.
 - Crash reports: at most 90 days in Sentry.
 - Downloads of product packs: only in the server's technical logs, for a short time.
 - Problem reports: until 180 days after we close them (fixed, not a bug or already known), or until you use **Delete my data**; a screenshot is deleted as soon as its report is closed. The daily count of reports: 7 days.
@@ -118,7 +119,7 @@ This website (miska.ramoo.cz) uses no cookies, no analytics and no fonts or scri
 
 ## Deleting your data
 
-**Settings → Delete my data** deletes all data on the phone and the anonymous user with its records and problem reports on our server, including the record at RevenueCat. Only the count of free photos used on your phone stays (as the keyed hash, for 12 months after the last photo), so deleting your data does not renew the free photos. An active subscription must be cancelled in Google Play, and the app says so. Backup files you saved yourself are not touched, so delete them yourself.
+**Settings → Delete my data** deletes all data on the phone and the anonymous user with its records and problem reports on our server, including the record at RevenueCat. Only the count of free photos used on your phone stays (as the keyed hash, for 12 months after the last photo), so deleting your data does not renew the free photos, and any count of photos refused as harmful, for 30 days. An active subscription must be cancelled in Google Play, and the app says so. Backup files you saved yourself are not touched, so delete them yourself.
 
 ## Transfers outside the EU
 

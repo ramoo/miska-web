@@ -10,7 +10,7 @@ alternate_cs: /cs/soukromi/
 
 # Zásady ochrany súkromia
 
-<p class="meta">Miska · Posledná zmena: 21. 12. 2026</p>
+<p class="meta">Miska · Posledná zmena: 26. 12. 2026</p>
 
 Miska je aplikácia na sledovanie toho, čo jete. Tieto zásady opisujú, s akými údajmi aplikácia pracuje, kam ich posiela a aké máte práva. Stručne: jedlá, váha a profil zostávajú vo vašom telefóne. Von odchádza len to, čo daná funkcia potrebuje: fotka jedla, ktorú chcete analyzovať, text jedla, ktoré poviete nahlas, naskenovaný čiarový kód, hlásenie problému, ktoré pošlete, a technické hlásenia o chybách a anonymné štatistiky používania, ktoré môžete vypnúť. Nezobrazujeme reklamy a údaje nepredávame.
 
@@ -107,6 +107,7 @@ Tento web (miska.ramoo.cz) nepoužíva cookies, analytiku ani písma či skripty
 - Denné počty analýz (koľko fotiek, povedaných jedál a fotiek etikiet ste v ten deň poslali): 7 dní.
 - Záznamy o analýzach a anonymné ID: kým nepoužijete **Vymazať moje údaje**, alebo 12 mesiacov od chvíle, keď ste aplikáciu naposledy použili; potom ich automaticky vymažeme vrátane záznamu v službe RevenueCat.
 - Počet využitých fotiek zadarmo vo vašom telefóne (uložený len ako kľúčovaný odtlačok identifikátora zariadenia): 12 mesiacov od poslednej fotky, aj po Vymazať moje údaje, aby sa vymazaním údajov nedali fotky zadarmo obnoviť.
+- Počet fotiek, ktoré poskytovateľ AI odmietol ako závadné, a z toho vyplývajúce pozastavenie fotenia (uložené ako kľúčovaný odtlačok identifikátora zariadenia, nikdy nie fotka): 30 dní od poslednej takej fotky, aj po Vymazať moje údaje. Uchovávame ho, aby sme službu chránili pred zneužitím.
 - Hlásenia o chybách: najviac 90 dní v službe Sentry.
 - Sťahovanie balíčkov výrobkov: len krátko v technických záznamoch servera.
 - Hlásenia problémov: do 180 dní od chvíle, keď ich uzavrieme (opravené, nie je chyba alebo už vieme), alebo kým nepoužijete **Vymazať moje údaje**; snímka obrazovky sa vymaže hneď pri uzavretí hlásenia. Denný počet hlásení: 7 dní.
@@ -117,7 +118,7 @@ Tento web (miska.ramoo.cz) nepoužíva cookies, analytiku ani písma či skripty
 
 ## Vymazanie údajov
 
-**Nastavenia → Vymazať moje údaje** vymaže všetky údaje v telefóne aj anonymného používateľa s jeho záznamami a hláseniami problémov na našom serveri vrátane záznamu v službe RevenueCat. Zostane len počet využitých fotiek zadarmo vo vašom telefóne (ako kľúčovaný odtlačok, 12 mesiacov od poslednej fotky), aby sa vymazaním údajov nedali fotky zadarmo obnoviť. Aktívne predplatné treba zrušiť v Google Play, na čo vás aplikácia upozorní. Súbory zálohy, ktoré ste si uložili sami, zostanú, takže ich vymažte sami.
+**Nastavenia → Vymazať moje údaje** vymaže všetky údaje v telefóne aj anonymného používateľa s jeho záznamami a hláseniami problémov na našom serveri vrátane záznamu v službe RevenueCat. Zostane len počet využitých fotiek zadarmo vo vašom telefóne (ako kľúčovaný odtlačok, 12 mesiacov od poslednej fotky), aby sa vymazaním údajov nedali fotky zadarmo obnoviť, a prípadný počet fotiek odmietnutých ako závadné, 30 dní. Aktívne predplatné treba zrušiť v Google Play, na čo vás aplikácia upozorní. Súbory zálohy, ktoré ste si uložili sami, zostanú, takže ich vymažte sami.
 
 ## Prenos mimo EÚ
 
