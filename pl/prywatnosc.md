@@ -10,7 +10,7 @@ alternate_cs: /cs/soukromi/
 
 # Polityka prywatności
 
-<p class="meta">Miska · Ostatnia zmiana: 24.12.2026</p>
+<p class="meta">Miska · Ostatnia zmiana: 26.12.2026</p>
 
 Miska to aplikacja do śledzenia tego, co jesz. Ta polityka opisuje, z jakimi danymi pracuje aplikacja, dokąd je wysyła i jakie masz prawa. W skrócie: twoje posiłki, waga i profil zostają w twoim telefonie. Na zewnątrz trafia tylko to, czego potrzebuje dana funkcja: zdjęcie posiłku, które chcesz przeanalizować, tekst posiłku, który mówisz na głos, zeskanowany kod kreskowy, zgłoszenie problemu, które wysyłasz, oraz techniczne raporty o błędach i anonimowe statystyki użycia, które możesz wyłączyć. Nie wyświetlamy reklam i nie sprzedajemy danych.
 
@@ -107,6 +107,7 @@ Ta strona (miska.ramoo.cz) nie używa plików cookie, analityki ani czcionek czy
 - Dzienne liczby analiz (ile zdjęć, posiłków mówionych na głos i zdjęć etykiet wysłano danego dnia): 7 dni.
 - Zapisy analiz i anonimowy identyfikator: do użycia **Usuń moje dane** albo przez 12 miesięcy od ostatniego użycia aplikacji; potem usuwamy je automatycznie, razem z zapisem w RevenueCat.
 - Liczba wykorzystanych darmowych zdjęć w twoim telefonie (przechowywana tylko jako skrót z kluczem identyfikatora urządzenia): 12 miesięcy od ostatniego zdjęcia, także po Usuń moje dane, by usunięcie danych nie odnawiało darmowych zdjęć.
+- Liczba zdjęć odrzuconych przez dostawcę AI jako szkodliwe i wynikające z niej wstrzymanie zdjęć (przechowywane jako skrót z kluczem identyfikatora urządzenia, nigdy samo zdjęcie): 30 dni od ostatniego takiego zdjęcia, także po Usuń moje dane. Przechowujemy ją, by chronić usługę przed nadużyciami.
 - Raporty o błędach: najwyżej 90 dni w Sentry.
 - Pobrania pakietów produktów: tylko krótko w logach technicznych serwera.
 - Zgłoszenia problemów: do 180 dni od ich zamknięcia (naprawione, to nie błąd lub już wiemy) albo do użycia **Usuń moje dane**; zrzut ekranu jest usuwany od razu przy zamknięciu zgłoszenia. Dzienna liczba zgłoszeń: 7 dni.
@@ -117,7 +118,7 @@ Ta strona (miska.ramoo.cz) nie używa plików cookie, analityki ani czcionek czy
 
 ## Usuwanie danych
 
-**Ustawienia → Usuń moje dane** usuwa wszystkie dane w telefonie oraz anonimowego użytkownika z jego zapisami i zgłoszeniami problemów na naszym serwerze, razem z zapisem w RevenueCat. Zostaje tylko liczba wykorzystanych darmowych zdjęć w twoim telefonie (jako skrót z kluczem, przez 12 miesięcy od ostatniego zdjęcia), by usunięcie danych nie odnawiało darmowych zdjęć. Aktywną subskrypcję trzeba anulować w Google Play, o czym aplikacja przypomni. Pliki kopii zapasowej, które zapisano samodzielnie, zostają, więc usuń je samodzielnie.
+**Ustawienia → Usuń moje dane** usuwa wszystkie dane w telefonie oraz anonimowego użytkownika z jego zapisami i zgłoszeniami problemów na naszym serwerze, razem z zapisem w RevenueCat. Zostaje tylko liczba wykorzystanych darmowych zdjęć w twoim telefonie (jako skrót z kluczem, przez 12 miesięcy od ostatniego zdjęcia), by usunięcie danych nie odnawiało darmowych zdjęć, oraz ewentualna liczba zdjęć odrzuconych jako szkodliwe, przez 30 dni. Aktywną subskrypcję trzeba anulować w Google Play, o czym aplikacja przypomni. Pliki kopii zapasowej, które zapisano samodzielnie, zostają, więc usuń je samodzielnie.
 
 ## Przekazywanie poza UE
 
