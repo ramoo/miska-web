@@ -11,7 +11,7 @@ alternate_pl: /pl/prywatnosc/
 
 # Zásady ochrany soukromí
 
-<p class="meta">Miska · Poslední změna: 26. 12. 2026</p>
+<p class="meta">Miska · Poslední změna: 27. 12. 2026</p>
 
 Miska je aplikace pro sledování toho, co jíte. Tyto zásady popisují, s jakými údaji aplikace pracuje, kam je posílá a jaká máte práva. Zkráceně: jídla, váha a profil zůstávají ve vašem telefonu. Ven odchází jen to, co je pro danou funkci potřeba: fotka jídla, kterou chcete analyzovat, text jídla, které řeknete nahlas, naskenovaný čárový kód, hlášení problému, které pošlete, a technická hlášení o pádech a anonymní statistiky používání, které můžete vypnout. Nezobrazujeme reklamy a údaje neprodáváme.
 
@@ -71,7 +71,7 @@ Premium se kupuje přes **Google Play**, které zajišťuje platbu. Údaje o va�
 
 ### Hlášení o pádech
 
-Když aplikace spadne nebo narazí na chybu, pošle technické hlášení službě **Sentry** (Functional Software Inc.) s uložením v EU. Hlášení obsahuje verzi aplikace, model telefonu a verzi systému, obrazovku a místo v kódu, kde chyba nastala, a anonymní ID instalace, podle kterého se počítá, kolika uživatelů se pád týká. **Nikdy neobsahuje** vaše jídla, názvy potravin, váhu, profil, fotky, co jste psali nebo hledali, ani vaši IP adresu. Hlášení se posílají, jen pokud je povolíte: aplikace se zeptá jednou, na konci nastavení (**Pomůžete vylepšit Misku?**). Změnit to můžete kdykoli v **Nastavení → Odesílat hlášení o pádech**.
+Když aplikace spadne nebo narazí na chybu, pošle technické hlášení službě **Sentry** (Functional Software Inc.) s uložením v EU. Hlášení obsahuje verzi aplikace, model telefonu a verzi systému, obrazovku a místo v kódu, kde chyba nastala, a anonymní ID instalace, podle kterého se počítá, kolika uživatelů se pád týká. **Nikdy neobsahuje** vaše jídla, názvy potravin, váhu, profil, fotky, co jste psali nebo hledali, ani vaši IP adresu. Hlášení se posílají, jen pokud je povolíte: aplikace se zeptá jednou, na konci nastavení. Změnit to můžete kdykoli v **Nastavení → Odesílat hlášení o pádech**.
 
 ### Když nám napíšete
 
