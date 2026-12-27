@@ -10,7 +10,7 @@ alternate_cs: /cs/soukromi/
 
 # Polityka prywatności
 
-<p class="meta">Miska · Ostatnia zmiana: 26.12.2026</p>
+<p class="meta">Miska · Ostatnia zmiana: 27.12.2026</p>
 
 Miska to aplikacja do śledzenia tego, co jesz. Ta polityka opisuje, z jakimi danymi pracuje aplikacja, dokąd je wysyła i jakie masz prawa. W skrócie: twoje posiłki, waga i profil zostają w twoim telefonie. Na zewnątrz trafia tylko to, czego potrzebuje dana funkcja: zdjęcie posiłku, które chcesz przeanalizować, tekst posiłku, który mówisz na głos, zeskanowany kod kreskowy, zgłoszenie problemu, które wysyłasz, oraz techniczne raporty o błędach i anonimowe statystyki użycia, które możesz wyłączyć. Nie wyświetlamy reklam i nie sprzedajemy danych.
 
@@ -70,7 +70,7 @@ Premium kupuje się przez **Google Play**, które obsługuje płatność. Nigdy 
 
 ### Raporty o błędach
 
-Gdy aplikacja się zawiesi lub natrafi na błąd, wysyła raport techniczny do **Sentry** (Functional Software Inc.), przechowywany w UE. Raport zawiera wersję aplikacji, model telefonu i wersję systemu, ekran i miejsce w kodzie, gdzie wystąpił błąd, oraz anonimowy identyfikator instalacji, dzięki któremu wiadomo, ilu użytkowników dotyczy awaria. **Nigdy nie zawiera** twoich posiłków, nazw produktów, wagi, profilu, zdjęć, tego, co wpisujesz lub wyszukujesz, ani twojego adresu IP. Raporty są wysyłane tylko wtedy, gdy na to zezwolisz: aplikacja pyta raz, na końcu konfiguracji (**Pomożesz ulepszyć Miskę?**). Możesz to zmienić w każdej chwili w **Ustawieniach → Wysyłaj raporty o błędach**.
+Gdy aplikacja się zawiesi lub natrafi na błąd, wysyła raport techniczny do **Sentry** (Functional Software Inc.), przechowywany w UE. Raport zawiera wersję aplikacji, model telefonu i wersję systemu, ekran i miejsce w kodzie, gdzie wystąpił błąd, oraz anonimowy identyfikator instalacji, dzięki któremu wiadomo, ilu użytkowników dotyczy awaria. **Nigdy nie zawiera** twoich posiłków, nazw produktów, wagi, profilu, zdjęć, tego, co wpisujesz lub wyszukujesz, ani twojego adresu IP. Raporty są wysyłane tylko wtedy, gdy na to zezwolisz: aplikacja pyta raz, na końcu konfiguracji. Możesz to zmienić w każdej chwili w **Ustawieniach → Wysyłaj raporty o błędach**.
 
 ### Gdy do nas piszesz
 

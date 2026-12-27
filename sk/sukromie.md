@@ -10,7 +10,7 @@ alternate_cs: /cs/soukromi/
 
 # Zásady ochrany súkromia
 
-<p class="meta">Miska · Posledná zmena: 26. 12. 2026</p>
+<p class="meta">Miska · Posledná zmena: 27. 12. 2026</p>
 
 Miska je aplikácia na sledovanie toho, čo jete. Tieto zásady opisujú, s akými údajmi aplikácia pracuje, kam ich posiela a aké máte práva. Stručne: jedlá, váha a profil zostávajú vo vašom telefóne. Von odchádza len to, čo daná funkcia potrebuje: fotka jedla, ktorú chcete analyzovať, text jedla, ktoré poviete nahlas, naskenovaný čiarový kód, hlásenie problému, ktoré pošlete, a technické hlásenia o chybách a anonymné štatistiky používania, ktoré môžete vypnúť. Nezobrazujeme reklamy a údaje nepredávame.
 
@@ -70,7 +70,7 @@ Premium sa kupuje cez **Google Play**, ktoré zabezpečuje platbu. Údaje o vaš
 
 ### Hlásenia o chybách
 
-Keď aplikácia spadne alebo narazí na chybu, pošle technické hlásenie službe **Sentry** (Functional Software Inc.) s uložením v EÚ. Hlásenie obsahuje verziu aplikácie, model telefónu a verziu systému, obrazovku a miesto v kóde, kde chyba nastala, a anonymné ID inštalácie, podľa ktorého sa počíta, koľkých používateľov sa pád týka. **Nikdy neobsahuje** vaše jedlá, názvy potravín, váhu, profil, fotky, čo ste písali alebo hľadali, ani vašu IP adresu. Hlásenia sa posielajú, len ak ich povolíte: aplikácia sa opýta raz, na konci nastavenia (**Pomôžete vylepšiť Misku?**). Zmeniť to môžete kedykoľvek v **Nastaveniach → Odosielať hlásenia o chybách**.
+Keď aplikácia spadne alebo narazí na chybu, pošle technické hlásenie službe **Sentry** (Functional Software Inc.) s uložením v EÚ. Hlásenie obsahuje verziu aplikácie, model telefónu a verziu systému, obrazovku a miesto v kóde, kde chyba nastala, a anonymné ID inštalácie, podľa ktorého sa počíta, koľkých používateľov sa pád týka. **Nikdy neobsahuje** vaše jedlá, názvy potravín, váhu, profil, fotky, čo ste písali alebo hľadali, ani vašu IP adresu. Hlásenia sa posielajú, len ak ich povolíte: aplikácia sa opýta raz, na konci nastavenia. Zmeniť to môžete kedykoľvek v **Nastaveniach → Odosielať hlásenia o chybách**.
 
 ### Keď nám napíšete
 

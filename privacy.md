@@ -11,7 +11,7 @@ alternate_pl: /pl/prywatnosc/
 
 # Privacy policy
 
-<p class="meta">Miska · Last updated: 26 December 2026</p>
+<p class="meta">Miska · Last updated: 27 December 2026</p>
 
 Miska is an app for keeping track of what you eat. This policy says what data the app handles, where the data goes and what rights you have. In short: your meals, weight and profile stay on your phone. Only the things needed for a feature leave the phone: a meal photo you want analysed, the text of a meal you say aloud, a scanned barcode, a problem report you send, and technical crash reports and anonymous usage counts, which you can turn off. We show no ads and we do not sell data.
 
@@ -71,7 +71,7 @@ Premium is bought through **Google Play**, which handles the payment. We never s
 
 ### Crash reports
 
-If the app crashes or hits an error, it sends a technical report to **Sentry** (Functional Software Inc.), stored in the EU. The report contains the app version, the phone model and system version, the screen and the place in the code where the error happened, and an anonymous install ID used to count how many users a crash affects. It **never contains** your meals, food names, weight, profile, photos, what you typed or searched for, or your IP address. Crash reports are sent only if you allow them: the app asks once, at the end of the setup (**Help improve Miska?**). You can change it any time in **Settings → Send crash reports**.
+If the app crashes or hits an error, it sends a technical report to **Sentry** (Functional Software Inc.), stored in the EU. The report contains the app version, the phone model and system version, the screen and the place in the code where the error happened, and an anonymous install ID used to count how many users a crash affects. It **never contains** your meals, food names, weight, profile, photos, what you typed or searched for, or your IP address. Crash reports are sent only if you allow them: the app asks once, at the end of the setup. You can change it any time in **Settings → Send crash reports**.
 
 ### When you write to us
 
