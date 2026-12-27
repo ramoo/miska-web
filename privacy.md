@@ -11,7 +11,7 @@ alternate_pl: /pl/prywatnosc/
 
 # Privacy policy
 
-<p class="meta">Miska · Last updated: 27 December 2026</p>
+<p class="meta">Miska · Last updated: 28 December 2026</p>
 
 Miska is an app for keeping track of what you eat. This policy says what data the app handles, where the data goes and what rights you have. In short: your meals, weight and profile stay on your phone. Only the things needed for a feature leave the phone: a meal photo you want analysed, the text of a meal you say aloud, a scanned barcode, a problem report you send, and technical crash reports and anonymous usage counts, which you can turn off. We show no ads and we do not sell data.
 
@@ -35,6 +35,7 @@ When you take or pick a photo for analysis, the app shrinks it (longer side at m
 
 - Our server runs at **Supabase** (Supabase Inc.), in a data centre in the EU.
 - The AI model is **Gemini** from **Google** (Google Ireland Ltd.), used through its paid API, whose terms do not allow Google to use the data to train its models.
+- **When Gemini is not available** (for example during an outage), the photo goes to **Claude** from **Anthropic** (Anthropic PBC, USA) instead, only if you agreed to this in the app. It is used through its paid API too, whose terms do not allow Anthropic to use the data to train its models.
 
 To count the photo analyses (5 free analyses per device, unlimited with Premium) and to protect the service from abuse, the app also needs the following:
 

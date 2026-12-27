@@ -10,7 +10,7 @@ alternate_cs: /cs/soukromi/
 
 # Zásady ochrany súkromia
 
-<p class="meta">Miska · Posledná zmena: 27. 12. 2026</p>
+<p class="meta">Miska · Posledná zmena: 28. 12. 2026</p>
 
 Miska je aplikácia na sledovanie toho, čo jete. Tieto zásady opisujú, s akými údajmi aplikácia pracuje, kam ich posiela a aké máte práva. Stručne: jedlá, váha a profil zostávajú vo vašom telefóne. Von odchádza len to, čo daná funkcia potrebuje: fotka jedla, ktorú chcete analyzovať, text jedla, ktoré poviete nahlas, naskenovaný čiarový kód, hlásenie problému, ktoré pošlete, a technické hlásenia o chybách a anonymné štatistiky používania, ktoré môžete vypnúť. Nezobrazujeme reklamy a údaje nepredávame.
 
@@ -34,6 +34,7 @@ Keď odfotíte alebo vyberiete fotku na analýzu, aplikácia ju zmenší (dlhši
 
 - Náš server beží u spoločnosti **Supabase** (Supabase Inc.), v dátovom centre v EÚ.
 - Model AI je **Gemini** od spoločnosti **Google** (Google Ireland Ltd.). Používame ho cez platené API, ktorého podmienky Googlu nedovoľujú údaje použiť na trénovanie modelov.
+- **Keď Gemini nie je dostupný** (napríklad pri výpadku), ide fotka namiesto neho modelu **Claude** od spoločnosti **Anthropic** (Anthropic PBC, USA), ale len ak ste s tým v aplikácii súhlasili. Aj ten používame cez platené API, ktorého podmienky Anthropicu nedovoľujú údaje použiť na trénovanie modelov.
 
 Aby bolo možné analýzy počítať (5 analýz zadarmo na zariadenie, s Premium bez obmedzenia) a chrániť službu pred zneužitím, aplikácia potrebuje ešte toto:
 
