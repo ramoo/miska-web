@@ -8,7 +8,7 @@ permalink: /consumer-health-data/
 
 # Consumer health data privacy policy
 
-<p class="meta">Miska · Last updated: 21 December 2026</p>
+<p class="meta">Miska · Last updated: 28 December 2026</p>
 
 This policy is for people in the state of **Washington** (the My Health My Data Act) and in other US states with similar laws about consumer health data. It adds to our [privacy policy](/privacy/), which describes all the data the app handles. The app is offered by Ing. Ivan Procházka, Czech Republic ([operator](/operator/)); contact: [support@ramoo.cz](mailto:support@ramoo.cz).
 
@@ -35,7 +35,7 @@ Only from you, through the app.
 ## Who receives it
 
 - **Supabase** (our server, in the EU) receives it first.
-- **Google** (Gemini) analyses photos, and **Anthropic** (Claude) analyses spoken text, both as our processors under paid terms that do not allow them to use the data for their own purposes.
+- **Google** (Gemini) analyses photos, and **Anthropic** (Claude) analyses spoken text (and photos when Gemini is not available, if you agreed to this in the app), both as our processors under paid terms that do not allow them to use the data for their own purposes.
 
 We **never sell** consumer health data and do not share it with anyone for their own purposes.
 

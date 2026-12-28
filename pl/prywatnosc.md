@@ -10,7 +10,7 @@ alternate_cs: /cs/soukromi/
 
 # Polityka prywatności
 
-<p class="meta">Miska · Ostatnia zmiana: 27.12.2026</p>
+<p class="meta">Miska · Ostatnia zmiana: 28.12.2026</p>
 
 Miska to aplikacja do śledzenia tego, co jesz. Ta polityka opisuje, z jakimi danymi pracuje aplikacja, dokąd je wysyła i jakie masz prawa. W skrócie: twoje posiłki, waga i profil zostają w twoim telefonie. Na zewnątrz trafia tylko to, czego potrzebuje dana funkcja: zdjęcie posiłku, które chcesz przeanalizować, tekst posiłku, który mówisz na głos, zeskanowany kod kreskowy, zgłoszenie problemu, które wysyłasz, oraz techniczne raporty o błędach i anonimowe statystyki użycia, które możesz wyłączyć. Nie wyświetlamy reklam i nie sprzedajemy danych.
 
@@ -34,6 +34,7 @@ Gdy robisz lub wybierasz zdjęcie do analizy, aplikacja je zmniejsza (dłuższy 
 
 - Nasz serwer działa w **Supabase** (Supabase Inc.), w centrum danych w UE.
 - Model AI to **Gemini** firmy **Google** (Google Ireland Ltd.), używany przez płatne API, którego warunki nie pozwalają Google wykorzystywać danych do trenowania modeli.
+- **Gdy Gemini jest niedostępny** (na przykład podczas awarii), zdjęcie trafia zamiast niego do modelu **Claude** firmy **Anthropic** (Anthropic PBC, USA), ale tylko jeśli zgodzisz się na to w aplikacji. Jest on również używany przez płatne API, którego warunki nie pozwalają Anthropic wykorzystywać danych do trenowania modeli.
 
 Aby liczyć analizy zdjęć (5 darmowych analiz na urządzenie, bez limitu z Premium) i chronić usługę przed nadużyciami, aplikacja potrzebuje jeszcze:
 
