@@ -1,6 +1,5 @@
 <!DOCTYPE html>
 {%- assign t = site.data.home[page.lang] -%}
-{%- assign home_url = '/' -%}{%- if page.lang == 'cs' -%}{%- assign home_url = '/cs/' -%}{%- endif -%}
 <html lang="{{ page.lang }}">
 <head>
 {% include head.html %}
@@ -18,8 +17,8 @@
     <nav>
       <a class="wide" href="#how">{{ t.nav_how }}</a>
       <a class="wide" href="#coaches">{{ t.nav_coaches }}</a>
-      <a href="{{ t.privacy_url }}">{{ t.nav_privacy }}</a>
-      <a href="{{ page.alternate }}" hreflang="{{ t.other_lang_code }}" lang="{{ t.other_lang_code }}">{{ t.other_lang }}</a>
+      <a href="{{ l.privacy_url }}">{{ l.privacy }}</a>
+      {% include languages.html %}
       <a class="pill" href="#soon">{{ t.nav_cta }}</a>
     </nav>
   </div>

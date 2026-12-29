@@ -1,0 +1,27 @@
+# The languages of the site, in the order the language menu lists them (alphabetical by their own name,
+# as in the app's Settings). A page in a further language is named in the front matter of its English
+# page: `alternate` for Czech, `alternate_<code>` for the others.
+- code: cs
+  name: Čeština
+  locale: cs_CZ
+  privacy: Soukromí
+  privacy_url: /cs/soukromi/
+  menu: Jazyk
+- code: en
+  name: English
+  locale: en_US
+  privacy: Privacy
+  privacy_url: /privacy/
+  menu: Language
+- code: pl
+  name: Polski
+  locale: pl_PL
+  privacy: Prywatność
+  privacy_url: /pl/prywatnosc/
+  menu: Język
+- code: sk
+  name: Slovenčina
+  locale: sk_SK
+  privacy: Súkromie
+  privacy_url: /sk/sukromie/
+  menu: Jazyk
