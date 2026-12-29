@@ -1,0 +1,9 @@
+{%- comment %} Language menu of the top bar: this page in every language of _data/languages.yml, or that language's home page where it has none. en_page and l come from head.html. {% endcomment -%}
+<details class="langs">
+  <summary aria-label="{{ l.menu }}: {{ l.name }}"><span class="full">{{ l.name }}</span><span class="short">{{ l.code | upcase }}</span></summary>
+  <ul>
+    {% for x in site.data.languages %}{% if x.code == 'en' %}{% assign u = en_page.url | default: '/' %}{% elsif x.code == 'cs' %}{% assign u = en_page.alternate | default: '/cs/' %}{% else %}{% assign k = 'alternate_' | append: x.code %}{% assign h = '/' | append: x.code | append: '/' %}{% assign u = en_page[k] | default: h %}{% endif -%}
+    <li><a href="{{ u }}" hreflang="{{ x.code }}" lang="{{ x.code }}"{% if x.code == l.code %} aria-current="true"{% endif %}>{{ x.name }}</a></li>
+    {% endfor %}
+  </ul>
+</details>

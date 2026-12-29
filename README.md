@@ -1,11 +1,13 @@
 # miska.ramoo.cz
 
-The public website of the Miska app: a presentation home page, the contact, the privacy policy and the terms of use in English and Czech, and the legal pages also in Slovak (Slovakia asks for Slovak in trade with consumers). GitHub Pages builds it with Jekyll from this repository (branch `main`, root folder); there is no build step of our own.
+The public website of the Miska app: a presentation home page, the contact, the privacy policy and the terms of use in the app's languages: English, Czech, Slovak and Polish. GitHub Pages builds it with Jekyll from this repository (branch `main`, root folder); there is no build step of our own.
 
 | Page | Address | Source |
 |------|---------|--------|
 | Home (English) | https://miska.ramoo.cz/ | `index.md` |
 | Home (Czech) | https://miska.ramoo.cz/cs/ | `cs/index.md` |
+| Home (Slovak) | https://miska.ramoo.cz/sk/ | `sk/index.md` |
+| Home (Polish) | https://miska.ramoo.cz/pl/ | `pl/index.md` |
 | Privacy policy (English) | https://miska.ramoo.cz/privacy/ | `privacy.md` |
 | Privacy policy (Czech) | https://miska.ramoo.cz/cs/soukromi/ | `cs/soukromi.md` |
 | Terms of use (English) | https://miska.ramoo.cz/terms/ | `terms.md` |
@@ -23,7 +25,15 @@ The public website of the Miska app: a presentation home page, the contact, the 
 | Product packs (Slovak) | https://miska.ramoo.cz/sk/balicky-vyrobkov/ | `sk/balicky-vyrobkov.md` |
 | Product packs (Polish) | https://miska.ramoo.cz/pl/pakiety-produktow/ | `pl/pakiety-produktow.md` |
 
-The app links to the two privacy policy addresses and the two terms of use addresses (Premium screen; the English one is also in Google Play), so they must not change. The Slovak pages have no home page of their own: their logo leads to the Czech home page, their top bar links to Czech, and the English and Czech legal pages name them only as `hreflang` alternates (`alternate_sk` in the front matter), so the top bar keeps two links on a phone. The Polish pages work the same way, except that their logo leads to the English home page and their top bar links to English (`alternate_pl`).
+The app links to the two privacy policy addresses and the two terms of use addresses (Premium screen; the English one is also in Google Play), so they must not change.
+
+## Languages
+
+The website has every language the app has, also one that is still being prepared for the store version. `_data/languages.yml` lists them; the top bar's language menu (`_includes/languages.html`, a plain `<details>` without a script) shows them all, with only the code of the current one on a phone. The English page of a set names its other versions in the front matter (`alternate` for Czech, `alternate_sk`, `alternate_pl`); a page without a version in some language leads to that language's home page.
+
+To add a language: a line in `_data/languages.yml`, a block in `_data/home.yml`, `<code>/index.md` and the legal pages, `alternate_<code>` in the front matter of the English pages, the footer links in `_includes/footer.html`, `assets/og-<code>.jpg`, the app screenshots in `assets/home/<code>/` and the page in `scripts/preview/shoot.mjs`.
+
+The Slovak and Polish questions (`faq`) say that the app does not have the language in the store yet, and the Polish ones that it is not available in Poland. When a language goes out with the app, change that answer.
 
 The operator's details (name, address, IČO, as § 435 of the Czech Civil Code requires) are on the Operator pages, linked from the footer of every page; the footer itself shows only links and the contact e-mail. The privacy policies name the controller separately.
 
@@ -31,13 +41,15 @@ The Product packs pages say what the app's product packs are, credit Open Food F
 
 ## Home page
 
-Both home pages use `_layouts/home.html` with `assets/home.css`. All their texts are in `_data/home.yml`, one block per language (`cs`, `en`), so a text change or a new language never touches the layout. The only food photo, `assets/home/salat.webp`, is a real one (the salad of the store pictures, `design/store/` in the app repository); no generated food. App screenshots are per language in `assets/home/cs/` and `assets/home/en/` (Home light and dark, Add meal, photo check), 824 × 1894 px with a phone status bar drawn on top, taken from the app's web export with the app repository's `npm run release:pictures`. The table of dishes (`food`) repeats the app's own values for its usual portion (`src/foods/dishes.json` there), so it changes when they do. The privacy pages, the Operator pages and the 404 page use `_layouts/default.html`; both layouts share `_includes/head.html` and `_includes/footer.html`.
+All home pages use `_layouts/home.html` with `assets/home.css`. All their texts are in `_data/home.yml`, one block per language, so a text change or a new language never touches the layout. Pictures are in `assets/home/`. The food photos are generated with Recraft, and each page shows what people eat there (`hero_photo` and `dish_photos` in `_data/home.yml`): Czech, Slovak and Polish dishes on their pages, dishes known around the world on the English page, which is the page for every other country. A new photo is checked against how the dish is really served before it goes in (Czech bread dumplings are flat slices, svíčková is grey-brown beef, never pink). App screenshots are per language in `assets/home/<code>/` (Home light and dark, Add meal, photo check), 824 × 1894 px with a phone status bar drawn on top, taken from the app's web export with the app repository's `npm run release:pictures`; the photo check shows the page's `hero_photo`. The privacy pages, the Operator pages and the 404 page use `_layouts/default.html`; both layouts share `_includes/head.html` and `_includes/footer.html`.
 
 The font is Literata, the app's font, served from `assets/fonts/` (SIL Open Font License, `assets/fonts/OFL.txt`), so the site loads nothing from other servers. The site follows the phone's or computer's light or dark mode. On every page the top bar with the logo and the links stays at the top of the window while the page scrolls; links to a section on the page stop below it. On the home page, phones and tablets (up to 1,100 px wide) get a row of section buttons under the logo (How it works, More ways to log, Free and Premium, Questions, For coaches and nutritionists) that scrolls sideways; a small inline script in `_layouts/home.html` marks the section in view. Without the script the buttons still work as plain links.
 
 Below the food section the home pages list the other ways to log (`more`), then, after the calm band, Free and Premium (`free`, `premium`; what each includes follows the store listing in the app repository, `docs/store/google-play.md`, and the terms of use; no prices, Google Play shows them) and the questions (`faq`). When the free counts or Premium change in the app, these lines change too.
 
-Shared links show a preview card (`og:` tags in `_includes/head.html`) with `assets/og-en.jpg` or `assets/og-cs.jpg` (1200 × 630 px: logo, headline and the salad photo). `jekyll-sitemap`, a plugin GitHub Pages supports, writes `/sitemap.xml`, and `robots.txt` points to it.
+Shared links show a preview card (`og:` tags in `_includes/head.html`) with `assets/og-<code>.jpg` (1200 × 630 px: logo, headline and the page's hero photo). `jekyll-sitemap`, a plugin GitHub Pages supports, writes `/sitemap.xml`, and `robots.txt` points to it.
+
+For search engines, `_includes/head.html` also lists the language versions of each page (`hreflang`; the same list on every version, with English as the default) and describes the website and the app on the home pages (structured data, schema.org). When the app is on Google Play, the description gets the store link and the free offer.
 
 There is no Google Play link yet: the store buttons lead to the "coming soon" card, whose button opens an e-mail to support@ramoo.cz. When the app is on Google Play, they get the store link and the official badge.
 
@@ -56,7 +68,7 @@ Then open http://localhost:4000.
 
 ## Checks on pull requests
 
-`.github/workflows/check-site.yml` runs on every pull request: it builds the site the way GitHub Pages does, checks that every link and picture inside the site exists (`scripts/preview/check_links.py`), and posts one comment with before | after screenshots of the pages that changed (home pages in both languages, desktop and phone, light and dark, and the Czech privacy policy; `scripts/preview/`), with the changed places framed, red in before and green in after (`compare.py` matches the rows of the two screenshots like lines in a text diff, so a section added in the middle frames only that section). The images are kept on a branch `site-preview-pr-<number>`, deleted when the pull request closes. The repository is public, so these Actions minutes are free.
+`.github/workflows/check-site.yml` runs on every pull request: it builds the site the way GitHub Pages does, checks that every link and picture inside the site exists (`scripts/preview/check_links.py`), and posts one comment with before | after screenshots of the pages that changed (home pages: English and Czech on desktop and phone, light and dark, Slovak and Polish in light; and the Czech privacy policy; `scripts/preview/`), with the changed places framed, red in before and green in after (`compare.py` matches the rows of the two screenshots like lines in a text diff, so a section added in the middle frames only that section). The images are kept on a branch `site-preview-pr-<number>`, deleted when the pull request closes. The repository is public, so these Actions minutes are free.
 
 ## Domain
 

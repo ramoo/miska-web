@@ -1,11 +1,10 @@
 <!DOCTYPE html>
 {%- assign t = site.data.home[page.lang] -%}
-{%- assign home_url = '/' -%}{%- if page.lang == 'cs' -%}{%- assign home_url = '/cs/' -%}{%- endif -%}
 <html lang="{{ page.lang }}">
 <head>
 {% include head.html %}
   <link rel="stylesheet" href="/assets/home.css?v={{ site.time | date: '%s' }}">
-  <link rel="preload" href="/assets/home/salat.webp" as="image">
+  <link rel="preload" href="/assets/home/{{ t.hero_photo }}.webp" as="image">
 </head>
 <body class="home">
 {% include home-icons.html %}
@@ -18,8 +17,8 @@
     <nav>
       <a class="wide" href="#how">{{ t.nav_how }}</a>
       <a class="wide" href="#coaches">{{ t.nav_coaches }}</a>
-      <a href="{{ t.privacy_url }}">{{ t.nav_privacy }}</a>
-      <a href="{{ page.alternate }}" hreflang="{{ t.other_lang_code }}" lang="{{ t.other_lang_code }}">{{ t.other_lang }}</a>
+      <a href="{{ l.privacy_url }}">{{ l.privacy }}</a>
+      {% include languages.html %}
       <a class="pill" href="#soon">{{ t.nav_cta }}</a>
     </nav>
   </div>
@@ -45,7 +44,7 @@
         <ul class="checks">{% for c in t.checks %}<li><svg aria-hidden="true"><use href="#i-check"/></svg>{{ c }}</li>{% endfor %}</ul>
       </div>
       <div class="art" aria-hidden="true">
-        <div class="photo" style="background-image: url('/assets/home/salat.webp')"></div>
+        <div class="photo" style="background-image: url('/assets/home/{{ t.hero_photo }}.webp')"></div>
         <div class="phone"><img src="/assets/home/{{ page.lang }}/review.webp" alt="" width="824" height="1894"></div>
       </div>
     </div>
@@ -75,11 +74,10 @@
       <h2>{{ t.food_h2 }}</h2>
       <p>{{ t.food_text }}</p>
     </div>
-    <table class="card">
-      <thead><tr>{% for h in t.food_table %}<th scope="col">{{ h }}</th>{% endfor %}</tr></thead>
-      <tbody>{% for r in t.food %}<tr><th scope="row">{{ r[0] }}</th><td>{{ r[1] }}</td><td>{{ r[2] }}</td></tr>
-      {% endfor %}</tbody>
-    </table>
+    <div class="dishes">
+      {% for f in t.dish_photos %}<figure><img src="/assets/home/{{ f }}.webp" alt="" width="800" height="800" loading="lazy"><figcaption>{{ t.dishes[forloop.index0] }}</figcaption></figure>
+      {% endfor %}
+    </div>
   </section>
 
   <section class="more" id="more">

@@ -7,19 +7,51 @@
   <link rel="apple-touch-icon" href="/assets/icon.png">
   <link rel="preload" href="/assets/fonts/literata-400.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/style.css?v={{ site.time | date: '%s' }}">
-  {% if page.lang == 'sk' or page.lang == 'pl' %}<link rel="alternate" hreflang="en" href="{{ site.url }}{{ page.alternate }}">
-  <link rel="alternate" hreflang="cs" href="{{ site.url }}{{ page.alternate_cs }}">{% elsif page.alternate %}<link rel="alternate" hreflang="{% if page.lang == 'cs' %}en{% else %}cs{% endif %}" href="{{ site.url }}{{ page.alternate }}">{% endif %}
-  {% if page.alternate_sk %}<link rel="alternate" hreflang="sk" href="{{ site.url }}{{ page.alternate_sk }}">{% endif %}
-  {% if page.alternate_pl %}<link rel="alternate" hreflang="pl" href="{{ site.url }}{{ page.alternate_pl }}">{% endif %}
-  {%- assign og_lang = page.lang | default: 'en' %}{% if og_lang == 'sk' %}{% assign og_lang = 'cs' %}{% elsif og_lang == 'pl' %}{% assign og_lang = 'en' %}{% endif %}
+  {%- comment %} The page's language, its home page, and its English page, which names all the other language versions, so every page of the set prints the same list, itself included. {% endcomment %}
+  {%- assign l = site.data.languages | where: 'code', page.lang | first %}
+  {%- assign home_url = '/' %}{% if page.lang != 'en' %}{% assign home_url = '/' | append: page.lang | append: '/' %}{% endif %}
+  {%- if page.lang == 'en' %}{% assign en_url = page.url %}{% else %}{% assign en_url = page.alternate %}{% endif %}
+  {%- assign en_page = site.pages | where: 'url', en_url | first %}
+  {%- if en_page.alternate %}
+  <link rel="alternate" hreflang="en" href="{{ site.url }}{{ en_url }}">
+  <link rel="alternate" hreflang="cs" href="{{ site.url }}{{ en_page.alternate }}">
+  {%- for x in site.data.languages %}{% assign k = 'alternate_' | append: x.code %}{% if en_page[k] %}
+  <link rel="alternate" hreflang="{{ x.code }}" href="{{ site.url }}{{ en_page[k] }}">
+  {%- endif %}{% endfor %}
+  <link rel="alternate" hreflang="x-default" href="{{ site.url }}{{ en_url }}">
+  {%- endif %}
   <link rel="canonical" href="{{ site.url }}{{ page.url }}">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Miska">
   <meta property="og:title" content="{% if page.title %}{{ page.title }} · {% endif %}Miska">
   <meta property="og:description" content="{{ page.description }}">
   <meta property="og:url" content="{{ site.url }}{{ page.url }}">
-  <meta property="og:locale" content="{% if page.lang == 'sk' %}sk_SK{% elsif page.lang == 'pl' %}pl_PL{% elsif og_lang == 'cs' %}cs_CZ{% else %}en_US{% endif %}">
-  <meta property="og:image" content="{{ site.url }}/assets/og-{{ og_lang }}.jpg">
+  <meta property="og:locale" content="{{ l.locale }}">
+  <meta property="og:image" content="{{ site.url }}/assets/og-{{ page.lang }}.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
+  {%- if page.layout == 'home' %}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {% if page.lang == 'en' %}{
+        "@type": "WebSite",
+        "name": {{ site.title | jsonify }},
+        "url": "{{ site.url }}/"
+      },
+      {% endif %}{
+        "@type": "MobileApplication",
+        "name": {{ site.title | jsonify }},
+        "description": {{ page.description | jsonify }},
+        "url": "{{ site.url }}{{ page.url }}",
+        "image": "{{ site.url }}/assets/icon.png",
+        "operatingSystem": "Android",
+        "applicationCategory": "HealthApplication",
+        "inLanguage": "{{ page.lang }}"
+      }
+    ]
+  }
+  </script>
+  {%- endif %}
