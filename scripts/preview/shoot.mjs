@@ -31,7 +31,7 @@ for (const [path, name, views] of PAGES) {
     await page.route('http://site.test/**', (route) => {
       let file = join(site, decodeURIComponent(new URL(route.request().url()).pathname));
       if (existsSync(file) && statSync(file).isDirectory()) file = join(file, 'index.html');
-      if (!existsSync(file)) return route.fulfill({ status: 404, body: '' });
+      if (!existsSync(file)) return route.fulfill({ status: 404, body: 'Not found' });
       return route.fulfill({ body: readFileSync(file), contentType: TYPES[extname(file)] ?? 'application/octet-stream' });
     });
     const response = await page.goto(`http://site.test${path}`);
