@@ -11,6 +11,8 @@ const TYPES = { '.html': 'text/html', '.css': 'text/css', '.webp': 'image/webp',
 const PAGES = [
   ['/', 'en', ['desktop-light', 'desktop-dark', 'phone-light', 'phone-dark']],
   ['/cs/', 'cs', ['desktop-light', 'desktop-dark', 'phone-light', 'phone-dark']],
+  ['/sk/', 'sk', ['desktop-light', 'phone-light']],
+  ['/pl/', 'pl', ['desktop-light', 'phone-light']],
   ['/cs/soukromi/', 'cs-privacy', ['desktop-light', 'phone-light']],
 ];
 const VIEWS = {
