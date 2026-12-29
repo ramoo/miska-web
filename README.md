@@ -39,6 +39,8 @@ Below the food section the home pages list the other ways to log (`more`), then,
 
 Shared links show a preview card (`og:` tags in `_includes/head.html`) with `assets/og-en.jpg` or `assets/og-cs.jpg` (1200 × 630 px: logo, headline and the page's hero photo). `jekyll-sitemap`, a plugin GitHub Pages supports, writes `/sitemap.xml`, and `robots.txt` points to it.
 
+For search engines, `_includes/head.html` also lists the language versions of each page (`hreflang`; the list comes from the English page's front matter, `alternate`, `alternate_sk` and `alternate_pl`, and is the same on every version, with English as the default) and describes the website and the app on the home pages (structured data, schema.org). When the app is on Google Play, the description gets the store link and the free offer.
+
 There is no Google Play link yet: the store buttons lead to the "coming soon" card, whose button opens an e-mail to support@ramoo.cz. When the app is on Google Play, they get the store link and the official badge.
 
 ## Where the policy text comes from
