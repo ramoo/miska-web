@@ -1,99 +1,89 @@
 # Texts of the home page (_layouts/home.html), one block per language.
 cs:
   nav_how: Jak to funguje
-  nav_coaches: Pro trenéry a nutriční specialisty
+  nav_coaches: Pro trenéry a nutriční specialisty
   nav_cta: Brzy na Google Play
   chips_label: Sekce stránky
   tag: Brzy pro Android
   h1_before: Kalorie<br>z
   h1_em: jedné fotky
-  h1_after: .
-  lead: Vyfoťte talíř a Miska pozná svíčkovou i knedlíky, odhadne porci a zapíše ji do vašeho dne. Vy už jen kývnete.
+  lead: Miska je počítadlo kalorií pro Android. Vyfotíte oběd, ona napíše, co na talíři vidí a kolik to asi má. Když se splete, opravíte ji.
   play_small: Brzy na
   how_link: Jak to funguje
-  checks: [Bez reklam, Bez účtu, Data jen v telefonu]
-  chip_today: Dnes
-  chip_today_num: 1 855
-  chip_today_of: kcal zbývá
-  chip_meal: Svíčková, 450 g
-  chip_meal_note: poznáno z fotky
-  chip_kcal: 878 kcal
-  phone_alt: "Miska: kontrola jídla z fotky"
+  checks: [Bez reklam, Bez účtu, Data jen v telefonu]
+  phone_alt: "Miska: kontrola jídla z fotky"
   trust:
-    - [cam, Z fotky, i hlasem nebo kódem]
-    - [bowl, Česká jídla, s ověřenými hodnotami]
-    - [leaf, V klidu, bez alarmů a výčitek]
+    - [cam, Z fotky, i hlasem nebo kódem]
+    - [bowl, Česká jídla, s ověřenými hodnotami]
+    - [leaf, V klidu, bez alarmů a výčitek]
     - [lock, Soukromě, "bez účtu, bez reklam"]
-  how_eyebrow: Jak to funguje
-  how_h2: Tři kroky, žádné vážení
-  how_lead: Zapsat oběd trvá kratší dobu, než ho dojíst.
+  how_h2: Jak to funguje
+  how_lead: Jídlo nemusíte vážit ani hledat v seznamu.
   steps:
     - [Vyfoťte, Jedna fotka talíře. Nebo jídlo řekněte nahlas či naskenujte kód., add.webp, "Přidat jídlo: fotka, hlas nebo čárový kód"]
-    - [Zkontrolujte, Miska navrhne jídla a porce. Opravíte jedním klepnutím., review.webp, "Kontrola jídla z fotky"]
-    - [Mějte přehled, "Denní cíl, bílkoviny, tuky a sacharidy na jednom místě.", home.webp, "Přehled dne"]
-  food_eyebrow: Česká kuchyně
+    - [Zkontrolujte, Miska navrhne jídla a porce. Opravíte jedním klepnutím., review.webp, "Kontrola jídla z fotky"]
+    - ["Sledujte, co zbývá", "Denní cíl, bílkoviny, tuky a sacharidy na jednom místě.", home.webp, "Přehled dne"]
   food_h2: Ví, co je svíčková
-  food_text: Zahraniční aplikace často neznají jídla, která u nás jíme každý den. Miska zná stovky českých jídel a hodnoty bere z ověřených databází, ne z náhodných záznamů na internetu.
-  food_tags: [svíčková, guláš, řízek, bramborový salát, knedlíky, chlebíčky, buchty, a tisíce dalších]
+  food_text: V Misce jsou stovky českých jídel, spočítaných podle receptů na obvyklou porci. Gramy si upravíte podle svého talíře.
   hero_photo: svickova
-  dish_photos: [svickova, gulas, rizek, kase]
-  dishes: [Svíčková, Guláš s knedlíkem, Řízek se salátem, Ovesná kaše]
-  calm_h2: Klidný pomocník,<br>ne dozorce
-  calm_text: Žádná červená čísla a žádné výčitky. Když se daří, Miska vás pochválí. Když ne, prostě pokračujete zítra.
+  dish_photos: [gulas, rizek, kulajda, pstruh]
+  dishes: [Guláš s knedlíkem, Řízek se salátem, Kulajda, Pečený pstruh]
+  calm_h2: Když sníte víc,<br>nic se neděje
+  calm_text: Miska neukazuje červená čísla a nikomu nevyčítá druhou porci. Když se do cíle trefíte, pochválí vás. Zítra se počítá znovu.
   calm:
-    - [leaf, Pochvala místo alarmů, "Hodnotí týden, ne jeden horší den."]
+    - [leaf, Pochvala místo alarmů, "Do cíle se stačí trefit přibližně."]
     - [noad, Žádné reklamy, "Platí se předplatným, ne vašimi daty. Základ je zdarma."]
-    - [lock, Data zůstávají u vás, "Bez registrace. Jídla, váha i profil zůstávají v telefonu."]
-  calm_alt: Miska v tmavém režimu
-  cta_h2: Buďte u toho od prvního dne
-  cta_text: Miska brzy vyjde na Google Play. Napište nám a dáme vám vědět, až bude ke stažení.
+    - [lock, Data zůstávají u vás, "Bez registrace. Jídla, váha i profil zůstávají v telefonu."]
+  calm_alt: Miska v tmavém režimu
+  cta_h2: Miska brzy vyjde
+  cta_text: Napište nám a dáme vám vědět, až bude ke stažení na Google Play.
   cta_button: Dejte mi vědět
   cta_subject: Miska – dejte mi vědět
-  coach_eyebrow: Pro trenéry a nutriční specialisty
-  coach_h3: Pracujete s klienty na jídelníčku?
-  coach_text: Chystáme verzi, ve které uvidíte, co klienti jedí, a pošlete jim plán. Napište nám a ozveme se jako prvním.
+  coach_eyebrow: Pro trenéry a nutriční specialisty
+  coach_h3: Pracujete s klienty na jídelníčku?
+  coach_text: Chystáme verzi, ve které uvidíte, co klienti jedí, a pošlete jim plán. Napište nám a ozveme se jako prvním.
   coach_link: Mám zájem
   coach_subject: Miska pro trenéry a nutriční specialisty
   more_eyebrow: Co dalšího umí
-  more_h2: Zapisování bez námahy
+  more_h2: Co dalšího umí
   more:
     - [barcode, Čárový kód, "Výrobek se nenašel? Vyfoťte nutriční tabulku."]
-    - [mic, Hlasem, "Řekněte, co jste snědli, třeba „2 rohlíky“."]
-    - [copy, Jedním klepnutím, "Nedávná a oblíbená jídla, nebo celý včerejšek."]
+    - [mic, Hlasem, "Řekněte, co jste snědli, třeba „2 rohlíky“."]
+    - [copy, Jedním klepnutím, "Nedávná a oblíbená jídla, nebo celý včerejšek."]
     - [bolt, Rychlý zápis, Spěcháte? Zapište rovnou jen kalorie.]
-    - [chart, Historie, "Tři měsíce týden po týdnu, i dny v cíli."]
-    - [scale, Váha, Zapisujte si váhu a sledujte trend.]
-    - [bell, Večerní připomínka, "Jemná, a jen když o ni stojíte."]
-    - [backup, Záloha, Uložte ji do souboru a obnovte v novém telefonu.]
-    - [palette, Po vašem, "Světlý i tmavý režim, tři barevné motivy, kcal nebo kJ."]
-  price_eyebrow: Zdarma i Premium
+    - [chart, Historie, "Tři měsíce týden po týdnu, i dny v cíli."]
+    - [scale, Váha, Zapisujte si váhu a sledujte trend.]
+    - [bell, Večerní připomínka, "Jemná, a jen když o ni stojíte."]
+    - [backup, Záloha, Uložte ji do souboru a obnovte v novém telefonu.]
+    - [palette, Po vašem, "Světlý i tmavý režim, tři barevné motivy, kcal nebo kJ."]
+  price_eyebrow: Zdarma i Premium
   price_h2: Základ je zdarma
-  price_lead: Bez reklam v obou verzích. Cenu ve vaší měně ukáže Google Play.
+  price_lead: Bez reklam v obou verzích. Cenu ve vaší měně ukáže Google Play.
   free_name: Zdarma
   free_note: navždy
   free:
-    - Ruční zápis, vyhledávání a čárové kódy
-    - Nutriční tabulka z fotky
-    - Historie, graf a váha
-    - Jedno jídlo hlasem („2 rohlíky“) bez omezení
-    - 5 rozpoznání z fotky a 3 zápisy celého jídla hlasem na vyzkoušení
+    - Ruční zápis, vyhledávání a čárové kódy
+    - Nutriční tabulka z fotky
+    - Historie, graf a váha
+    - Jedno jídlo hlasem („2 rohlíky“) bez omezení
+    - 5 rozpoznání z fotky a 3 zápisy celého jídla hlasem na vyzkoušení
   premium_name: Premium
   premium_note: měsíčně nebo ročně
   premium:
-    - Rozpoznání z fotky bez počítání
-    - Hlasový zápis, který pochopí celé jídlo v jedné větě
+    - Rozpoznání z fotky bez počítání
+    - Hlasový zápis, který pochopí celé jídlo v jedné větě
     - Prvních 7 dní zdarma
-    - Zrušíte kdykoli v Google Play
+    - Zrušíte kdykoli v Google Play
   faq_eyebrow: Časté otázky
-  faq_h2: Na co se lidé ptají
+  faq_h2: Časté otázky
   faq:
-    - [Je Miska zdarma?, "Ano, základ je zdarma a bez reklam. Rozpoznání z fotky a zápis celého jídla hlasem si můžete vyzkoušet a s Premium je máte bez omezení."]
-    - [Bude Miska i na iPhone?, "Zatím je jen pro Android. Verze pro iPhone má přijít brzy po ní."]
-    - [Potřebuji účet?, Ne. Miska funguje bez registrace a všechno si pamatuje ve vašem telefonu.]
-    - [Jak přesné je to z fotky?, "Je to odhad. Miska pozná jídlo a běžnou porci a hodnoty bere z ověřených databází. Vy výsledek zkontrolujete a porci případně upravíte jedním klepnutím."]
+    - [Je Miska zdarma?, "Ano, základ je zdarma a bez reklam. Rozpoznání z fotky a zápis celého jídla hlasem si můžete vyzkoušet a s Premium je máte bez omezení."]
+    - [Bude Miska i na iPhone?, "Zatím je jen pro Android. Verze pro iPhone má přijít brzy po ní."]
+    - [Potřebuji účet?, Ne. Miska funguje bez registrace a všechno si pamatuje ve vašem telefonu.]
+    - [Jak přesné je to z fotky?, "Je to odhad. Miska pozná jídlo a běžnou porci a hodnoty bere z ověřených databází. Vy výsledek zkontrolujete a porci případně upravíte jedním klepnutím."]
     - [Co z telefonu odchází?, "Jen to, co je potřeba: fotka nebo vyslovená věta k rozpoznání, bez vašeho jména a profilu, a po rozpoznání se smaže. Dále anonymní hlášení o pádech a počty používání, jen pokud je povolíte, a v Nastavení je můžete kdykoli vypnout. Podrobně v <a href=\"/cs/soukromi/\">zásadách ochrany soukromí</a>."]
-    - [Funguje bez internetu?, "Vyhledávání a ruční zápis ano. Rozpoznání fotky nebo vysloveného jídla a dohledání čárového kódu potřebují připojení."]
-    - [Je to lékařská aplikace?, "Ne. Miska dává odhady, které pomáhají jíst s větším rozmyslem. Máte-li zdravotní potíže, poraďte se o stravě s lékařem nebo nutričním terapeutem."]
+    - [Funguje bez internetu?, "Vyhledávání a ruční zápis ano. Rozpoznání fotky nebo vysloveného jídla a dohledání čárového kódu potřebují připojení."]
+    - [Je to lékařská aplikace?, "Ne. Miska dává odhady, které pomáhají jíst s větším rozmyslem. Máte-li zdravotní potíže, poraďte se o stravě s lékařem nebo nutričním terapeutem."]
 
 en:
   nav_how: How it works
@@ -103,46 +93,36 @@ en:
   tag: Coming soon for Android
   h1_before: Calories from<br>
   h1_em: one photo
-  h1_after: .
-  lead: Take a photo of your plate. Miska recognizes the food, estimates the portion and logs it to your day. All you do is check it.
+  lead: Miska is a calorie tracker for Android. You take a picture of lunch, it writes down what it sees and roughly how much that is. If it gets something wrong, you fix it.
   play_small: Coming soon to
   how_link: How it works
   checks: [No ads, No account, Data stays on your phone]
-  chip_today: Today
-  chip_today_num: "1,855"
-  chip_today_of: kcal left
-  chip_meal: Spaghetti bolognese, 350 g
-  chip_meal_note: recognized from a photo
-  chip_kcal: 438 kcal
   phone_alt: "Miska: checking a meal from a photo"
   trust:
     - [cam, From a photo, "or by voice or barcode"]
     - [bowl, Real dishes, with trusted values]
     - [leaf, Calm, no alarms or guilt]
     - [lock, Private, "no account, no ads"]
-  how_eyebrow: How it works
-  how_h2: Three steps, no scales
-  how_lead: Logging lunch takes less time than eating it.
+  how_h2: How it works
+  how_lead: You don't have to weigh your food or look it up in a list.
   steps:
     - [Snap, One photo of your plate. Or say the meal aloud or scan a barcode., add.webp, "Add meal: photo, voice or barcode"]
     - [Check, Miska suggests the dishes and portions. One tap fixes a mistake., review.webp, "Checking a meal from a photo"]
-    - [Stay on track, "Your daily target, protein, fat and carbohydrates in one place.", home.webp, "The day at a glance"]
-  food_eyebrow: Real food
-  food_h2: Knows dishes, not just ingredients
-  food_text: Miska recognizes whole dishes, from spaghetti bolognese and chicken curry to sushi and Caesar salad, and takes the values from trusted nutrition databases, not from random entries on the internet.
-  food_tags: [pasta, curry, burgers, salads, sushi, pizza, oatmeal, and thousands more]
+    - ["See what's left", "Your daily target, protein, fat and carbohydrates in one place.", home.webp, "The day at a glance"]
+  food_h2: It knows whole dishes
+  food_text: You don't have to enter a curry as rice, chicken and oil. Miska has the dish, worked out from a recipe for a usual portion. You set the grams to match your own plate.
   hero_photo: bolognese
-  dish_photos: [bolognese, curry, caesar, kase]
-  dishes: [Spaghetti bolognese, Chicken curry with rice, Chicken Caesar salad, Oatmeal with berries]
-  calm_h2: A calm helper,<br>not a watchdog
-  calm_text: No red numbers and no guilt. On a good day, Miska gives you a nod. On a bad one, you just pick up again tomorrow.
+  dish_photos: [curry, caesar, pizza, burger]
+  dishes: [Chicken curry with rice, Chicken Caesar salad, Pizza margherita, Cheeseburger with fries]
+  calm_h2: When you eat more,<br>nothing happens
+  calm_text: Miska has no red numbers and won't hold a second helping against you. When you hit your target, it tells you so. Tomorrow it starts counting again.
   calm:
-    - [leaf, Praise instead of alarms, "It looks at your week, not one bad day."]
+    - [leaf, Praise instead of alarms, "Getting close to your target is enough."]
     - [noad, No ads, "Paid for by subscriptions, not by your data. The basics are free."]
     - [lock, Your data stays with you, "No sign-up. Your meals, weight and profile stay on your phone."]
   calm_alt: Miska in dark mode
-  cta_h2: Be among the first
-  cta_text: Miska is coming to Google Play soon. Drop us a line and we'll let you know when it's out.
+  cta_h2: Miska is coming soon
+  cta_text: Drop us a line and we'll let you know when it's on Google Play.
   cta_button: Let me know
   cta_subject: Miska – let me know
   coach_eyebrow: For coaches and nutritionists
@@ -151,7 +131,7 @@ en:
   coach_link: I'm interested
   coach_subject: Miska for coaches and nutritionists
   more_eyebrow: More ways to log
-  more_h2: Logging without the effort
+  more_h2: What else it does
   more:
     - [barcode, Barcodes, Product not found? Snap the nutrition label.]
     - [mic, Voice, "Say what you ate, like “2 rolls”."]
@@ -181,7 +161,7 @@ en:
     - First 7 days free
     - Cancel any time in Google Play
   faq_eyebrow: Questions
-  faq_h2: What people ask
+  faq_h2: Questions
   faq:
     - [Is Miska free?, "Yes, the basics are free and there are no ads. You can try photo recognition and whole-meal voice entries, and Premium makes them unlimited."]
     - [Is there an iPhone version?, Not yet. Miska starts on Android and an iPhone version is planned to follow soon after.]
@@ -193,194 +173,174 @@ en:
 
 sk:
   nav_how: Ako to funguje
-  nav_coaches: Pre trénerov a nutričných špecialistov
+  nav_coaches: Pre trénerov a nutričných špecialistov
   nav_cta: Čoskoro na Google Play
   chips_label: Sekcie stránky
   tag: Čoskoro pre Android
   h1_before: Kalórie<br>z
   h1_em: jednej fotky
-  h1_after: .
-  lead: Odfoťte tanier a Miska spozná sviečkovú aj knedľu, odhadne porciu a zapíše ju do vášho dňa. Vám stačí výsledok potvrdiť.
+  lead: Miska je počítadlo kalórií pre Android. Odfotíte obed, ona napíše, čo na tanieri vidí a koľko to asi má. Keď sa pomýli, opravíte ju.
   play_small: Čoskoro na
   how_link: Ako to funguje
-  checks: [Bez reklám, Bez účtu, Dáta len v telefóne]
-  chip_today: Dnes
-  chip_today_num: 1 855
-  chip_today_of: kcal zostáva
-  chip_meal: Sviečková, 450 g
-  chip_meal_note: rozpoznané z fotky
-  chip_kcal: 878 kcal
-  phone_alt: "Miska: kontrola jedla z fotky"
+  checks: [Bez reklám, Bez účtu, Dáta len v telefóne]
+  phone_alt: "Miska: kontrola jedla z fotky"
   trust:
-    - [cam, Z fotky, aj hlasom alebo kódom]
-    - [bowl, Slovenské jedlá, s overenými hodnotami]
-    - [leaf, V pokoji, bez alarmov a výčitiek]
+    - [cam, Z fotky, aj hlasom alebo kódom]
+    - [bowl, Slovenské jedlá, s overenými hodnotami]
+    - [leaf, V pokoji, bez alarmov a výčitiek]
     - [lock, Súkromne, "bez účtu, bez reklám"]
-  how_eyebrow: Ako to funguje
-  how_h2: Tri kroky, žiadne váženie
-  how_lead: Zapísať obed trvá kratšie ako ho zjesť.
+  how_h2: Ako to funguje
+  how_lead: Jedlo nemusíte vážiť ani hľadať v zozname.
   steps:
     - [Odfoťte, Jedna fotka taniera. Alebo jedlo povedzte nahlas či naskenujte kód., add.webp, "Pridať jedlo: fotka, hlas alebo čiarový kód"]
-    - [Skontrolujte, Miska navrhne jedlá a porcie. Opravíte ich jedným ťuknutím., review.webp, "Kontrola jedla z fotky"]
-    - [Majte prehľad, "Denný cieľ, bielkoviny, tuky a sacharidy na jednom mieste.", home.webp, "Prehľad dňa"]
-  food_eyebrow: Slovenská kuchyňa
+    - [Skontrolujte, Miska navrhne jedlá a porcie. Opravíte ich jedným ťuknutím., review.webp, "Kontrola jedla z fotky"]
+    - ["Sledujte, čo zostáva", "Denný cieľ, bielkoviny, tuky a sacharidy na jednom mieste.", home.webp, "Prehľad dňa"]
   food_h2: Vie, čo sú bryndzové halušky
-  food_text: Zahraničné aplikácie často nepoznajú jedlá, ktoré u nás jeme každý deň. Miska pozná slovenské aj české jedlá a hodnoty berie z overených databáz, nie z náhodných záznamov na internete.
-  food_tags: [bryndzové halušky, kapustnica, lokše, bryndzové pirohy, sviečková, guláš, rezeň, a tisíce ďalších]
-  hero_photo: svickova
-  dish_photos: [svickova, gulas, rizek, kase]
-  dishes: [Sviečková, Guláš s knedľou, Rezeň so šalátom, Ovsená kaša]
-  calm_h2: Pokojný pomocník,<br>nie dozorca
-  calm_text: Žiadne červené čísla a žiadne výčitky. Keď sa darí, Miska vás pochváli. Keď nie, jednoducho pokračujete zajtra.
+  food_text: Miska pozná slovenské aj české jedlá, spočítané podľa receptov na obvyklú porciu. Gramy si upravíte podľa svojho taniera.
+  hero_photo: halusky
+  dish_photos: [halusky-2, kapustnica, syr, rizek]
+  dishes: [Bryndzové halušky, Kapustnica, Vyprážaný syr, Rezeň so šalátom]
+  calm_h2: Keď zjete viac,<br>nič sa nedeje
+  calm_text: Miska neukazuje červené čísla a nikomu nevyčíta druhú porciu. Keď sa do cieľa trafíte, pochváli vás. Zajtra sa počíta odznova.
   calm:
-    - [leaf, Pochvala namiesto alarmov, "Hodnotí týždeň, nie jeden horší deň."]
+    - [leaf, Pochvala namiesto alarmov, "Do cieľa sa stačí trafiť približne."]
     - [noad, Žiadne reklamy, "Platí sa predplatným, nie vašimi údajmi. Základ je zadarmo."]
-    - [lock, Údaje zostávajú u vás, "Bez registrácie. Jedlá, váha aj profil zostávajú v telefóne."]
-  calm_alt: Miska v tmavom režime
-  cta_h2: Buďte pri tom od prvého dňa
-  cta_text: Miska čoskoro vyjde na Google Play. Napíšte nám a dáme vám vedieť, keď bude na stiahnutie.
+    - [lock, Údaje zostávajú u vás, "Bez registrácie. Jedlá, váha aj profil zostávajú v telefóne."]
+  calm_alt: Miska v tmavom režime
+  cta_h2: Miska čoskoro vyjde
+  cta_text: Napíšte nám a dáme vám vedieť, keď bude na stiahnutie na Google Play.
   cta_button: Dajte mi vedieť
   cta_subject: Miska – dajte mi vedieť
-  coach_eyebrow: Pre trénerov a nutričných špecialistov
-  coach_h3: Pracujete s klientmi na jedálničku?
-  coach_text: Pripravujeme verziu, v ktorej uvidíte, čo klienti jedia, a pošlete im plán. Napíšte nám a ozveme sa vám medzi prvými.
+  coach_eyebrow: Pre trénerov a nutričných špecialistov
+  coach_h3: Pracujete s klientmi na jedálničku?
+  coach_text: Pripravujeme verziu, v ktorej uvidíte, čo klienti jedia, a pošlete im plán. Napíšte nám a ozveme sa vám medzi prvými.
   coach_link: Mám záujem
-  coach_subject: Miska pre trénerov a nutričných špecialistov
+  coach_subject: Miska pre trénerov a nutričných špecialistov
   more_eyebrow: Čo ešte vie
-  more_h2: Zapisovanie bez námahy
+  more_h2: Čo ešte vie
   more:
     - [barcode, Čiarový kód, "Výrobok sa nenašiel? Odfoťte nutričnú tabuľku."]
     - [mic, Hlasom, "Povedzte, čo ste zjedli, napríklad „2 rožky“."]
-    - [copy, Jedným ťuknutím, "Nedávne a obľúbené jedlá alebo celý včerajšok."]
+    - [copy, Jedným ťuknutím, "Nedávne a obľúbené jedlá alebo celý včerajšok."]
     - [bolt, Rýchle pridanie, Ponáhľate sa? Zapíšte rovno len kalórie.]
-    - [chart, História, "Tri mesiace týždeň po týždni, aj dni v cieli."]
-    - [scale, Váha, Zapisujte si váhu a sledujte trend.]
-    - [bell, Večerná pripomienka, "Jemná, a len keď o ňu stojíte."]
-    - [backup, Záloha, Uložte ju do súboru a obnovte v novom telefóne.]
+    - [chart, História, "Tri mesiace týždeň po týždni, aj dni v cieli."]
+    - [scale, Váha, Zapisujte si váhu a sledujte trend.]
+    - [bell, Večerná pripomienka, "Jemná, a len keď o ňu stojíte."]
+    - [backup, Záloha, Uložte ju do súboru a obnovte v novom telefóne.]
     - [palette, Podľa vás, "Svetlý aj tmavý režim, tri farebné motívy, kcal alebo kJ."]
   price_eyebrow: Zadarmo aj Premium
   price_h2: Základ je zadarmo
-  price_lead: Bez reklám v oboch verziách. Cenu vo vašej mene ukáže Google Play.
+  price_lead: Bez reklám v oboch verziách. Cenu vo vašej mene ukáže Google Play.
   free_name: Zadarmo
   free_note: navždy
   free:
-    - Ručný zápis, vyhľadávanie a čiarové kódy
-    - Nutričná tabuľka z fotky
-    - História, graf a váha
+    - Ručný zápis, vyhľadávanie a čiarové kódy
+    - Nutričná tabuľka z fotky
+    - História, graf a váha
     - Jedno jedlo hlasom („2 rožky“) bez obmedzenia
-    - 5 rozpoznaní z fotky a 3 zápisy celého jedla hlasom na vyskúšanie
+    - 5 rozpoznaní z fotky a 3 zápisy celého jedla hlasom na vyskúšanie
   premium_name: Premium
   premium_note: mesačne alebo ročne
   premium:
-    - Rozpoznanie z fotky bez počítania
-    - Hlasový zápis, ktorý pochopí celé jedlo v jednej vete
+    - Rozpoznanie z fotky bez počítania
+    - Hlasový zápis, ktorý pochopí celé jedlo v jednej vete
     - Prvých 7 dní zadarmo
-    - Zrušíte kedykoľvek v Google Play
+    - Zrušíte kedykoľvek v Google Play
   faq_eyebrow: Časté otázky
-  faq_h2: Na čo sa ľudia pýtajú
+  faq_h2: Časté otázky
   faq:
-    - [Je Miska zadarmo?, "Áno, základ je zadarmo a bez reklám. Rozpoznanie z fotky a zápis celého jedla hlasom si môžete vyskúšať a s Premium ich máte bez počítania."]
-    - [Bude Miska po slovensky?, "Áno. Prvá verzia bude po česky a po anglicky, slovenčinu pridáme v niektorej z prvých aktualizácií. Obrazovky na tejto stránke už sú z pripravovanej slovenskej verzie."]
+    - [Je Miska zadarmo?, "Áno, základ je zadarmo a bez reklám. Rozpoznanie z fotky a zápis celého jedla hlasom si môžete vyskúšať a s Premium ich máte bez počítania."]
+    - [Bude Miska po slovensky?, "Áno. Prvá verzia bude po česky a po anglicky, slovenčinu pridáme v niektorej z prvých aktualizácií. Obrazovky na tejto stránke už sú z pripravovanej slovenskej verzie."]
     - [Bude Miska aj na iPhone?, "Zatiaľ je len pre Android. Verziu pre iPhone plánujeme."]
-    - [Potrebujem účet?, Nie. Miska funguje bez registrácie a všetko si pamätá vo vašom telefóne.]
-    - [Aké presné je to z fotky?, "Je to odhad. Miska spozná jedlo a bežnú porciu a hodnoty berie z overených databáz. Vy výsledok skontrolujete a porciu prípadne upravíte jedným ťuknutím."]
-    - [Čo z telefónu odchádza?, "Len to, čo je potrebné: fotka alebo vyslovená veta na rozpoznanie, bez vášho mena a profilu, a po rozpoznaní sa zmaže. Ďalej anonymné hlásenia o pádoch a počty používania, len ak ich povolíte, a v Nastaveniach ich môžete kedykoľvek vypnúť. Podrobne v <a href=\"/sk/sukromie/\">zásadách ochrany súkromia</a>."]
-    - [Funguje bez internetu?, "Vyhľadávanie a ručný zápis áno. Rozpoznanie fotky alebo vysloveného jedla a dohľadanie čiarového kódu potrebujú pripojenie."]
-    - [Je to lekárska aplikácia?, "Nie. Miska dáva odhady, ktoré pomáhajú jesť s väčším rozmyslom. Ak máte zdravotné ťažkosti, poraďte sa o strave s lekárom alebo nutričným terapeutom."]
+    - [Potrebujem účet?, Nie. Miska funguje bez registrácie a všetko si pamätá vo vašom telefóne.]
+    - [Aké presné je to z fotky?, "Je to odhad. Miska spozná jedlo a bežnú porciu a hodnoty berie z overených databáz. Vy výsledok skontrolujete a porciu prípadne upravíte jedným ťuknutím."]
+    - [Čo z telefónu odchádza?, "Len to, čo je potrebné: fotka alebo vyslovená veta na rozpoznanie, bez vášho mena a profilu, a po rozpoznaní sa zmaže. Ďalej anonymné hlásenia o pádoch a počty používania, len ak ich povolíte, a v Nastaveniach ich môžete kedykoľvek vypnúť. Podrobne v <a href=\"/sk/sukromie/\">zásadách ochrany súkromia</a>."]
+    - [Funguje bez internetu?, "Vyhľadávanie a ručný zápis áno. Rozpoznanie fotky alebo vysloveného jedla a dohľadanie čiarového kódu potrebujú pripojenie."]
+    - [Je to lekárska aplikácia?, "Nie. Miska dáva odhady, ktoré pomáhajú jesť s väčším rozmyslom. Ak máte zdravotné ťažkosti, poraďte sa o strave s lekárom alebo nutričným terapeutom."]
 
 pl:
   nav_how: Jak to działa
-  nav_coaches: Dla trenerów i dietetyków
-  nav_cta: Wkrótce w Google Play
+  nav_coaches: Dla trenerów i dietetyków
+  nav_cta: Wkrótce w Google Play
   chips_label: Sekcje strony
   tag: Wkrótce na Androida
-  h1_before: Kalorie<br>z jednego
+  h1_before: Kalorie<br>z jednego
   h1_em: zdjęcia
-  h1_after: .
-  lead: Zrób zdjęcie talerza, a Miska rozpozna jedzenie, oszacuje porcję i zapisze ją w twoim dniu. Ty tylko sprawdzasz wynik.
+  lead: Miska to licznik kalorii na Androida. Robisz zdjęcie obiadu, a ona zapisuje, co widzi na talerzu i ile to mniej więcej ma kalorii. Gdy się pomyli, poprawiasz.
   play_small: Wkrótce w
   how_link: Jak to działa
-  checks: [Bez reklam, Bez konta, Dane tylko w telefonie]
-  chip_today: Dziś
-  chip_today_num: "1855"
-  chip_today_of: kcal zostało
-  chip_meal: Spaghetti bolognese, 350 g
-  chip_meal_note: rozpoznane ze zdjęcia
-  chip_kcal: 438 kcal
+  checks: [Bez reklam, Bez konta, Dane tylko w telefonie]
   phone_alt: "Miska: sprawdzanie posiłku ze zdjęcia"
   trust:
     - [cam, Ze zdjęcia, albo głosem lub kodem]
-    - [bowl, Prawdziwe dania, ze sprawdzonymi wartościami]
-    - [leaf, Spokojnie, bez alarmów i wyrzutów]
+    - [bowl, Polskie dania, ze sprawdzonymi wartościami]
+    - [leaf, Spokojnie, bez alarmów i wyrzutów]
     - [lock, Prywatnie, "bez konta, bez reklam"]
-  how_eyebrow: Jak to działa
-  how_h2: Trzy kroki, bez ważenia
-  how_lead: Zapisanie obiadu trwa krócej niż jego zjedzenie.
+  how_h2: Jak to działa
+  how_lead: Nie musisz ważyć jedzenia ani szukać go na liście.
   steps:
     - [Zrób zdjęcie, "Jedno zdjęcie talerza. Możesz też powiedzieć na głos, co jesz, albo zeskanować kod.", add.webp, "Dodawanie posiłku: zdjęcie, głos lub kod kreskowy"]
-    - [Sprawdź, Miska zaproponuje dania i porcje. Poprawisz je jednym stuknięciem., review.webp, "Sprawdzanie posiłku ze zdjęcia"]
-    - [Śledź swój dzień, "Dzienny cel, białko, tłuszcze i węglowodany w jednym miejscu.", home.webp, "Podsumowanie dnia"]
-  food_eyebrow: Prawdziwe jedzenie
-  food_h2: Zna dania, nie tylko składniki
-  food_text: Miska rozpoznaje całe dania, od pierogów ruskich i bigosu po spaghetti i sushi. Wartości bierze ze sprawdzonych baz danych, a nie z przypadkowych wpisów w internecie.
-  food_tags: [pierogi ruskie, bigos, żurek, gołąbki, barszcz, pizza, sushi, i tysiące innych]
-  hero_photo: bolognese
-  dish_photos: [bolognese, curry, caesar, kase]
-  dishes: [Spaghetti bolognese, Kurczak curry z ryżem, Sałatka Cezar z kurczakiem, Owsianka z owocami]
-  calm_h2: Spokojny pomocnik,<br>nie strażnik
-  calm_text: Żadnych czerwonych liczb i żadnych wyrzutów. Gdy dobrze idzie, Miska cię pochwali. Gdy nie, po prostu zaczynasz znowu jutro.
+    - [Sprawdź, Miska zaproponuje dania i porcje. Poprawisz je jednym stuknięciem., review.webp, "Sprawdzanie posiłku ze zdjęcia"]
+    - ["Zobacz, ile zostało", "Dzienny cel, białko, tłuszcze i węglowodany w jednym miejscu.", home.webp, "Podsumowanie dnia"]
+  food_h2: Zna pierogi, bigos i żurek
+  food_text: Miska rozpoznaje całe dania, od gołąbków po spaghetti i sushi, policzone według przepisów na zwykłą porcję. Gramy dopasujesz do swojego talerza.
+  hero_photo: pierogi
+  dish_photos: [schabowy, bigos, zurek, golabki]
+  dishes: [Schabowy z ziemniakami, Bigos, Żurek, Gołąbki]
+  calm_h2: Gdy zjesz więcej,<br>nic się nie dzieje
+  calm_text: Miska nie pokazuje czerwonych liczb i nikomu nie wypomina dokładki. Gdy trafisz w cel, pochwali cię. Jutro liczy od nowa.
   calm:
-    - [leaf, Pochwała zamiast alarmów, "Patrzy na cały tydzień, a nie na jeden gorszy dzień."]
-    - [noad, Żadnych reklam, "Miska utrzymuje się z subskrypcji, a nie z twoich danych. Podstawy są za darmo."]
-    - [lock, Dane zostają u ciebie, "Bez rejestracji. Posiłki, waga i profil zostają w telefonie."]
-  calm_alt: Miska w ciemnym motywie
-  cta_h2: Bądź z nami od pierwszego dnia
-  cta_text: Miska wkrótce pojawi się w Google Play. Napisz do nas, a damy ci znać, gdy będzie można ją pobrać.
+    - [leaf, Pochwała zamiast alarmów, "Wystarczy trafić w cel w przybliżeniu."]
+    - [noad, Żadnych reklam, "Miska utrzymuje się z subskrypcji, a nie z twoich danych. Podstawy są za darmo."]
+    - [lock, Dane zostają u ciebie, "Bez rejestracji. Posiłki, waga i profil zostają w telefonie."]
+  calm_alt: Miska w ciemnym motywie
+  cta_h2: Miska wkrótce wychodzi
+  cta_text: Napisz do nas, a damy ci znać, gdy będzie można ją pobrać z Google Play.
   cta_button: Dajcie mi znać
   cta_subject: Miska – dajcie mi znać
-  coach_eyebrow: Dla trenerów i dietetyków
-  coach_h3: Układasz jadłospisy z klientami?
-  coach_text: Przygotowujemy wersję, w której zobaczysz, co jedzą twoi klienci, i wyślesz im plan. Napisz do nas, a odezwiemy się w pierwszej kolejności.
+  coach_eyebrow: Dla trenerów i dietetyków
+  coach_h3: Układasz jadłospisy z klientami?
+  coach_text: Przygotowujemy wersję, w której zobaczysz, co jedzą twoi klienci, i wyślesz im plan. Napisz do nas, a odezwiemy się w pierwszej kolejności.
   coach_link: Chcę wiedzieć więcej
-  coach_subject: Miska dla trenerów i dietetyków
+  coach_subject: Miska dla trenerów i dietetyków
   more_eyebrow: Co jeszcze potrafi
-  more_h2: Zapisywanie bez wysiłku
+  more_h2: Co jeszcze potrafi
   more:
     - [barcode, Kod kreskowy, "Nie ma produktu? Zrób zdjęcie tabeli wartości odżywczych."]
     - [mic, Głosem, "Powiedz, co jesz, na przykład „2 bułki”."]
-    - [copy, Jednym stuknięciem, "Ostatnie i ulubione posiłki albo cały wczorajszy dzień."]
+    - [copy, Jednym stuknięciem, "Ostatnie i ulubione posiłki albo cały wczorajszy dzień."]
     - [bolt, Szybkie dodanie, Spieszysz się? Zapisz same kalorie.]
-    - [chart, Historia, "Trzy miesiące, tydzień po tygodniu, z dniami w celu."]
-    - [scale, Waga, Zapisuj wagę i śledź trend.]
-    - [bell, Wieczorne przypomnienie, "Delikatne i tylko wtedy, gdy je włączysz."]
-    - [backup, Kopia zapasowa, Zapisz ją do pliku i przywróć na nowym telefonie.]
-    - [palette, Po twojemu, "Jasny i ciemny motyw, trzy wersje kolorów, kcal lub kJ."]
-  price_eyebrow: Za darmo i Premium
+    - [chart, Historia, "Trzy miesiące, tydzień po tygodniu, z dniami w celu."]
+    - [scale, Waga, Zapisuj wagę i śledź trend.]
+    - [bell, Wieczorne przypomnienie, "Delikatne i tylko wtedy, gdy je włączysz."]
+    - [backup, Kopia zapasowa, Zapisz ją do pliku i przywróć na nowym telefonie.]
+    - [palette, Po twojemu, "Jasny i ciemny motyw, trzy wersje kolorów, kcal lub kJ."]
+  price_eyebrow: Za darmo i Premium
   price_h2: Podstawy są za darmo
-  price_lead: Obie wersje są bez reklam. Cenę w twojej walucie pokaże Google Play.
+  price_lead: Obie wersje są bez reklam. Cenę w twojej walucie pokaże Google Play.
   free_name: Za darmo
   free_note: na zawsze
   free:
-    - Ręczne dodawanie, wyszukiwanie i kody kreskowe
+    - Ręczne dodawanie, wyszukiwanie i kody kreskowe
     - Wartości odżywcze ze zdjęcia etykiety
-    - Historia, wykres i waga
+    - Historia, wykres i waga
     - Jeden produkt głosem („2 bułki”) bez limitu
-    - 5 rozpoznań ze zdjęcia i 3 całe posiłki głosem na próbę
+    - 5 rozpoznań ze zdjęcia i 3 całe posiłki głosem na próbę
   premium_name: Premium
   premium_note: miesięcznie lub rocznie
   premium:
     - Rozpoznawanie ze zdjęć bez liczenia
-    - Głos, który rozumie cały posiłek w jednym zdaniu
+    - Głos, który rozumie cały posiłek w jednym zdaniu
     - Pierwsze 7 dni za darmo
-    - Anulujesz w każdej chwili w Google Play
+    - Anulujesz w każdej chwili w Google Play
   faq_eyebrow: Częste pytania
-  faq_h2: O co ludzie pytają
+  faq_h2: Częste pytania
   faq:
-    - [Czy Miska jest za darmo?, "Tak, podstawy są za darmo i bez reklam. Rozpoznawanie ze zdjęcia i zapisywanie całego posiłku głosem możesz wypróbować, a z Premium korzystasz z nich bez liczenia."]
-    - [Kiedy Miska będzie dostępna w Polsce?, "Najpierw wychodzi w innych krajach, po czesku i po angielsku. Polska wersja jest w przygotowaniu i to z niej pochodzą ekrany na tej stronie. Napisz do nas, a damy ci znać, gdy będzie gotowa."]
+    - [Czy Miska jest za darmo?, "Tak, podstawy są za darmo i bez reklam. Rozpoznawanie ze zdjęcia i zapisywanie całego posiłku głosem możesz wypróbować, a z Premium korzystasz z nich bez liczenia."]
+    - [Kiedy Miska będzie dostępna w Polsce?, "Najpierw wychodzi w innych krajach, po czesku i po angielsku. Polska wersja jest w przygotowaniu i to z niej pochodzą ekrany na tej stronie. Napisz do nas, a damy ci znać, gdy będzie gotowa."]
     - [Czy będzie wersja na iPhone'a?, "Na razie Miska jest tylko na Androida. Wersję na iPhone'a planujemy."]
-    - [Czy potrzebuję konta?, Nie. Miska działa bez rejestracji i wszystko przechowuje w twoim telefonie.]
-    - [Jak dokładny jest wynik ze zdjęcia?, "To szacunek. Miska rozpoznaje danie i typową porcję, a wartości bierze ze sprawdzonych baz danych. Ty sprawdzasz wynik i w razie potrzeby poprawiasz porcję jednym stuknięciem."]
-    - [Co opuszcza telefon?, "Tylko to, co jest potrzebne: zdjęcie lub wypowiedziane zdanie do rozpoznania, bez twojego imienia i profilu, usuwane po rozpoznaniu. Do tego anonimowe raporty o błędach i statystyki użycia, tylko za twoją zgodą, a w Ustawieniach możesz je w każdej chwili wyłączyć. Szczegóły znajdziesz w <a href=\"/pl/prywatnosc/\">polityce prywatności</a>."]
-    - [Czy działa bez internetu?, "Wyszukiwanie i ręczne dodawanie tak. Rozpoznawanie zdjęcia lub wypowiedzianego posiłku oraz sprawdzanie kodu kreskowego wymagają połączenia."]
-    - [Czy to aplikacja medyczna?, "Nie. Miska podaje szacunki, które pomagają jeść bardziej świadomie. Jeśli masz problemy zdrowotne, porozmawiaj o diecie z lekarzem lub dietetykiem."]
+    - [Czy potrzebuję konta?, Nie. Miska działa bez rejestracji i wszystko przechowuje w twoim telefonie.]
+    - [Jak dokładny jest wynik ze zdjęcia?, "To szacunek. Miska rozpoznaje danie i typową porcję, a wartości bierze ze sprawdzonych baz danych. Ty sprawdzasz wynik i w razie potrzeby poprawiasz porcję jednym stuknięciem."]
+    - [Co opuszcza telefon?, "Tylko to, co jest potrzebne: zdjęcie lub wypowiedziane zdanie do rozpoznania, bez twojego imienia i profilu, usuwane po rozpoznaniu. Do tego anonimowe raporty o błędach i statystyki użycia, tylko za twoją zgodą, a w Ustawieniach możesz je w każdej chwili wyłączyć. Szczegóły znajdziesz w <a href=\"/pl/prywatnosc/\">polityce prywatności</a>."]
+    - [Czy działa bez internetu?, "Wyszukiwanie i ręczne dodawanie tak. Rozpoznawanie zdjęcia lub wypowiedzianego posiłku oraz sprawdzanie kodu kreskowego wymagają połączenia."]
+    - [Czy to aplikacja medyczna?, "Nie. Miska podaje szacunki, które pomagają jeść bardziej świadomie. Jeśli masz problemy zdrowotne, porozmawiaj o diecie z lekarzem lub dietetykiem."]
