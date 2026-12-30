@@ -11,9 +11,9 @@
         <img class="logo logo-dark" src="/assets/miska-dark.svg" alt="" width="160" height="48">
       </a>
       <nav>
-        <a href="{{ l.privacy_url }}">{{ l.privacy }}</a>
+        <a class="privacy" href="{{ l.privacy_url }}">{{ l.privacy }}</a>
         {% include languages.html %}
-      </nav>
+        {% include look-button.html %}      </nav>
     </div>
   </header>
   <main>

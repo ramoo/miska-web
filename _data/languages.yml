@@ -7,21 +7,25 @@
   privacy: Soukromí
   privacy_url: /cs/soukromi/
   menu: Jazyk
+  dark: Tmavý vzhled
 - code: en
   name: English
   locale: en_US
   privacy: Privacy
   privacy_url: /privacy/
   menu: Language
+  dark: Dark look
 - code: pl
   name: Polski
   locale: pl_PL
   privacy: Prywatność
   privacy_url: /pl/prywatnosc/
   menu: Język
+  dark: Ciemny wygląd
 - code: sk
   name: Slovenčina
   locale: sk_SK
   privacy: Súkromie
   privacy_url: /sk/sukromie/
   menu: Jazyk
+  dark: Tmavý vzhľad

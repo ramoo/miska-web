@@ -3,8 +3,7 @@
 <html lang="{{ page.lang }}">
 <head>
 {% include head.html %}
-  <link rel="stylesheet" href="/assets/home.css?v={{ site.time | date: '%s' }}">
-  <link rel="preload" href="/assets/home/{{ t.hero_photo }}.webp" as="image">
+  <link rel="preload" href="/assets/home/{{ t.hero_photo }}-plate.webp" as="image">
 </head>
 <body class="home">
 {% include home-icons.html %}
@@ -17,9 +16,9 @@
     <nav>
       <a class="wide" href="#how">{{ t.nav_how }}</a>
       <a class="wide" href="#coaches">{{ t.nav_coaches }}</a>
-      <a href="{{ l.privacy_url }}">{{ l.privacy }}</a>
+      <a class="privacy" href="{{ l.privacy_url }}">{{ l.privacy }}</a>
       {% include languages.html %}
-      <a class="pill" href="#soon">{{ t.nav_cta }}</a>
+      {% include look-button.html %}      <a class="pill" href="#soon">{{ t.nav_cta }}</a>
     </nav>
   </div>
   <nav class="chips" aria-label="{{ t.chips_label }}">
@@ -31,11 +30,12 @@
   </nav>
 </header>
 <section class="hero">
+  <svg class="leaf l1" aria-hidden="true"><use href="#i-leaf-full"/></svg><svg class="leaf l2" aria-hidden="true"><use href="#i-leaf-full"/></svg>
   <div class="wrap">
     <div class="hgrid">
       <div>
         <span class="tag">{{ t.tag }}</span>
-        <h1>{{ t.h1_before }} <em>{{ t.h1_em }}</em></h1>
+        <h1>{{ t.h1_before }} <em>{{ t.h1_em }}<svg viewBox="0 0 300 16" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M3 11C70 3 160 2 297 8" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round"/></svg></em></h1>
         <p class="lead">{{ t.lead }}</p>
         <div class="ctas">
           <a class="play" href="#soon"><svg aria-hidden="true"><use href="#i-play"/></svg><span><small>{{ t.play_small }}</small><b>Google Play</b></span></a>
@@ -44,8 +44,14 @@
         <ul class="checks">{% for c in t.checks %}<li><svg aria-hidden="true"><use href="#i-check"/></svg>{{ c }}</li>{% endfor %}</ul>
       </div>
       <div class="art" aria-hidden="true">
-        <div class="photo" style="background-image: url('/assets/home/{{ t.hero_photo }}.webp')"></div>
-        <div class="phone"><img src="/assets/home/{{ page.lang }}/review.webp" alt="" width="824" height="1894"></div>
+        <img class="dish" src="/assets/home/{{ t.hero_photo }}-plate.webp" alt="" width="900" height="620">
+        <div class="phone live">
+          <div class="screen">
+            <img src="/assets/home/{{ page.lang }}/review.webp" alt="" width="824" height="1894">
+            <div class="cam" style="background-image: url('/assets/home/{{ t.hero_photo }}.webp')"><i></i></div>
+            <img class="sheet" src="/assets/home/{{ page.lang }}/review.webp" alt="" width="824" height="1894">
+          </div>
+        </div>
       </div>
     </div>
   </div>
@@ -70,7 +76,7 @@
   </ol>
 
   <section class="food">
-    <div>
+    <div class="food-t">
       <h2>{{ t.food_h2 }}</h2>
       <p>{{ t.food_text }}</p>
     </div>
@@ -133,6 +139,7 @@
     <div class="soon" id="soon">
       <h2>{{ t.cta_h2 }}</h2>
       <p>{{ t.cta_text }}</p>
+      <img class="plate" src="/assets/home/{{ t.hero_photo }}-plate.webp" alt="" width="900" height="620" loading="lazy">
       <a class="play" href="mailto:support@ramoo.cz?subject={{ t.cta_subject | uri_escape }}"><svg aria-hidden="true"><use href="#i-play"/></svg><span><small>Google Play</small><b>{{ t.cta_button }}</b></span></a>
     </div>
     <div class="coach" id="coaches">
@@ -145,6 +152,18 @@
 </main>
 {% include footer.html %}
 <script>
+/* Hero phone: take the photo, then the result slides up. Plays once, when the phone is in view. */
+(() => {
+  const phone = document.querySelector('.live');
+  if (!phone || !('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  phone.classList.add('wait');
+  const seen = new IntersectionObserver(e => {
+    if (!e[0].isIntersecting) return;
+    seen.disconnect();
+    phone.classList.replace('wait', 'go');
+  }, { threshold: 0.45 });
+  seen.observe(phone);
+})();
 /* Section row (phone and tablet): mark the section in view and keep its chip visible. */
 (() => {
   const row = document.querySelector('.chips');
