@@ -1,4 +1,5 @@
-/* Home page (_layouts/home.html). Base colors and fonts come from style.css. */
+/* Home page (_layouts/home.html). Base colors and fonts come from style.css,
+   the dark colors from _includes/look.html. */
 .home {
   --paper: #fbfaf6; --cream: #f6f3ec; --mint: #e3f2e7; --deep: #0d4526; --ink: #1d1f1c;
   --card: #fff; --chip-shadow: rgba(20, 40, 25, .28); --rule: #e6e2d8;
@@ -7,14 +8,6 @@
   --hero: #0d4526; --hero-leaf: #15552f; --hero-ink: #fffdf6; --hero-soft: #d3e6d5; --hero-link: #fff; --hero-em: #ffc94d; --hero-chip: rgba(255, 255, 255, .14);
   --yolk: #fbdc8b; --sprout: #cbe6c5; --peach: #f8c8ae; --on: #1f2a1a; --on-soft: #434a3b; --sunny: #f9d77e;
   background: var(--paper); overflow-x: clip; position: relative; z-index: 0;
-}
-@media (prefers-color-scheme: dark) {
-  .home {
-    --paper: #121512; --cream: #1a1e1a; --mint: #18301f; --deep: #0f2e19; --ink: #e8ebe5;
-    --card: #1f241f; --chip-shadow: rgba(0, 0, 0, .6); --rule: #2a302a;
-    --hero: #0b3520; --hero-leaf: #114429;
-    --yolk: #573e0f; --sprout: #1d4227; --peach: #54281a; --on: #f4f1e6; --on-soft: #d2cfbf; --sunny: #e9bd52;
-  }
 }
 .home .wrap { max-width: 1160px; margin: 0 auto; padding: 0 32px; }
 .home footer { max-width: 1160px; padding-left: 32px; padding-right: 32px; border-color: var(--rule); }
@@ -26,12 +19,12 @@
 /* Top bar */
 .topbar { position: sticky; top: 0; z-index: 50; background: var(--hero); border-bottom: 0; }
 .home .bar { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-top: 18px; padding-bottom: 18px; }
-.bar nav { display: flex; align-items: center; gap: 24px; }
-.bar nav a { text-decoration: none; font-weight: 600; font-size: 16px; }
+.bar nav { display: flex; align-items: center; gap: 20px; }
+.bar nav a { text-decoration: none; font-weight: 600; font-size: 16px; white-space: nowrap; }
 .home .langs ul { padding: 6px; }
 .bar nav .langs summary { font-size: 16px; }
 .bar nav a:hover, .bar nav a:focus-visible { text-decoration: underline; }
-.home .bar nav > a:not(.pill), .bar nav .langs summary { color: var(--hero-link); }
+.home .bar nav > a:not(.pill), .bar nav .langs summary, .bar .look { color: var(--hero-link); }
 .home .topbar .logo-light { display: none; }
 .home .topbar .logo-dark { display: block; }
 .chips { display: none; }
@@ -209,6 +202,8 @@
 @keyframes rise { from { transform: translateY(50px); } to { transform: none; } }
 @keyframes drift { from { transform: translateY(26px); } to { transform: translateY(-26px); } }
 
+/* Just above the tablet layout the full bar is tight in Slovak; the footer has the privacy link too. */
+@media (min-width: 1101px) and (max-width: 1200px) { .bar .privacy { display: none; } }
 @media (max-width: 1100px) {
   .feats { grid-template-columns: 1fr 1fr; }
   .bar nav .wide { display: none; }

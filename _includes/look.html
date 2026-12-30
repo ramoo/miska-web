@@ -1,0 +1,47 @@
+{%- comment %} The dark look and the switch for it. The rules are inline, so a page never flashes in the other look, and stand after the stylesheets. Without the script they follow the device and the button (_includes/look-button.html) is not shown. The button's choice is kept in this browser only, and only while it differs from the device. {% endcomment %}
+  <style id="dark" media="(prefers-color-scheme: dark)">
+    :root {
+      --bg: #121512;
+      --text: #e8ebe5;
+      --muted: #a9b0a6;
+      --primary: #94d69e;
+      --accent: #18301f;
+      --line: #2a302a;
+    }
+    .logo-light { display: none; }
+    .logo-dark { display: inline; }
+    {%- if page.layout == 'home' %}
+    .home {
+      --paper: #121512; --cream: #1a1e1a; --mint: #18301f; --deep: #0f2e19; --ink: #e8ebe5;
+      --card: #1f241f; --chip-shadow: rgba(0, 0, 0, .6); --rule: #2a302a;
+      --hero: #0b3520; --hero-leaf: #114429;
+      --yolk: #573e0f; --sprout: #1d4227; --peach: #54281a; --on: #f4f1e6; --on-soft: #d2cfbf; --sunny: #e9bd52;
+    }
+    {%- endif %}
+  </style>
+  <script>
+  (() => {
+    const root = document.documentElement, rules = document.getElementById('dark');
+    const device = matchMedia('(prefers-color-scheme: dark)');
+    let choice = null;
+    try { choice = localStorage.getItem('look'); } catch {}
+    const apply = () => {
+      const look = choice || (device.matches ? 'dark' : 'light');
+      root.dataset.look = look;
+      rules.media = look === 'dark' ? 'all' : 'not all';
+      document.querySelector('meta[name=color-scheme]').content = look;
+      const button = document.querySelector('.look');
+      if (button) button.setAttribute('aria-pressed', look === 'dark');
+    };
+    apply();
+    device.addEventListener('change', apply);
+    addEventListener('DOMContentLoaded', apply);
+    addEventListener('click', e => {
+      if (!e.target.closest('.look')) return;
+      const next = root.dataset.look === 'dark' ? 'light' : 'dark';
+      choice = next === (device.matches ? 'dark' : 'light') ? null : next;
+      try { choice ? localStorage.setItem('look', choice) : localStorage.removeItem('look'); } catch {}
+      apply();
+    });
+  })();
+  </script>

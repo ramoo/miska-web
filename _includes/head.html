@@ -7,7 +7,10 @@
   <link rel="apple-touch-icon" href="/assets/icon.png">
   <link rel="preload" href="/assets/fonts/literata-400.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/style.css?v={{ site.time | date: '%s' }}">
-  {%- comment %} The page's language, its home page, and its English page, which names all the other language versions, so every page of the set prints the same list, itself included. {% endcomment %}
+  {%- if page.layout == 'home' %}
+  <link rel="stylesheet" href="/assets/home.css?v={{ site.time | date: '%s' }}">
+  {%- endif %}
+  {% include look.html %}  {%- comment %} The page's language, its home page, and its English page, which names all the other language versions, so every page of the set prints the same list, itself included. {% endcomment %}
   {%- assign l = site.data.languages | where: 'code', page.lang | first %}
   {%- assign home_url = '/' %}{% if page.lang != 'en' %}{% assign home_url = '/' | append: page.lang | append: '/' %}{% endif %}
   {%- if page.lang == 'en' %}{% assign en_url = page.url %}{% else %}{% assign en_url = page.alternate %}{% endif %}

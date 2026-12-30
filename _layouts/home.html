@@ -3,7 +3,6 @@
 <html lang="{{ page.lang }}">
 <head>
 {% include head.html %}
-  <link rel="stylesheet" href="/assets/home.css?v={{ site.time | date: '%s' }}">
   <link rel="preload" href="/assets/home/{{ t.hero_photo }}-plate.webp" as="image">
 </head>
 <body class="home">
@@ -17,9 +16,9 @@
     <nav>
       <a class="wide" href="#how">{{ t.nav_how }}</a>
       <a class="wide" href="#coaches">{{ t.nav_coaches }}</a>
-      <a href="{{ l.privacy_url }}">{{ l.privacy }}</a>
+      <a class="privacy" href="{{ l.privacy_url }}">{{ l.privacy }}</a>
       {% include languages.html %}
-      <a class="pill" href="#soon">{{ t.nav_cta }}</a>
+      {% include look-button.html %}      <a class="pill" href="#soon">{{ t.nav_cta }}</a>
     </nav>
   </div>
   <nav class="chips" aria-label="{{ t.chips_label }}">
