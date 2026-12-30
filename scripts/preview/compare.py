@@ -7,6 +7,8 @@ Changed places are framed: red on the before side (gone or changed), green on th
 of a page frames only that section, not everything that moved down below it."""
 import difflib
 import sys
+from collections import Counter
+from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 
 from PIL import Image, ImageChops, ImageDraw, ImageFilter
@@ -97,43 +99,45 @@ def frame_changes(src, dst, rows, shifts, color):
     return frame(src, keep, color)
 
 
+def main_shifts(moved, most=8):
+    """The shifts most rows moved by. A page changed all over matches by chance at hundreds of
+    shifts, and trying them all took the check over ten minutes."""
+    return [shift for shift, _ in moved.most_common(most)]
+
+
 def highlight(before, after):
     """The two screenshots with their changed places framed."""
     a, b = row_keys(before), row_keys(after)
-    gone, new, shift_a, shift_b = set(), set(), [], []
+    gone, new, moved = set(), set(), Counter()
     for tag, i1, i2, j1, j2 in difflib.SequenceMatcher(None, a, b, autojunk=False).get_opcodes():
         if tag == "equal" and i2 - i1 >= 20:
-            shift_a.append(j1 - i1)
-            shift_b.append(i1 - j1)
+            moved[j1 - i1] += i2 - i1
         if tag in ("replace", "delete"):
             gone.update(range(i1, i2))
         if tag in ("replace", "insert"):
             new.update(range(j1, j2))
-    return frame_changes(before, after, gone, sorted(set(shift_a)), RED), frame_changes(after, before, new, sorted(set(shift_b)), GREEN)
+    shifts = main_shifts(moved)
+    return frame_changes(before, after, gone, shifts, RED), frame_changes(after, before, new, [-s for s in shifts], GREEN)
 
 
-base, head, out = (Path(a) for a in sys.argv[1:4])
-out.mkdir(parents=True, exist_ok=True)
 GAP, LABEL = 24, 40
-changed, same = [], []
-for after_file in sorted(head.glob("*.png")):
-    name = after_file.stem
+
+
+def fit(img):
+    """At most 720 px wide (phone shots are 780 px at 2x) and 2600 px tall."""
+    scale = min(1, 720 / img.width, 2600 / img.height)
+    return img.resize((round(img.width * scale), round(img.height * scale)), Image.LANCZOS)
+
+
+def compare(before_file, after_file, sheet_file):
+    """Writes the two screenshots side by side; False when they are the same."""
     after = Image.open(after_file).convert("RGB")
-    before_file = base / after_file.name
     before = Image.open(before_file).convert("RGB") if before_file.exists() else None
     if before is not None and before.size == after.size and ImageChops.difference(before, after).getbbox() is None:
-        same.append(name)
-        continue
-    changed.append(name)
-    # Each side at most 720 px wide (phone shots are 780 px at 2x) and 2600 px tall.
-    def fit(img):
-        if img is None:
-            return None
-        scale = min(1, 720 / img.width, 2600 / img.height)
-        return img.resize((round(img.width * scale), round(img.height * scale)), Image.LANCZOS)
+        return False
     if before is not None:
         before, after = highlight(before, after)
-    a, b = fit(before), fit(after)
+    a, b = before and fit(before), fit(after)
     w = (a.width if a else b.width) + GAP + b.width
     h = LABEL + max(a.height if a else 0, b.height)
     sheet = Image.new("RGB", (w, h), (236, 236, 232))
@@ -143,7 +147,19 @@ for after_file in sorted(head.glob("*.png")):
     if a:
         sheet.paste(a, (0, LABEL))
     sheet.paste(b, ((a.width if a else b.width) + GAP, LABEL))
-    sheet.save(out / f"{name}.png", optimize=True)
-(out / "changed.txt").write_text("".join(f"{n}\n" for n in changed))
-(out / "unchanged.txt").write_text("".join(f"{n}\n" for n in same))
-print(f"{len(changed)} changed, {len(same)} unchanged")
+    sheet.save(sheet_file, optimize=True)
+    return True
+
+
+if __name__ == "__main__":
+    base, head, out = (Path(a) for a in sys.argv[1:4])
+    out.mkdir(parents=True, exist_ok=True)
+    files = sorted(head.glob("*.png"))
+    # One process per processor: a page changed all over takes about half a minute.
+    with ProcessPoolExecutor() as pool:
+        results = list(pool.map(compare, [base / f.name for f in files], files, [out / f.name for f in files]))
+    changed = [f.stem for f, differs in zip(files, results) if differs]
+    same = [f.stem for f, differs in zip(files, results) if not differs]
+    (out / "changed.txt").write_text("".join(f"{n}\n" for n in changed))
+    (out / "unchanged.txt").write_text("".join(f"{n}\n" for n in same))
+    print(f"{len(changed)} changed, {len(same)} unchanged")
