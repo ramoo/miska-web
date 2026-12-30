@@ -26,8 +26,8 @@ cs:
   food_h2: Ví, co je svíčková
   food_text: V Misce jsou stovky českých jídel, spočítaných podle receptů na obvyklou porci. Gramy si upravíte podle svého talíře.
   hero_photo: svickova
-  dish_photos: [svickova-2, gulas, rizek, vepro]
-  dishes: [Svíčková na smetaně, Guláš s knedlíkem, Řízek se salátem, Vepřo knedlo zelo]
+  dish_photos: [gulas, rizek, kulajda, syr]
+  dishes: [Guláš s knedlíkem, Řízek se salátem, Kulajda, Smažený sýr]
   calm_h2: Když sníte víc,<br>nic se neděje
   calm_text: Miska neukazuje červená čísla a nikomu nevyčítá druhou porci. Když se do cíle trefíte, pochválí vás. Zítra se počítá znovu.
   calm:
