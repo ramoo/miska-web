@@ -282,8 +282,8 @@ pl:
     - [Zrób zdjęcie, "Jedno zdjęcie talerza. Możesz też powiedzieć na głos, co jesz, albo zeskanować kod.", add.webp, "Dodawanie posiłku: zdjęcie, głos lub kod kreskowy"]
     - [Sprawdź, Miska zaproponuje dania i porcje. Poprawisz je jednym stuknięciem., review.webp, "Sprawdzanie posiłku ze zdjęcia"]
     - ["Zobacz, ile zostało", "Dzienny cel, białko, tłuszcze i węglowodany w jednym miejscu.", home.webp, "Podsumowanie dnia"]
-  food_h2: Wie, co to pierogi ruskie
-  food_text: Miska zna całe dania, od pierogów i bigosu po spaghetti i sushi, policzone według przepisów na zwykłą porcję. Gramy dopasujesz do swojego talerza.
+  food_h2: Zna pierogi, bigos i żurek
+  food_text: Miska rozpoznaje całe dania, od gołąbków po spaghetti i sushi, policzone według przepisów na zwykłą porcję. Gramy dopasujesz do swojego talerza.
   hero_photo: pierogi
   dish_photos: [schabowy, bigos, zurek, golabki]
   dishes: [Schabowy z ziemniakami, Bigos, Żurek, Gołąbki]
