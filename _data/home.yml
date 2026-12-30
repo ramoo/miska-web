@@ -10,13 +10,13 @@ cs:
   lead: Miska je počítadlo kalorií pro Android. Vyfotíte oběd, ona napíše, co na talíři vidí a kolik to asi má. Když se splete, opravíte ji.
   play_small: Brzy na
   how_link: Jak to funguje
-  checks: [Bez reklam, Bez účtu, Data jen v telefonu]
+  checks: [Bez reklam, Bez účtu, Záznamy jen v telefonu]
   phone_alt: "Miska: kontrola jídla z fotky"
   trust:
     - [cam, Z fotky, i hlasem nebo kódem]
     - [bowl, Česká jídla, s ověřenými hodnotami]
     - [leaf, V klidu, bez alarmů a výčitek]
-    - [lock, Soukromě, "bez účtu, bez reklam"]
+    - [scale, Cíl podle vás, "z výšky, váhy a plánu"]
   how_h2: Jak to funguje
   how_lead: Jídlo nemusíte vážit ani hledat v seznamu.
   steps:
@@ -36,8 +36,8 @@ cs:
     - [lock, Data zůstávají u vás, "Bez registrace. Jídla, váha i profil zůstávají v telefonu."]
   calm_alt: Miska v tmavém režimu
   cta_h2: Miska brzy vyjde
-  cta_text: Napište nám a dáme vám vědět, až bude ke stažení na Google Play.
-  cta_button: Dejte mi vědět
+  cta_text: Pošlete nám e-mail a ozveme se, až bude Miska na Google Play.
+  cta_button: "Napište mi, až vyjde"
   cta_subject: Miska – dejte mi vědět
   coach_eyebrow: Pro trenéry a nutriční specialisty
   coach_h3: Pracujete s klienty na jídelníčku?
@@ -45,9 +45,9 @@ cs:
   coach_link: Mám zájem
   coach_subject: Miska pro trenéry a nutriční specialisty
   more_eyebrow: Co dalšího umí
-  more_h2: Co dalšího umí
+  more_h2: Když zrovna nefotíte
   more:
-    - [barcode, Čárový kód, "Výrobek se nenašel? Vyfoťte nutriční tabulku."]
+    - [barcode, Čárový kód, Naskenujte obal. Neznámý výrobek přidáte vyfocením nutriční tabulky.]
     - [mic, Hlasem, "Řekněte, co jste snědli, třeba „2 rohlíky“."]
     - [copy, Jedním klepnutím, "Nedávná a oblíbená jídla, nebo celý včerejšek."]
     - [bolt, Rychlý zápis, Spěcháte? Zapište rovnou jen kalorie.]
@@ -58,7 +58,7 @@ cs:
     - [palette, Po vašem, "Světlý i tmavý režim, tři barevné motivy, kcal nebo kJ."]
   price_eyebrow: Zdarma i Premium
   price_h2: Základ je zdarma
-  price_lead: Bez reklam v obou verzích. Cenu ve vaší měně ukáže Google Play.
+  price_lead: Cenu ve vaší měně ukáže Google Play.
   free_name: Zdarma
   free_note: navždy
   free:
@@ -77,7 +77,7 @@ cs:
   faq_eyebrow: Časté otázky
   faq_h2: Časté otázky
   faq:
-    - [Je Miska zdarma?, "Ano, základ je zdarma a bez reklam. Rozpoznání z fotky a zápis celého jídla hlasem si můžete vyzkoušet a s Premium je máte bez omezení."]
+    - [Je Miska zdarma?, "Ano, základ je zdarma. Rozpoznání z fotky a zápis celého jídla hlasem si můžete vyzkoušet. S Premium se nepočítají, platí jen denní strop proti zneužití, který najdete v <a href=\"/cs/podminky/\">podmínkách</a>."]
     - [Bude Miska i na iPhone?, "Zatím je jen pro Android. Verze pro iPhone má přijít brzy po ní."]
     - [Potřebuji účet?, Ne. Miska funguje bez registrace a všechno si pamatuje ve vašem telefonu.]
     - [Jak přesné je to z fotky?, "Je to odhad. Miska pozná jídlo a běžnou porci a hodnoty bere z ověřených databází. Vy výsledek zkontrolujete a porci případně upravíte jedním klepnutím."]
@@ -96,13 +96,13 @@ en:
   lead: Miska is a calorie tracker for Android. You take a picture of lunch, it writes down what it sees and roughly how much that is. If it gets something wrong, you fix it.
   play_small: Coming soon to
   how_link: How it works
-  checks: [No ads, No account, Data stays on your phone]
+  checks: [No ads, No account, Your log stays on your phone]
   phone_alt: "Miska: checking a meal from a photo"
   trust:
     - [cam, From a photo, "or by voice or barcode"]
     - [bowl, Real dishes, with trusted values]
     - [leaf, Calm, no alarms or guilt]
-    - [lock, Private, "no account, no ads"]
+    - [scale, Your own target, "from height, weight and plan"]
   how_h2: How it works
   how_lead: You don't have to weigh your food or look it up in a list.
   steps:
@@ -122,8 +122,8 @@ en:
     - [lock, Your data stays with you, "No sign-up. Your meals, weight and profile stay on your phone."]
   calm_alt: Miska in dark mode
   cta_h2: Miska is coming soon
-  cta_text: Drop us a line and we'll let you know when it's on Google Play.
-  cta_button: Let me know
+  cta_text: Send us an email and we'll get back to you when Miska is on Google Play.
+  cta_button: Tell me when it's out
   cta_subject: Miska – let me know
   coach_eyebrow: For coaches and nutritionists
   coach_h3: Do you plan meals with clients?
@@ -131,9 +131,9 @@ en:
   coach_link: I'm interested
   coach_subject: Miska for coaches and nutritionists
   more_eyebrow: More ways to log
-  more_h2: What else it does
+  more_h2: When you're not taking photos
   more:
-    - [barcode, Barcodes, Product not found? Snap the nutrition label.]
+    - [barcode, Barcodes, "Scan the pack. Add an unknown product with a photo of its nutrition label."]
     - [mic, Voice, "Say what you ate, like “2 rolls”."]
     - [copy, One tap, "Recent and favorite meals, or all of yesterday."]
     - [bolt, Quick add, In a hurry? Log just the calories.]
@@ -144,7 +144,7 @@ en:
     - [palette, Your way, "Light and dark mode, three color themes, metric or US units, kcal or kJ."]
   price_eyebrow: Free and Premium
   price_h2: The basics are free
-  price_lead: No ads in either. Google Play shows the price in your currency.
+  price_lead: Google Play shows the price in your currency.
   free_name: Free
   free_note: forever
   free:
@@ -163,7 +163,7 @@ en:
   faq_eyebrow: Questions
   faq_h2: Questions
   faq:
-    - [Is Miska free?, "Yes, the basics are free and there are no ads. You can try photo recognition and whole-meal voice entries, and Premium makes them unlimited."]
+    - [Is Miska free?, "Yes, the basics are free. You can try photo recognition and whole-meal voice entries. With Premium they are not counted; there is only a daily cap against abuse, which is in the <a href=\"/terms/\">terms of use</a>."]
     - [Is there an iPhone version?, Not yet. Miska starts on Android and an iPhone version is planned to follow soon after.]
     - [Do I need an account?, No. Miska works without signing up and keeps everything on your phone.]
     - [How accurate is the photo?, "It's an estimate. Miska recognizes the dish and a typical portion and takes the values from trusted nutrition databases. You check the result and adjust the portion with one tap if needed."]
@@ -182,13 +182,13 @@ sk:
   lead: Miska je počítadlo kalórií pre Android. Odfotíte obed, ona napíše, čo na tanieri vidí a koľko to asi má. Keď sa pomýli, opravíte ju.
   play_small: Čoskoro na
   how_link: Ako to funguje
-  checks: [Bez reklám, Bez účtu, Dáta len v telefóne]
+  checks: [Bez reklám, Bez účtu, Záznamy len v telefóne]
   phone_alt: "Miska: kontrola jedla z fotky"
   trust:
     - [cam, Z fotky, aj hlasom alebo kódom]
     - [bowl, Slovenské jedlá, s overenými hodnotami]
     - [leaf, V pokoji, bez alarmov a výčitiek]
-    - [lock, Súkromne, "bez účtu, bez reklám"]
+    - [scale, Cieľ podľa vás, "z výšky, váhy a plánu"]
   how_h2: Ako to funguje
   how_lead: Jedlo nemusíte vážiť ani hľadať v zozname.
   steps:
@@ -208,8 +208,8 @@ sk:
     - [lock, Údaje zostávajú u vás, "Bez registrácie. Jedlá, váha aj profil zostávajú v telefóne."]
   calm_alt: Miska v tmavom režime
   cta_h2: Miska čoskoro vyjde
-  cta_text: Napíšte nám a dáme vám vedieť, keď bude na stiahnutie na Google Play.
-  cta_button: Dajte mi vedieť
+  cta_text: Pošlite nám e-mail a ozveme sa, keď bude Miska na Google Play.
+  cta_button: "Napíšte mi, keď vyjde"
   cta_subject: Miska – dajte mi vedieť
   coach_eyebrow: Pre trénerov a nutričných špecialistov
   coach_h3: Pracujete s klientmi na jedálničku?
@@ -217,9 +217,9 @@ sk:
   coach_link: Mám záujem
   coach_subject: Miska pre trénerov a nutričných špecialistov
   more_eyebrow: Čo ešte vie
-  more_h2: Čo ešte vie
+  more_h2: Keď práve nefotíte
   more:
-    - [barcode, Čiarový kód, "Výrobok sa nenašiel? Odfoťte nutričnú tabuľku."]
+    - [barcode, Čiarový kód, Naskenujte obal. Neznámy výrobok pridáte odfotením nutričnej tabuľky.]
     - [mic, Hlasom, "Povedzte, čo ste zjedli, napríklad „2 rožky“."]
     - [copy, Jedným ťuknutím, "Nedávne a obľúbené jedlá alebo celý včerajšok."]
     - [bolt, Rýchle pridanie, Ponáhľate sa? Zapíšte rovno len kalórie.]
@@ -230,7 +230,7 @@ sk:
     - [palette, Podľa vás, "Svetlý aj tmavý režim, tri farebné motívy, kcal alebo kJ."]
   price_eyebrow: Zadarmo aj Premium
   price_h2: Základ je zadarmo
-  price_lead: Bez reklám v oboch verziách. Cenu vo vašej mene ukáže Google Play.
+  price_lead: Cenu vo vašej mene ukáže Google Play.
   free_name: Zadarmo
   free_note: navždy
   free:
@@ -249,7 +249,7 @@ sk:
   faq_eyebrow: Časté otázky
   faq_h2: Časté otázky
   faq:
-    - [Je Miska zadarmo?, "Áno, základ je zadarmo a bez reklám. Rozpoznanie z fotky a zápis celého jedla hlasom si môžete vyskúšať a s Premium ich máte bez počítania."]
+    - [Je Miska zadarmo?, "Áno, základ je zadarmo. Rozpoznanie z fotky a zápis celého jedla hlasom si môžete vyskúšať. S Premium sa nepočítajú, platí len denný strop proti zneužitiu, ktorý nájdete v <a href=\"/sk/podmienky/\">podmienkach</a>."]
     - [Bude Miska po slovensky?, "Áno. Prvá verzia bude po česky a po anglicky, slovenčinu pridáme v niektorej z prvých aktualizácií. Obrazovky na tejto stránke už sú z pripravovanej slovenskej verzie."]
     - [Bude Miska aj na iPhone?, "Zatiaľ je len pre Android. Verziu pre iPhone plánujeme."]
     - [Potrebujem účet?, Nie. Miska funguje bez registrácie a všetko si pamätá vo vašom telefóne.]
@@ -269,13 +269,13 @@ pl:
   lead: Miska to licznik kalorii na Androida. Robisz zdjęcie obiadu, a ona zapisuje, co widzi na talerzu i ile to mniej więcej ma kalorii. Gdy się pomyli, poprawiasz.
   play_small: Wkrótce w
   how_link: Jak to działa
-  checks: [Bez reklam, Bez konta, Dane tylko w telefonie]
+  checks: [Bez reklam, Bez konta, Zapisy tylko w telefonie]
   phone_alt: "Miska: sprawdzanie posiłku ze zdjęcia"
   trust:
     - [cam, Ze zdjęcia, albo głosem lub kodem]
     - [bowl, Polskie dania, ze sprawdzonymi wartościami]
     - [leaf, Spokojnie, bez alarmów i wyrzutów]
-    - [lock, Prywatnie, "bez konta, bez reklam"]
+    - [scale, Cel dla ciebie, "ze wzrostu, wagi i planu"]
   how_h2: Jak to działa
   how_lead: Nie musisz ważyć jedzenia ani szukać go na liście.
   steps:
@@ -295,8 +295,8 @@ pl:
     - [lock, Dane zostają u ciebie, "Bez rejestracji. Posiłki, waga i profil zostają w telefonie."]
   calm_alt: Miska w ciemnym motywie
   cta_h2: Miska wkrótce wychodzi
-  cta_text: Napisz do nas, a damy ci znać, gdy będzie można ją pobrać z Google Play.
-  cta_button: Dajcie mi znać
+  cta_text: Wyślij nam e-mail, a odezwiemy się, gdy Miska będzie w Google Play.
+  cta_button: "Dajcie znać, gdy wyjdzie"
   cta_subject: Miska – dajcie mi znać
   coach_eyebrow: Dla trenerów i dietetyków
   coach_h3: Układasz jadłospisy z klientami?
@@ -304,9 +304,9 @@ pl:
   coach_link: Chcę wiedzieć więcej
   coach_subject: Miska dla trenerów i dietetyków
   more_eyebrow: Co jeszcze potrafi
-  more_h2: Co jeszcze potrafi
+  more_h2: Gdy akurat nie robisz zdjęć
   more:
-    - [barcode, Kod kreskowy, "Nie ma produktu? Zrób zdjęcie tabeli wartości odżywczych."]
+    - [barcode, Kod kreskowy, "Zeskanuj opakowanie. Nieznany produkt dodasz, robiąc zdjęcie tabeli wartości odżywczych."]
     - [mic, Głosem, "Powiedz, co jesz, na przykład „2 bułki”."]
     - [copy, Jednym stuknięciem, "Ostatnie i ulubione posiłki albo cały wczorajszy dzień."]
     - [bolt, Szybkie dodanie, Spieszysz się? Zapisz same kalorie.]
@@ -317,7 +317,7 @@ pl:
     - [palette, Po twojemu, "Jasny i ciemny motyw, trzy wersje kolorów, kcal lub kJ."]
   price_eyebrow: Za darmo i Premium
   price_h2: Podstawy są za darmo
-  price_lead: Obie wersje są bez reklam. Cenę w twojej walucie pokaże Google Play.
+  price_lead: Cenę w twojej walucie pokaże Google Play.
   free_name: Za darmo
   free_note: na zawsze
   free:
@@ -336,7 +336,7 @@ pl:
   faq_eyebrow: Częste pytania
   faq_h2: Częste pytania
   faq:
-    - [Czy Miska jest za darmo?, "Tak, podstawy są za darmo i bez reklam. Rozpoznawanie ze zdjęcia i zapisywanie całego posiłku głosem możesz wypróbować, a z Premium korzystasz z nich bez liczenia."]
+    - [Czy Miska jest za darmo?, "Tak, podstawy są za darmo. Rozpoznawanie ze zdjęcia i zapisywanie całego posiłku głosem możesz wypróbować. Z Premium nie są liczone, obowiązuje tylko dzienny limit chroniący przed nadużyciami, który znajdziesz w <a href=\"/pl/warunki/\">warunkach</a>."]
     - [Kiedy Miska będzie dostępna w Polsce?, "Najpierw wychodzi w innych krajach, po czesku i po angielsku. Polska wersja jest w przygotowaniu i to z niej pochodzą ekrany na tej stronie. Napisz do nas, a damy ci znać, gdy będzie gotowa."]
     - [Czy będzie wersja na iPhone'a?, "Na razie Miska jest tylko na Androida. Wersję na iPhone'a planujemy."]
     - [Czy potrzebuję konta?, Nie. Miska działa bez rejestracji i wszystko przechowuje w twoim telefonie.]

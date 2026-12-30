@@ -117,7 +117,8 @@
 .soon { background: var(--sunny); border-radius: 36px; padding: 56px 300px 56px 56px; position: relative; overflow: hidden; scroll-margin-top: 20px; }
 .home .soon h2 { font-size: 42px; margin: 0 0 12px; line-height: 1.1; max-width: 11em; color: #1f2a1a; }
 .soon p { color: #433f26; font-size: 19px; margin-bottom: 28px; max-width: 19em; line-height: 1.5; }
-.soon .play { background: #000; color: #fff; }
+.mail { display: inline-flex; align-items: center; gap: 8px; background: #0d4526; color: #fff; text-decoration: none; font-weight: 600; font-size: 17px; line-height: 1.25; border-radius: 999px; padding: 14px 20px 14px 16px; }
+.mail svg { width: 24px; height: 24px; flex: none; }
 .soon .plate { position: absolute; right: -150px; top: 50%; width: 430px; height: auto; margin-top: -145px; filter: drop-shadow(0 22px 22px rgba(80, 55, 0, .35)); }
 .coach { border: 1.5px solid var(--rule); border-radius: 36px; padding: 44px; scroll-margin-top: 20px; }
 .coach .eyebrow { display: block; margin-bottom: 10px; }
@@ -187,8 +188,8 @@
   .dishes figure:hover img { transform: scale(1.05); }
   .trust > div, .feats li { transition: transform .2s ease; }
   .trust > div:hover, .feats li:hover { transform: translateY(-4px); }
-  .play, .bar .pill { transition: transform .15s ease; }
-  .play:hover, .bar .pill:hover { transform: translateY(-2px); }
+  .play, .mail, .bar .pill { transition: transform .15s ease; }
+  .play:hover, .mail:hover, .bar .pill:hover { transform: translateY(-2px); }
   /* Things move with the page as it scrolls; nothing is hidden before it moves. */
   @supports (animation-timeline: view()) {
     .steps .phone { animation: rise linear both; animation-timeline: view(); animation-range: entry 0% cover 40%; }
