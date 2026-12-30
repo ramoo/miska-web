@@ -17,6 +17,11 @@
       --hero: #0b3520; --hero-leaf: #114429;
       --yolk: #573e0f; --sprout: #1d4227; --peach: #54281a; --on: #f4f1e6; --on-soft: #d2cfbf; --sunny: #e9bd52;
     }
+    .phone .on-light { display: none; }
+    .phone .on-dark { display: block; }
+    .steps .phone, .calm .phone { background: #343a34; }
+    .pair .phone:first-child { z-index: 1; }
+    .pair .phone + .phone { z-index: 2; }
     {%- endif %}
   </style>
   <script>

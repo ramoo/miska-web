@@ -47,9 +47,9 @@
         <img class="dish" src="/assets/home/{{ t.hero_photo }}-plate.webp" alt="" width="900" height="620">
         <div class="phone live">
           <div class="screen">
-            <img src="/assets/home/{{ page.lang }}/review.webp" alt="" width="824" height="1894">
+            {% include app-screen.html file="review" alt="" %}
             <div class="cam" style="background-image: url('/assets/home/{{ t.hero_photo }}.webp')"><i></i></div>
-            <img class="sheet" src="/assets/home/{{ page.lang }}/review.webp" alt="" width="824" height="1894">
+            {% include app-screen.html file="review" alt="" class="sheet" %}
           </div>
         </div>
       </div>
@@ -67,10 +67,10 @@
     <p>{{ t.how_lead }}</p>
   </div>
   <ol class="steps">
-    {% for s in t.steps %}<li>
+    {% for s in t.steps %}{% assign file = s[2] %}{% assign alt = s[3] %}<li>
       <h3>{{ s[0] }}</h3>
       <p>{{ s[1] }}</p>
-      <div class="phone"><img src="/assets/home/{{ page.lang }}/{{ s[2] }}" alt="{{ s[3] }}" width="824" height="1894" loading="lazy"></div>
+      <div class="phone">{% include app-screen.html file=file alt=alt %}</div>
     </li>
     {% endfor %}
   </ol>
@@ -105,7 +105,13 @@
         {% endfor %}
       </ul>
     </div>
-    <div class="phone"><img src="/assets/home/{{ page.lang }}/home-dark.webp" alt="{{ t.calm_alt }}" width="824" height="1894" loading="lazy"></div>
+    <div class="both">
+      <p>{{ t.both_looks }}</p>
+      <div class="pair">
+        <div class="phone"><img src="/assets/home/{{ page.lang }}/home.webp" alt="{{ t.calm_alt }}" width="824" height="1894" loading="lazy"></div>
+        <div class="phone"><img src="/assets/home/{{ page.lang }}/home-dark.webp" alt="" width="824" height="1894" loading="lazy"></div>
+      </div>
+    </div>
   </section>
 
   <section class="price" id="price">
