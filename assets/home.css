@@ -41,6 +41,8 @@
 .phone { --w: 270px; --r: calc(var(--w) * .1); width: var(--w); border-radius: calc(var(--r) + 9px); background: #111; padding: 9px; box-shadow: 0 30px 60px -20px rgba(20, 60, 30, .35), 0 10px 20px -10px rgba(0, 0, 0, .25); position: relative; }
 /* The screenshot keeps its own shape (412 × 947), so nothing of the app screen is cut off at the sides. */
 .phone img { display: block; width: 100%; height: auto; aspect-ratio: 412 / 947; border-radius: var(--r); }
+/* The app is shown in the look of the site (_includes/app-screen.html); _includes/look.html swaps them. */
+.phone .on-dark { display: none; }
 
 /* Hero */
 .hero { background: var(--hero); overflow: hidden; position: relative; z-index: 0; }
@@ -110,6 +112,10 @@
 .calm .ic { background: rgba(255, 255, 255, .1); color: #94d69e; width: 42px; height: 42px; }
 .calm li p { color: #b6d0bd; font-size: 16px; }
 .calm li b { display: block; font-size: 18px; color: #fff; }
+/* One screen, half light and half dark, in both looks of the site */
+.both p { width: fit-content; margin: 0 auto 22px; background: rgba(255, 255, 255, .1); color: #d9ecdd; border-radius: 999px; padding: 8px 16px; font-size: 15px; font-weight: 600; }
+.phone .half { position: absolute; left: 9px; top: 9px; width: calc(100% - 18px); clip-path: polygon(64% 0, 100% 0, 100% 100%, 36% 100%); }
+.phone img:has(+ .half) { clip-path: polygon(0 0, 64.5% 0, 36.5% 100%, 0 100%); }
 .calm .phone { margin: 0 auto -200px; background: #0b0d0b; z-index: 2; box-shadow: 0 40px 80px -30px rgba(0, 0, 0, .55); }
 
 /* Coming soon + coaches */

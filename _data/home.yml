@@ -20,9 +20,9 @@ cs:
   how_h2: Jak to funguje
   how_lead: Jídlo nemusíte vážit ani hledat v seznamu.
   steps:
-    - [Vyfoťte, Jedna fotka talíře. Nebo jídlo řekněte nahlas či naskenujte kód., add.webp, "Přidat jídlo: fotka, hlas nebo čárový kód"]
-    - [Zkontrolujte, Miska navrhne jídla a porce. Opravíte jedním klepnutím., review.webp, "Kontrola jídla z fotky"]
-    - ["Sledujte, co zbývá", "Denní cíl, bílkoviny, tuky a sacharidy na jednom místě.", home.webp, "Přehled dne"]
+    - [Vyfoťte, Jedna fotka talíře. Nebo jídlo řekněte nahlas či naskenujte kód., add, "Přidat jídlo: fotka, hlas nebo čárový kód"]
+    - [Zkontrolujte, Miska navrhne jídla a porce. Opravíte jedním klepnutím., review, "Kontrola jídla z fotky"]
+    - ["Sledujte, co zbývá", "Denní cíl, bílkoviny, tuky a sacharidy na jednom místě.", home, "Přehled dne"]
   food_h2: Ví, co je svíčková
   food_text: V Misce jsou stovky českých jídel, spočítaných podle receptů na obvyklou porci. Gramy si upravíte podle svého talíře.
   hero_photo: svickova
@@ -34,7 +34,8 @@ cs:
     - [leaf, Pochvala místo alarmů, "Do cíle se stačí trefit přibližně."]
     - [noad, Žádné reklamy, "Platí se předplatným, ne vašimi daty. Základ je zdarma."]
     - [lock, Data zůstávají u vás, "Bez registrace. Jídla, váha i profil zůstávají v telefonu."]
-  calm_alt: Miska v tmavém režimu
+  calm_alt: "Miska napůl ve světlém a napůl v tmavém režimu"
+  both_looks: Světlý i tmavý vzhled
   cta_h2: Miska brzy vyjde
   cta_text: Pošlete nám e-mail a ozveme se, až bude Miska na Google Play.
   cta_button: "Napište mi, až vyjde"
@@ -106,9 +107,9 @@ en:
   how_h2: How it works
   how_lead: You don't have to weigh your food or look it up in a list.
   steps:
-    - [Snap, One photo of your plate. Or say the meal aloud or scan a barcode., add.webp, "Add meal: photo, voice or barcode"]
-    - [Check, Miska suggests the dishes and portions. One tap fixes a mistake., review.webp, "Checking a meal from a photo"]
-    - ["See what's left", "Your daily target, protein, fat and carbohydrates in one place.", home.webp, "The day at a glance"]
+    - [Snap, One photo of your plate. Or say the meal aloud or scan a barcode., add, "Add meal: photo, voice or barcode"]
+    - [Check, Miska suggests the dishes and portions. One tap fixes a mistake., review, "Checking a meal from a photo"]
+    - ["See what's left", "Your daily target, protein, fat and carbohydrates in one place.", home, "The day at a glance"]
   food_h2: It knows whole dishes
   food_text: You don't have to enter a curry as rice, chicken and oil. Miska has the dish, worked out from a recipe for a usual portion. You set the grams to match your own plate.
   hero_photo: bolognese
@@ -120,7 +121,8 @@ en:
     - [leaf, Praise instead of alarms, "Getting close to your target is enough."]
     - [noad, No ads, "Paid for by subscriptions, not by your data. The basics are free."]
     - [lock, Your data stays with you, "No sign-up. Your meals, weight and profile stay on your phone."]
-  calm_alt: Miska in dark mode
+  calm_alt: "Miska, half in light and half in dark mode"
+  both_looks: Light and dark mode
   cta_h2: Miska is coming soon
   cta_text: Send us an email and we'll get back to you when Miska is on Google Play.
   cta_button: Tell me when it's out
@@ -192,9 +194,9 @@ sk:
   how_h2: Ako to funguje
   how_lead: Jedlo nemusíte vážiť ani hľadať v zozname.
   steps:
-    - [Odfoťte, Jedna fotka taniera. Alebo jedlo povedzte nahlas či naskenujte kód., add.webp, "Pridať jedlo: fotka, hlas alebo čiarový kód"]
-    - [Skontrolujte, Miska navrhne jedlá a porcie. Opravíte ich jedným ťuknutím., review.webp, "Kontrola jedla z fotky"]
-    - ["Sledujte, čo zostáva", "Denný cieľ, bielkoviny, tuky a sacharidy na jednom mieste.", home.webp, "Prehľad dňa"]
+    - [Odfoťte, Jedna fotka taniera. Alebo jedlo povedzte nahlas či naskenujte kód., add, "Pridať jedlo: fotka, hlas alebo čiarový kód"]
+    - [Skontrolujte, Miska navrhne jedlá a porcie. Opravíte ich jedným ťuknutím., review, "Kontrola jedla z fotky"]
+    - ["Sledujte, čo zostáva", "Denný cieľ, bielkoviny, tuky a sacharidy na jednom mieste.", home, "Prehľad dňa"]
   food_h2: Vie, čo sú bryndzové halušky
   food_text: Miska pozná slovenské aj české jedlá, spočítané podľa receptov na obvyklú porciu. Gramy si upravíte podľa svojho taniera.
   hero_photo: halusky
@@ -206,7 +208,8 @@ sk:
     - [leaf, Pochvala namiesto alarmov, "Do cieľa sa stačí trafiť približne."]
     - [noad, Žiadne reklamy, "Platí sa predplatným, nie vašimi údajmi. Základ je zadarmo."]
     - [lock, Údaje zostávajú u vás, "Bez registrácie. Jedlá, váha aj profil zostávajú v telefóne."]
-  calm_alt: Miska v tmavom režime
+  calm_alt: "Miska napoly vo svetlom a napoly v tmavom režime"
+  both_looks: Svetlý aj tmavý vzhľad
   cta_h2: Miska čoskoro vyjde
   cta_text: Pošlite nám e-mail a ozveme sa, keď bude Miska na Google Play.
   cta_button: "Napíšte mi, keď vyjde"
@@ -279,9 +282,9 @@ pl:
   how_h2: Jak to działa
   how_lead: Nie musisz ważyć jedzenia ani szukać go na liście.
   steps:
-    - [Zrób zdjęcie, "Jedno zdjęcie talerza. Możesz też powiedzieć na głos, co jesz, albo zeskanować kod.", add.webp, "Dodawanie posiłku: zdjęcie, głos lub kod kreskowy"]
-    - [Sprawdź, Miska zaproponuje dania i porcje. Poprawisz je jednym stuknięciem., review.webp, "Sprawdzanie posiłku ze zdjęcia"]
-    - ["Zobacz, ile zostało", "Dzienny cel, białko, tłuszcze i węglowodany w jednym miejscu.", home.webp, "Podsumowanie dnia"]
+    - [Zrób zdjęcie, "Jedno zdjęcie talerza. Możesz też powiedzieć na głos, co jesz, albo zeskanować kod.", add, "Dodawanie posiłku: zdjęcie, głos lub kod kreskowy"]
+    - [Sprawdź, Miska zaproponuje dania i porcje. Poprawisz je jednym stuknięciem., review, "Sprawdzanie posiłku ze zdjęcia"]
+    - ["Zobacz, ile zostało", "Dzienny cel, białko, tłuszcze i węglowodany w jednym miejscu.", home, "Podsumowanie dnia"]
   food_h2: Zna pierogi, bigos i żurek
   food_text: Miska rozpoznaje całe dania, od gołąbków po spaghetti i sushi, policzone według przepisów na zwykłą porcję. Gramy dopasujesz do swojego talerza.
   hero_photo: pierogi
@@ -293,7 +296,8 @@ pl:
     - [leaf, Pochwała zamiast alarmów, "Wystarczy trafić w cel w przybliżeniu."]
     - [noad, Żadnych reklam, "Miska utrzymuje się z subskrypcji, a nie z twoich danych. Podstawy są za darmo."]
     - [lock, Dane zostają u ciebie, "Bez rejestracji. Posiłki, waga i profil zostają w telefonie."]
-  calm_alt: Miska w ciemnym motywie
+  calm_alt: "Miska w połowie w jasnym, a w połowie w ciemnym motywie"
+  both_looks: Jasny i ciemny motyw
   cta_h2: Miska wkrótce wychodzi
   cta_text: Wyślij nam e-mail, a odezwiemy się, gdy Miska będzie w Google Play.
   cta_button: "Dajcie znać, gdy wyjdzie"
