@@ -20,6 +20,8 @@
     .phone .on-light { display: none; }
     .phone .on-dark { display: block; }
     .steps .phone, .calm .phone { background: #343a34; }
+    .pair .phone:first-child { z-index: 1; }
+    .pair .phone + .phone { z-index: 2; }
     {%- endif %}
   </style>
   <script>

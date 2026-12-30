@@ -112,11 +112,13 @@
 .calm .ic { background: rgba(255, 255, 255, .1); color: #94d69e; width: 42px; height: 42px; }
 .calm li p { color: #b6d0bd; font-size: 16px; }
 .calm li b { display: block; font-size: 18px; color: #fff; }
-/* One screen, half light and half dark, in both looks of the site */
+/* Two phones, one in each look; the one in the look of the site stands in front (_includes/look.html) */
 .both p { width: fit-content; margin: 0 auto 22px; background: rgba(255, 255, 255, .1); color: #d9ecdd; border-radius: 999px; padding: 8px 16px; font-size: 15px; font-weight: 600; }
-.phone .half { position: absolute; left: 9px; top: 9px; width: calc(100% - 18px); clip-path: polygon(64% 0, 100% 0, 100% 100%, 36% 100%); }
-.phone img:has(+ .half) { clip-path: polygon(0 0, 64.5% 0, 36.5% 100%, 0 100%); }
-.calm .phone { margin: 0 auto -200px; background: #0b0d0b; z-index: 2; box-shadow: 0 40px 80px -30px rgba(0, 0, 0, .55); }
+.pair { display: grid; grid-template-columns: auto auto; justify-content: center; align-items: start; }
+.calm .phone { --w: 232px; margin: 0 0 -200px; background: #0b0d0b; z-index: 2; box-shadow: 0 40px 80px -30px rgba(0, 0, 0, .55); }
+.pair .phone { z-index: 1; }
+.pair .phone + .phone { margin-left: -72px; margin-top: 44px; margin-bottom: -244px; }
+.pair .phone:first-child { z-index: 2; }
 
 /* Coming soon + coaches */
 .duo { display: grid; grid-template-columns: 1.4fr 1fr; gap: 24px; margin: 110px 0 60px; }
@@ -226,6 +228,8 @@
   .steps .phone { --w: 210px; }
   .home h1 { font-size: 56px; }
   .art .dish { left: 0; width: 520px; top: 130px; }
+  .calm { padding: 56px 44px; gap: 36px; }
+  .calm .phone { --w: 200px; }
   .soon { padding: 48px 190px 48px 40px; }
   .home .soon h2 { font-size: 36px; }
   .soon .plate { right: -290px; }
@@ -249,7 +253,8 @@
   .steps .phone { --w: 240px; }
   .food { grid-template-columns: 1fr; margin-top: 80px; gap: 30px; padding: 60px 0; }
   .calm { grid-template-columns: 1fr; padding: 40px 26px; border-radius: 30px; margin-top: 80px; }
-  .calm .phone { --w: 220px; margin-bottom: -150px; }
+  .calm .phone { --w: 160px; margin-bottom: -150px; }
+  .pair .phone + .phone { margin-left: -58px; margin-top: 30px; margin-bottom: -180px; }
   .duo { grid-template-columns: 1fr; margin-top: 70px; }
   .feats { grid-template-columns: 1fr; gap: 12px; }
   .price .sec-h { margin-top: 200px; }
@@ -277,6 +282,7 @@
   .art .phone { --w: 180px; }
 }
 @media (max-width: 350px) {
+  .calm .phone { --w: 144px; }
   .soon { padding-left: 20px; padding-right: 20px; }
   .mail { font-size: 15px; padding-left: 12px; padding-right: 14px; }
   .home .bar nav { gap: 14px; }

@@ -34,7 +34,7 @@ cs:
     - [leaf, Pochvala místo alarmů, "Do cíle se stačí trefit přibližně."]
     - [noad, Žádné reklamy, "Platí se předplatným, ne vašimi daty. Základ je zdarma."]
     - [lock, Data zůstávají u vás, "Bez registrace. Jídla, váha i profil zůstávají v telefonu."]
-  calm_alt: "Miska napůl ve světlém a napůl v tmavém režimu"
+  calm_alt: "Miska ve světlém a tmavém režimu"
   both_looks: Světlý i tmavý vzhled
   cta_h2: Miska brzy vyjde
   cta_text: Pošlete nám e-mail a ozveme se, až bude Miska na Google Play.
@@ -121,7 +121,7 @@ en:
     - [leaf, Praise instead of alarms, "Getting close to your target is enough."]
     - [noad, No ads, "Paid for by subscriptions, not by your data. The basics are free."]
     - [lock, Your data stays with you, "No sign-up. Your meals, weight and profile stay on your phone."]
-  calm_alt: "Miska, half in light and half in dark mode"
+  calm_alt: "Miska in light and dark mode"
   both_looks: Light and dark mode
   cta_h2: Miska is coming soon
   cta_text: Send us an email and we'll get back to you when Miska is on Google Play.
@@ -208,7 +208,7 @@ sk:
     - [leaf, Pochvala namiesto alarmov, "Do cieľa sa stačí trafiť približne."]
     - [noad, Žiadne reklamy, "Platí sa predplatným, nie vašimi údajmi. Základ je zadarmo."]
     - [lock, Údaje zostávajú u vás, "Bez registrácie. Jedlá, váha aj profil zostávajú v telefóne."]
-  calm_alt: "Miska napoly vo svetlom a napoly v tmavom režime"
+  calm_alt: "Miska vo svetlom a tmavom režime"
   both_looks: Svetlý aj tmavý vzhľad
   cta_h2: Miska čoskoro vyjde
   cta_text: Pošlite nám e-mail a ozveme sa, keď bude Miska na Google Play.
@@ -296,7 +296,7 @@ pl:
     - [leaf, Pochwała zamiast alarmów, "Wystarczy trafić w cel w przybliżeniu."]
     - [noad, Żadnych reklam, "Miska utrzymuje się z subskrypcji, a nie z twoich danych. Podstawy są za darmo."]
     - [lock, Dane zostają u ciebie, "Bez rejestracji. Posiłki, waga i profil zostają w telefonie."]
-  calm_alt: "Miska w połowie w jasnym, a w połowie w ciemnym motywie"
+  calm_alt: "Miska w jasnym i ciemnym motywie"
   both_looks: Jasny i ciemny motyw
   cta_h2: Miska wkrótce wychodzi
   cta_text: Wyślij nam e-mail, a odezwiemy się, gdy Miska będzie w Google Play.
