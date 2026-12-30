@@ -16,15 +16,15 @@ cs:
     - [cam, Z fotky, i hlasem nebo kódem]
     - [bowl, Česká jídla, s ověřenými hodnotami]
     - [leaf, V klidu, bez alarmů a výčitek]
-    - [scale, Cíl podle vás, "z výšky, váhy a plánu"]
+    - [scale, Cíl podle vás, "zhubnout, udržet, přibrat"]
   how_h2: Jak to funguje
   how_lead: Jídlo nemusíte vážit ani hledat v seznamu.
   steps:
-    - [Vyfoťte, Jedna fotka talíře. Nebo jídlo řekněte nahlas či naskenujte kód., add, "Přidat jídlo: fotka, hlas nebo čárový kód"]
-    - [Zkontrolujte, Miska navrhne jídla a porce. Opravíte jedním klepnutím., review, "Kontrola jídla z fotky"]
+    - [Vyfoťte, "Jedna fotka talíře, i z galerie. Nebo jídlo řekněte nahlas či naskenujte kód.", add, "Přidat jídlo: fotka, hlas nebo čárový kód"]
+    - [Zkontrolujte, "Miska navrhne jídla a porce. Jedním klepnutím je upravíte, třeba i to, jak mastné jídlo bylo.", review, "Kontrola jídla z fotky"]
     - ["Sledujte, co zbývá", "Denní cíl, bílkoviny, tuky a sacharidy na jednom místě.", home, "Přehled dne"]
   food_h2: Ví, co je svíčková
-  food_text: V Misce jsou stovky českých jídel, spočítaných podle receptů na obvyklou porci. Gramy si upravíte podle svého talíře.
+  food_text: V Misce jsou stovky českých jídel, spočítaných podle receptů na obvyklou porci. Gramy si upravíte podle svého talíře. Najdete tu i jídla z oblíbených fast foodů a kaváren.
   hero_photo: svickova
   dish_photos: [gulas, rizek, kulajda, pstruh]
   dishes: [Guláš s knedlíkem, Řízek se salátem, Kulajda, Pečený pstruh]
@@ -48,12 +48,15 @@ cs:
   more_eyebrow: Co dalšího umí
   more_h2: Když zrovna nefotíte
   more:
-    - [barcode, Čárový kód, Naskenujte obal. Neznámý výrobek přidáte vyfocením nutriční tabulky.]
+    - [barcode, Čárový kód, Miska ho přečte i rovnou při focení jídla. Neznámý výrobek přidáte vyfocením nutriční tabulky.]
+    - [box, Balené výrobky, "Asi 15 tisíc výrobků z českých obchodů najdete podle názvu, i bez internetu."]
+    - [spoon, Lžičky a krajíce, "Porci zadáte na lžičky, krajíce nebo kusy. Vážit nemusíte."]
     - [mic, Hlasem, "Řekněte, co jste snědli, třeba „2 rohlíky“."]
     - [copy, Jedním klepnutím, "Nedávná a oblíbená jídla, nebo celý včerejšek."]
     - [bolt, Rychlý zápis, Spěcháte? Zapište rovnou jen kalorie.]
     - [chart, Historie, "Tři měsíce týden po týdnu, i dny v cíli."]
-    - [scale, Váha, Zapisujte si váhu a sledujte trend.]
+    - [calendar, Zapomenutý den, "Doplníte ho později, až šest dní zpátky."]
+    - [scale, Váha a tempo, "Vyberete si, jak rychle chcete hubnout nebo přibírat. Miska sleduje trend a včas nabídne úpravu cíle."]
     - [bell, Večerní připomínka, "Jemná, a jen když o ni stojíte."]
     - [backup, Záloha, Uložte ji do souboru a obnovte v novém telefonu.]
     - [palette, Po vašem, "Světlý i tmavý režim, tři barevné motivy, kcal nebo kJ."]
@@ -83,7 +86,7 @@ cs:
     - [Potřebuji účet?, Ne. Miska funguje bez registrace a všechno si pamatuje ve vašem telefonu.]
     - [Jak přesné je to z fotky?, "Je to odhad. Miska pozná jídlo a běžnou porci a hodnoty bere z ověřených databází. Vy výsledek zkontrolujete a porci případně upravíte jedním klepnutím."]
     - [Co z telefonu odchází?, "Jen to, co je potřeba: fotka nebo vyslovená věta k rozpoznání, bez vašeho jména a profilu, a po rozpoznání se smaže. Dále anonymní hlášení o pádech a počty používání, jen pokud je povolíte, a v Nastavení je můžete kdykoli vypnout. Podrobně v <a href=\"/cs/soukromi/\">zásadách ochrany soukromí</a>."]
-    - [Funguje bez internetu?, "Vyhledávání a ruční zápis ano. Rozpoznání fotky nebo vysloveného jídla a dohledání čárového kódu potřebují připojení."]
+    - [Funguje bez internetu?, "Vyhledávání a ruční zápis ano, a čárové kódy u výrobků, které už Miska v telefonu má. Rozpoznání fotky nebo vysloveného jídla a dohledání ostatních kódů potřebují připojení."]
     - [Je to lékařská aplikace?, "Ne. Miska dává odhady, které pomáhají jíst s větším rozmyslem. Máte-li zdravotní potíže, poraďte se o stravě s lékařem nebo nutričním terapeutem."]
 
 en:
@@ -103,15 +106,15 @@ en:
     - [cam, From a photo, "or by voice or barcode"]
     - [bowl, Real dishes, with trusted values]
     - [leaf, Calm, no alarms or guilt]
-    - [scale, Your own target, "from height, weight and plan"]
+    - [scale, Your own target, "to lose, keep or gain weight"]
   how_h2: How it works
   how_lead: You don't have to weigh your food or look it up in a list.
   steps:
-    - [Snap, One photo of your plate. Or say the meal aloud or scan a barcode., add, "Add meal: photo, voice or barcode"]
-    - [Check, Miska suggests the dishes and portions. One tap fixes a mistake., review, "Checking a meal from a photo"]
+    - [Snap, "One photo of your plate, or one from your gallery. Or say the meal aloud or scan a barcode.", add, "Add meal: photo, voice or barcode"]
+    - [Check, "Miska suggests the dishes and portions. Change them with a tap, even how greasy the food was.", review, "Checking a meal from a photo"]
     - ["See what's left", "Your daily target, protein, fat and carbohydrates in one place.", home, "The day at a glance"]
   food_h2: It knows whole dishes
-  food_text: You don't have to enter a curry as rice, chicken and oil. Miska has the dish, worked out from a recipe for a usual portion. You set the grams to match your own plate.
+  food_text: You don't have to enter a curry as rice, chicken and oil. Miska has the dish, worked out from a recipe for a usual portion. You set the grams to match your own plate. Burgers, wraps and coffees are there too.
   hero_photo: bolognese
   dish_photos: [curry, caesar, pizza, burger]
   dishes: [Chicken curry with rice, Chicken Caesar salad, Pizza margherita, Cheeseburger with fries]
@@ -135,12 +138,15 @@ en:
   more_eyebrow: More ways to log
   more_h2: When you're not taking photos
   more:
-    - [barcode, Barcodes, "Scan the pack. Add an unknown product with a photo of its nutrition label."]
+    - [barcode, Barcodes, "The meal camera reads them too. Add an unknown product with a photo of its nutrition label."]
+    - [box, Packaged products, "Find products sold in your country by name, even offline."]
+    - [spoon, Spoons and slices, "Enter a portion in teaspoons, slices or pieces. No scale needed."]
     - [mic, Voice, "Say what you ate, like “2 rolls”."]
     - [copy, One tap, "Recent and favorite meals, or all of yesterday."]
     - [bolt, Quick add, In a hurry? Log just the calories.]
     - [chart, History, "Three months, week by week, with your days on target."]
-    - [scale, Weight, Log your weight and follow the trend.]
+    - [calendar, A day you forgot, "Fill it in later, up to six days back."]
+    - [scale, Weight and pace, "Pick how fast you want to lose or gain. Miska follows the trend and offers a new target when you need one."]
     - [bell, Evening reminder, "A gentle one, only if you want it."]
     - [backup, Backup, Save it to a file and restore it on a new phone.]
     - [palette, Your way, "Light and dark mode, three color themes, metric or US units, kcal or kJ."]
@@ -170,7 +176,7 @@ en:
     - [Do I need an account?, No. Miska works without signing up and keeps everything on your phone.]
     - [How accurate is the photo?, "It's an estimate. Miska recognizes the dish and a typical portion and takes the values from trusted nutrition databases. You check the result and adjust the portion with one tap if needed."]
     - [What leaves my phone?, "Only what a feature needs: the photo or spoken sentence to recognize, without your name or profile, deleted once it's done. Plus anonymous crash reports and usage counts, only if you allow them, and you can turn them off in Settings any time. The details are in the <a href=\"/privacy/\">privacy policy</a>."]
-    - [Does it work offline?, "Search and manual logging do. Recognizing a photo or a spoken meal and looking up a barcode need a connection."]
+    - [Does it work offline?, "Search and manual logging do, and so do barcodes of products Miska already has on your phone. Recognizing a photo or a spoken meal and looking up other barcodes need a connection."]
     - [Is it a medical app?, "No. Miska gives estimates to help you eat more mindfully. If you have a health condition, talk to a doctor or a dietitian about your diet."]
 
 sk:
@@ -190,15 +196,15 @@ sk:
     - [cam, Z fotky, aj hlasom alebo kódom]
     - [bowl, Slovenské jedlá, s overenými hodnotami]
     - [leaf, V pokoji, bez alarmov a výčitiek]
-    - [scale, Cieľ podľa vás, "z výšky, váhy a plánu"]
+    - [scale, Cieľ podľa vás, "schudnúť, udržať, pribrať"]
   how_h2: Ako to funguje
   how_lead: Jedlo nemusíte vážiť ani hľadať v zozname.
   steps:
-    - [Odfoťte, Jedna fotka taniera. Alebo jedlo povedzte nahlas či naskenujte kód., add, "Pridať jedlo: fotka, hlas alebo čiarový kód"]
-    - [Skontrolujte, Miska navrhne jedlá a porcie. Opravíte ich jedným ťuknutím., review, "Kontrola jedla z fotky"]
+    - [Odfoťte, "Jedna fotka taniera, aj z galérie. Alebo jedlo povedzte nahlas či naskenujte kód.", add, "Pridať jedlo: fotka, hlas alebo čiarový kód"]
+    - [Skontrolujte, "Miska navrhne jedlá a porcie. Jedným ťuknutím ich upravíte, napríklad aj to, aké mastné jedlo bolo.", review, "Kontrola jedla z fotky"]
     - ["Sledujte, čo zostáva", "Denný cieľ, bielkoviny, tuky a sacharidy na jednom mieste.", home, "Prehľad dňa"]
   food_h2: Vie, čo sú bryndzové halušky
-  food_text: Miska pozná slovenské aj české jedlá, spočítané podľa receptov na obvyklú porciu. Gramy si upravíte podľa svojho taniera.
+  food_text: Miska pozná slovenské aj české jedlá, spočítané podľa receptov na obvyklú porciu. Gramy si upravíte podľa svojho taniera. Nájdete tu aj hamburgery, wrapy a kávy.
   hero_photo: halusky
   dish_photos: [halusky-2, kapustnica, syr, rizek]
   dishes: [Bryndzové halušky, Kapustnica, Vyprážaný syr, Rezeň so šalátom]
@@ -222,12 +228,15 @@ sk:
   more_eyebrow: Čo ešte vie
   more_h2: Keď práve nefotíte
   more:
-    - [barcode, Čiarový kód, Naskenujte obal. Neznámy výrobok pridáte odfotením nutričnej tabuľky.]
+    - [barcode, Čiarový kód, Miska ho prečíta aj rovno pri fotení jedla. Neznámy výrobok pridáte odfotením nutričnej tabuľky.]
+    - [box, Balené výrobky, "Tisíce výrobkov zo slovenských obchodov nájdete podľa názvu, aj bez internetu."]
+    - [spoon, Lyžičky a krajce, "Porciu zadáte na lyžičky, krajce alebo kusy. Vážiť nemusíte."]
     - [mic, Hlasom, "Povedzte, čo ste zjedli, napríklad „2 rožky“."]
     - [copy, Jedným ťuknutím, "Nedávne a obľúbené jedlá alebo celý včerajšok."]
     - [bolt, Rýchle pridanie, Ponáhľate sa? Zapíšte rovno len kalórie.]
     - [chart, História, "Tri mesiace týždeň po týždni, aj dni v cieli."]
-    - [scale, Váha, Zapisujte si váhu a sledujte trend.]
+    - [calendar, Zabudnutý deň, "Doplníte ho neskôr, až šesť dní dozadu."]
+    - [scale, Váha a tempo, "Vyberiete si, ako rýchlo chcete chudnúť alebo priberať. Miska sleduje trend a včas ponúkne úpravu cieľa."]
     - [bell, Večerná pripomienka, "Jemná, a len keď o ňu stojíte."]
     - [backup, Záloha, Uložte ju do súboru a obnovte v novom telefóne.]
     - [palette, Podľa vás, "Svetlý aj tmavý režim, tri farebné motívy, kcal alebo kJ."]
@@ -258,7 +267,7 @@ sk:
     - [Potrebujem účet?, Nie. Miska funguje bez registrácie a všetko si pamätá vo vašom telefóne.]
     - [Aké presné je to z fotky?, "Je to odhad. Miska spozná jedlo a bežnú porciu a hodnoty berie z overených databáz. Vy výsledok skontrolujete a porciu prípadne upravíte jedným ťuknutím."]
     - [Čo z telefónu odchádza?, "Len to, čo je potrebné: fotka alebo vyslovená veta na rozpoznanie, bez vášho mena a profilu, a po rozpoznaní sa zmaže. Ďalej anonymné hlásenia o pádoch a počty používania, len ak ich povolíte, a v Nastaveniach ich môžete kedykoľvek vypnúť. Podrobne v <a href=\"/sk/sukromie/\">zásadách ochrany súkromia</a>."]
-    - [Funguje bez internetu?, "Vyhľadávanie a ručný zápis áno. Rozpoznanie fotky alebo vysloveného jedla a dohľadanie čiarového kódu potrebujú pripojenie."]
+    - [Funguje bez internetu?, "Vyhľadávanie a ručný zápis áno, a čiarové kódy pri výrobkoch, ktoré už Miska v telefóne má. Rozpoznanie fotky alebo vysloveného jedla a dohľadanie ostatných kódov potrebujú pripojenie."]
     - [Je to lekárska aplikácia?, "Nie. Miska dáva odhady, ktoré pomáhajú jesť s väčším rozmyslom. Ak máte zdravotné ťažkosti, poraďte sa o strave s lekárom alebo nutričným terapeutom."]
 
 pl:
@@ -278,15 +287,15 @@ pl:
     - [cam, Ze zdjęcia, albo głosem lub kodem]
     - [bowl, Polskie dania, ze sprawdzonymi wartościami]
     - [leaf, Spokojnie, bez alarmów i wyrzutów]
-    - [scale, Cel dla ciebie, "ze wzrostu, wagi i planu"]
+    - [scale, Cel dla ciebie, "schudnąć, utrzymać, przytyć"]
   how_h2: Jak to działa
   how_lead: Nie musisz ważyć jedzenia ani szukać go na liście.
   steps:
-    - [Zrób zdjęcie, "Jedno zdjęcie talerza. Możesz też powiedzieć na głos, co jesz, albo zeskanować kod.", add, "Dodawanie posiłku: zdjęcie, głos lub kod kreskowy"]
-    - [Sprawdź, Miska zaproponuje dania i porcje. Poprawisz je jednym stuknięciem., review, "Sprawdzanie posiłku ze zdjęcia"]
+    - [Zrób zdjęcie, "Jedno zdjęcie talerza, także z galerii. Możesz też powiedzieć na głos, co jesz, albo zeskanować kod.", add, "Dodawanie posiłku: zdjęcie, głos lub kod kreskowy"]
+    - [Sprawdź, "Miska zaproponuje dania i porcje. Zmienisz je jednym stuknięciem, także to, jak tłuste było danie.", review, "Sprawdzanie posiłku ze zdjęcia"]
     - ["Zobacz, ile zostało", "Dzienny cel, białko, tłuszcze i węglowodany w jednym miejscu.", home, "Podsumowanie dnia"]
   food_h2: Zna pierogi, bigos i żurek
-  food_text: Miska rozpoznaje całe dania, od gołąbków po spaghetti i sushi, policzone według przepisów na zwykłą porcję. Gramy dopasujesz do swojego talerza.
+  food_text: Miska rozpoznaje całe dania, od gołąbków po spaghetti i sushi, policzone według przepisów na zwykłą porcję. Gramy dopasujesz do swojego talerza. Znajdziesz tu też burgery, wrapy i kawy.
   hero_photo: pierogi
   dish_photos: [schabowy, bigos, zurek, golabki]
   dishes: [Schabowy z ziemniakami, Bigos, Żurek, Gołąbki]
@@ -310,12 +319,15 @@ pl:
   more_eyebrow: Co jeszcze potrafi
   more_h2: Gdy akurat nie robisz zdjęć
   more:
-    - [barcode, Kod kreskowy, "Zeskanuj opakowanie. Nieznany produkt dodasz, robiąc zdjęcie tabeli wartości odżywczych."]
+    - [barcode, Kod kreskowy, "Miska odczyta go też od razu podczas robienia zdjęcia. Nieznany produkt dodasz, fotografując tabelę wartości odżywczych."]
+    - [box, Produkty pakowane, "Ponad 20 tysięcy produktów z polskich sklepów znajdziesz po nazwie, także bez internetu."]
+    - [spoon, Łyżeczki i kromki, "Porcję podasz w łyżeczkach, kromkach lub sztukach. Nie musisz ważyć."]
     - [mic, Głosem, "Powiedz, co jesz, na przykład „2 bułki”."]
     - [copy, Jednym stuknięciem, "Ostatnie i ulubione posiłki albo cały wczorajszy dzień."]
     - [bolt, Szybkie dodanie, Spieszysz się? Zapisz same kalorie.]
     - [chart, Historia, "Trzy miesiące, tydzień po tygodniu, z dniami w celu."]
-    - [scale, Waga, Zapisuj wagę i śledź trend.]
+    - [calendar, Zapomniany dzień, "Uzupełnisz go później, nawet sześć dni wstecz."]
+    - [scale, Waga i tempo, "Wybierasz, jak szybko chcesz chudnąć lub tyć. Miska śledzi trend i w porę zaproponuje zmianę celu."]
     - [bell, Wieczorne przypomnienie, "Delikatne i tylko wtedy, gdy je włączysz."]
     - [backup, Kopia zapasowa, Zapisz ją do pliku i przywróć na nowym telefonie.]
     - [palette, Po twojemu, "Jasny i ciemny motyw, trzy wersje kolorów, kcal lub kJ."]
@@ -346,5 +358,5 @@ pl:
     - [Czy potrzebuję konta?, Nie. Miska działa bez rejestracji i wszystko przechowuje w twoim telefonie.]
     - [Jak dokładny jest wynik ze zdjęcia?, "To szacunek. Miska rozpoznaje danie i typową porcję, a wartości bierze ze sprawdzonych baz danych. Ty sprawdzasz wynik i w razie potrzeby poprawiasz porcję jednym stuknięciem."]
     - [Co opuszcza telefon?, "Tylko to, co jest potrzebne: zdjęcie lub wypowiedziane zdanie do rozpoznania, bez twojego imienia i profilu, usuwane po rozpoznaniu. Do tego anonimowe raporty o błędach i statystyki użycia, tylko za twoją zgodą, a w Ustawieniach możesz je w każdej chwili wyłączyć. Szczegóły znajdziesz w <a href=\"/pl/prywatnosc/\">polityce prywatności</a>."]
-    - [Czy działa bez internetu?, "Wyszukiwanie i ręczne dodawanie tak. Rozpoznawanie zdjęcia lub wypowiedzianego posiłku oraz sprawdzanie kodu kreskowego wymagają połączenia."]
+    - [Czy działa bez internetu?, "Wyszukiwanie i ręczne dodawanie tak, a także kody kreskowe produktów, które Miska ma już w telefonie. Rozpoznawanie zdjęcia lub wypowiedzianego posiłku oraz sprawdzanie innych kodów wymagają połączenia."]
     - [Czy to aplikacja medyczna?, "Nie. Miska podaje szacunki, które pomagają jeść bardziej świadomie. Jeśli masz problemy zdrowotne, porozmawiaj o diecie z lekarzem lub dietetykiem."]
