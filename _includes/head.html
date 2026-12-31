@@ -50,7 +50,8 @@
         "description": {{ page.description | jsonify }},
         "url": "{{ site.url }}{{ page.url }}",
         "image": "{{ site.url }}/assets/icon.png",
-        "operatingSystem": "Android",
+        {% if site.data.home[page.lang].store_url %}"installUrl": {{ site.data.home[page.lang].store_url | jsonify }},
+        {% endif %}"operatingSystem": "Android",
         "applicationCategory": "HealthApplication",
         "inLanguage": "{{ page.lang }}"
       }

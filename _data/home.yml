@@ -2,13 +2,14 @@
 cs:
   nav_how: Jak to funguje
   nav_coaches: Pro trenéry a nutriční specialisty
-  nav_cta: Brzy na Google Play
+  store_url: https://play.google.com/store/apps/details?id=cz.ramoo.miska
+  nav_cta: Stáhnout aplikaci
   chips_label: Sekce stránky
-  tag: Brzy pro Android
+  tag: Pro Android
   h1_before: Kalorie<br>z
   h1_em: jedné fotky
   lead: Miska je počítadlo kalorií pro Android. Vyfotíte oběd, ona napíše, co na talíři vidí a kolik to asi má. Když se splete, opravíte ji.
-  play_small: Brzy na
+  play_small: Nyní na
   how_link: Jak to funguje
   checks: [Bez reklam, Bez účtu, Záznamy jen v telefonu]
   phone_alt: "Miska: kontrola jídla z fotky"
@@ -36,10 +37,8 @@ cs:
     - [lock, Data zůstávají u vás, "Bez registrace. Jídla, váha i profil zůstávají v telefonu."]
   calm_alt: "Miska ve světlém a tmavém režimu"
   both_looks: Světlý i tmavý vzhled
-  cta_h2: Miska brzy vyjde
-  cta_text: Pošlete nám e-mail a ozveme se, až bude Miska na Google Play.
-  cta_button: "Napište mi, až vyjde"
-  cta_subject: Miska – dejte mi vědět
+  cta_h2: Miska je venku
+  cta_text: Stáhněte si ji z Google Play. Základ je zdarma.
   coach_eyebrow: Pro trenéry a nutriční specialisty
   coach_h3: Pracujete s klienty na jídelníčku?
   coach_text: Chystáme verzi, ve které uvidíte, co klienti jedí, a pošlete jim plán. Napište nám a ozveme se jako prvním.
@@ -92,13 +91,14 @@ cs:
 en:
   nav_how: How it works
   nav_coaches: For coaches and nutritionists
-  nav_cta: Coming to Google Play
+  store_url: https://play.google.com/store/apps/details?id=cz.ramoo.miska
+  nav_cta: Get the app
   chips_label: Page sections
-  tag: Coming soon for Android
+  tag: For Android
   h1_before: Calories from<br>
   h1_em: one photo
   lead: Miska is a calorie tracker for Android. You take a picture of lunch, it writes down what it sees and roughly how much that is. If it gets something wrong, you fix it.
-  play_small: Coming soon to
+  play_small: Get it on
   how_link: How it works
   checks: [No ads, No account, Your log stays on your phone]
   phone_alt: "Miska: checking a meal from a photo"
@@ -126,10 +126,8 @@ en:
     - [lock, Your data stays with you, "No sign-up. Your meals, weight and profile stay on your phone."]
   calm_alt: "Miska in light and dark mode"
   both_looks: Light and dark mode
-  cta_h2: Miska is coming soon
-  cta_text: Send us an email and we'll get back to you when Miska is on Google Play.
-  cta_button: Tell me when it's out
-  cta_subject: Miska – let me know
+  cta_h2: Miska is out
+  cta_text: Get it from Google Play. The basics are free.
   coach_eyebrow: For coaches and nutritionists
   coach_h3: Do you plan meals with clients?
   coach_text: We're working on a version where you can see what your clients eat and send them a meal plan. Get in touch and you'll hear first.
@@ -182,13 +180,14 @@ en:
 sk:
   nav_how: Ako to funguje
   nav_coaches: Pre trénerov a nutričných špecialistov
-  nav_cta: Čoskoro na Google Play
+  store_url: https://play.google.com/store/apps/details?id=cz.ramoo.miska
+  nav_cta: Stiahnuť aplikáciu
   chips_label: Sekcie stránky
-  tag: Čoskoro pre Android
+  tag: Pre Android
   h1_before: Kalórie<br>z
   h1_em: jednej fotky
   lead: Miska je počítadlo kalórií pre Android. Odfotíte obed, ona napíše, čo na tanieri vidí a koľko to asi má. Keď sa pomýli, opravíte ju.
-  play_small: Čoskoro na
+  play_small: Teraz na
   how_link: Ako to funguje
   checks: [Bez reklám, Bez účtu, Záznamy len v telefóne]
   phone_alt: "Miska: kontrola jedla z fotky"
@@ -216,10 +215,8 @@ sk:
     - [lock, Údaje zostávajú u vás, "Bez registrácie. Jedlá, váha aj profil zostávajú v telefóne."]
   calm_alt: "Miska vo svetlom a tmavom režime"
   both_looks: Svetlý aj tmavý vzhľad
-  cta_h2: Miska čoskoro vyjde
-  cta_text: Pošlite nám e-mail a ozveme sa, keď bude Miska na Google Play.
-  cta_button: "Napíšte mi, keď vyjde"
-  cta_subject: Miska – dajte mi vedieť
+  cta_h2: Miska je vonku
+  cta_text: Stiahnite si ju z Google Play. Základ je zadarmo.
   coach_eyebrow: Pre trénerov a nutričných špecialistov
   coach_h3: Pracujete s klientmi na jedálničku?
   coach_text: Pripravujeme verziu, v ktorej uvidíte, čo klienti jedia, a pošlete im plán. Napíšte nám a ozveme sa vám medzi prvými.
@@ -262,7 +259,7 @@ sk:
   faq_h2: Časté otázky
   faq:
     - [Je Miska zadarmo?, "Áno, základ je zadarmo. Rozpoznanie z fotky a zápis celého jedla hlasom si môžete vyskúšať. S Premium sa nepočítajú, platí len denný strop proti zneužitiu, ktorý nájdete v <a href=\"/sk/podmienky/\">podmienkach</a>."]
-    - [Bude Miska po slovensky?, "Áno. Prvá verzia bude po česky a po anglicky, slovenčinu pridáme v niektorej z prvých aktualizácií. Obrazovky na tejto stránke už sú z pripravovanej slovenskej verzie."]
+    - [Bude Miska po slovensky?, "Áno. Zatiaľ je po česky a po anglicky, slovenčinu pridáme v niektorej z prvých aktualizácií. Obrazovky na tejto stránke už sú z pripravovanej slovenskej verzie."]
     - [Bude Miska aj na iPhone?, "Zatiaľ je len pre Android. Verziu pre iPhone plánujeme."]
     - [Potrebujem účet?, Nie. Miska funguje bez registrácie a všetko si pamätá vo vašom telefóne.]
     - [Aké presné je to z fotky?, "Je to odhad. Miska spozná jedlo a bežnú porciu a hodnoty berie z overených databáz. Vy výsledok skontrolujete a porciu prípadne upravíte jedným ťuknutím."]
@@ -353,7 +350,7 @@ pl:
   faq_h2: Częste pytania
   faq:
     - [Czy Miska jest za darmo?, "Tak, podstawy są za darmo. Rozpoznawanie ze zdjęcia i zapisywanie całego posiłku głosem możesz wypróbować. Z Premium nie są liczone, obowiązuje tylko dzienny limit chroniący przed nadużyciami, który znajdziesz w <a href=\"/pl/warunki/\">warunkach</a>."]
-    - [Kiedy Miska będzie dostępna w Polsce?, "Najpierw wychodzi w innych krajach, po czesku i po angielsku. Polska wersja jest w przygotowaniu i to z niej pochodzą ekrany na tej stronie. Napisz do nas, a damy ci znać, gdy będzie gotowa."]
+    - [Kiedy Miska będzie dostępna w Polsce?, "W innych krajach już jest, po czesku i po angielsku. Polska wersja jest w przygotowaniu i to z niej pochodzą ekrany na tej stronie. Napisz do nas, a damy ci znać, gdy będzie gotowa."]
     - [Czy będzie wersja na iPhone'a?, "Na razie Miska jest tylko na Androida. Wersję na iPhone'a planujemy."]
     - [Czy potrzebuję konta?, Nie. Miska działa bez rejestracji i wszystko przechowuje w twoim telefonie.]
     - [Jak dokładny jest wynik ze zdjęcia?, "To szacunek. Miska rozpoznaje danie i typową porcję, a wartości bierze ze sprawdzonych baz danych. Ty sprawdzasz wynik i w razie potrzeby poprawiasz porcję jednym stuknięciem."]

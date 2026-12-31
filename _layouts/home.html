@@ -1,5 +1,7 @@
 <!DOCTYPE html>
 {%- assign t = site.data.home[page.lang] -%}
+{%- comment %} A page without store_url (its country does not have the app yet) sends the store buttons to the card at its end, with an e-mail button. {% endcomment -%}
+{%- assign store = t.store_url | default: '#soon' -%}
 <html lang="{{ page.lang }}">
 <head>
 {% include head.html %}
@@ -18,7 +20,7 @@
       <a class="wide" href="#coaches">{{ t.nav_coaches }}</a>
       <a class="privacy" href="{{ l.privacy_url }}">{{ l.privacy }}</a>
       {% include languages.html %}
-      {% include look-button.html %}      <a class="pill" href="#soon">{{ t.nav_cta }}</a>
+      {% include look-button.html %}      <a class="pill" href="{{ store }}">{{ t.nav_cta }}</a>
     </nav>
   </div>
   <nav class="chips" aria-label="{{ t.chips_label }}">
@@ -38,7 +40,7 @@
         <h1>{{ t.h1_before }} <em>{{ t.h1_em }}<svg viewBox="0 0 300 16" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M3 11C70 3 160 2 297 8" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round"/></svg></em></h1>
         <p class="lead">{{ t.lead }}</p>
         <div class="ctas">
-          <a class="play" href="#soon"><svg aria-hidden="true"><use href="#i-play"/></svg><span><small>{{ t.play_small }}</small><b>Google Play</b></span></a>
+          <a class="play" href="{{ store }}"><svg aria-hidden="true"><use href="#i-play"/></svg><span><small>{{ t.play_small }}</small><b>Google Play</b></span></a>
           <a class="more" href="#how">{{ t.how_link }} ↓</a>
         </div>
         <ul class="checks">{% for c in t.checks %}<li><svg aria-hidden="true"><use href="#i-check"/></svg>{{ c }}</li>{% endfor %}</ul>
@@ -146,7 +148,8 @@
       <h2>{{ t.cta_h2 }}</h2>
       <p>{{ t.cta_text }}</p>
       <img class="plate" src="/assets/home/{{ t.hero_photo }}-plate.webp" alt="" width="900" height="620" loading="lazy">
-      <a class="mail" href="mailto:support@ramoo.cz?subject={{ t.cta_subject | uri_escape }}"><svg aria-hidden="true"><use href="#i-mail"/></svg>{{ t.cta_button }}</a>
+      {% if t.store_url %}<a class="play" href="{{ store }}"><svg aria-hidden="true"><use href="#i-play"/></svg><span><small>{{ t.play_small }}</small><b>Google Play</b></span></a>
+      {% else %}<a class="mail" href="mailto:support@ramoo.cz?subject={{ t.cta_subject | uri_escape }}"><svg aria-hidden="true"><use href="#i-mail"/></svg>{{ t.cta_button }}</a>{% endif %}
     </div>
     <div class="coach" id="coaches">
       <span class="eyebrow">{{ t.coach_eyebrow }}</span>
