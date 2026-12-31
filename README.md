@@ -53,7 +53,7 @@ Shared links show a preview card (`og:` tags in `_includes/head.html`) with `ass
 
 For search engines, `_includes/head.html` also lists the language versions of each page (`hreflang`; the same list on every version, with English as the default) and describes the website and the app on the home pages (structured data, schema.org). When the app is on Google Play, the description gets the store link and the free offer.
 
-There is no Google Play link yet: the store buttons lead to the "coming soon" card, whose button opens an e-mail to support@ramoo.cz. When the app is on Google Play, they get the store link and the official badge.
+The app is on Google Play since the end of December 2026, and the store buttons lead there (`store_url` in `_data/home.yml`). The Polish page has no `store_url`, because the app is not released in Poland yet: its buttons lead to the "coming soon" card, whose button opens an e-mail to support@ramoo.cz. When Poland is released, the page gets `store_url` and texts like the other languages.
 
 ## Where the policy text comes from
 

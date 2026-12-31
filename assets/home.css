@@ -124,6 +124,7 @@
 .duo { display: grid; grid-template-columns: 1.4fr 1fr; gap: 24px; margin: 110px 0 60px; }
 .soon { background: var(--sunny); border-radius: 36px; padding: 56px 300px 56px 56px; position: relative; overflow: hidden; scroll-margin-top: 20px; }
 .home .soon h2 { font-size: 42px; margin: 0 0 12px; line-height: 1.1; max-width: 11em; color: #1f2a1a; }
+.soon .play { background: #0d4526; color: #fff; }
 .soon p { color: #433f26; font-size: 19px; margin-bottom: 28px; max-width: 19em; line-height: 1.5; }
 .mail { display: inline-flex; align-items: center; gap: 8px; background: #0d4526; color: #fff; text-decoration: none; font-weight: 600; font-size: 16px; line-height: 1.25; white-space: nowrap; border-radius: 999px; padding: 15px 18px 15px 14px; }
 .mail svg { width: 24px; height: 24px; flex: none; }
