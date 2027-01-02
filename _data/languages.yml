@@ -8,6 +8,13 @@
   privacy_url: /cs/soukromi/
   menu: Jazyk
   dark: Tmavý vzhled
+- code: de
+  name: Deutsch
+  locale: de_DE
+  privacy: Datenschutz
+  privacy_url: /de/datenschutz/
+  menu: Sprache
+  dark: Dunkles Design
 - code: en
   name: English
   locale: en_US

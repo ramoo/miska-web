@@ -7,6 +7,7 @@ permalink: /cs/podminky/
 alternate: /terms/
 alternate_sk: /sk/podmienky/
 alternate_pl: /pl/warunki/
+alternate_de: /de/nutzungsbedingungen/
 ---
 
 # Podmínky užívání

@@ -7,6 +7,7 @@ permalink: /product-packs/
 alternate: /cs/balicky-vyrobku/
 alternate_sk: /sk/balicky-vyrobkov/
 alternate_pl: /pl/pakiety-produktow/
+alternate_de: /de/produktpakete/
 ---
 
 # Product packs
