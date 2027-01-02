@@ -34,6 +34,8 @@ for (const [path, name, views] of PAGES) {
       if (!existsSync(file)) return route.fulfill({ status: 404, body: 'Not found' });
       return route.fulfill({ body: readFileSync(file), contentType: TYPES[extname(file)] ?? 'application/octet-stream' });
     });
+    // The pictures must not count as visits (_includes/analytics.html).
+    await page.route('https://static.cloudflareinsights.com/**', (route) => route.abort());
     const response = await page.goto(`http://site.test${path}`);
     if (!response || response.status() !== 200) {
       console.log(`${path}: missing`);

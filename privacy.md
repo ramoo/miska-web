@@ -11,7 +11,7 @@ alternate_pl: /pl/prywatnosc/
 
 # Privacy policy
 
-<p class="meta">Miska · Last updated: 28 December 2026</p>
+<p class="meta">Miska · Last updated: 2 January 2027</p>
 
 Miska is an app for keeping track of what you eat. This policy says what data the app handles, where the data goes and what rights you have. In short: your meals, weight and profile stay on your phone. Only the things needed for a feature leave the phone: a meal photo you want analysed, the text of a meal you say aloud, a scanned barcode, a problem report you send, and technical crash reports and anonymous usage counts, which you can turn off. We show no ads and we do not sell data.
 
@@ -92,7 +92,11 @@ So we can see where people stop using the app, it counts a few steps of its own 
 
 ### This website
 
-This website (miska.ramoo.cz) uses no cookies, no analytics and no fonts or scripts from other sites. It is hosted on **GitHub Pages** (GitHub Inc., USA), which, like any web server, processes your IP address to deliver the pages and keep the service secure.
+This website (miska.ramoo.cz) uses no cookies and no fonts from other sites. It is hosted on **GitHub Pages** (GitHub Inc., USA), which, like any web server, processes your IP address to deliver the pages and keep the service secure.
+
+To see how many people visit the website, we use **Cloudflare Web Analytics** (Cloudflare Inc., USA). A small script from Cloudflare sends it the address of the page, the page that brought you here, the kind of browser, system and device, and how fast the page loaded. It stores nothing in your browser and does not follow you to other sites. Like any web server, Cloudflare sees your IP address when it receives this, but does not use it to recognize you. We see only totals, such as the number of visits by page, country and kind of device. The app does not use this service.
+
+Our links to Google Play say that you came from this website and from which language version, so that Google Play can show us how many people came from here. They say nothing about you.
 
 ## Why we may process the data (legal basis)
 
@@ -101,6 +105,7 @@ This website (miska.ramoo.cz) uses no cookies, no analytics and no fonts or scri
 - Problem reports: our legitimate interest in fixing the app you report about (Art. 6(1)(f)). If what you write or show reveals health information, you send it with your **explicit consent** (Art. 9(2)(a)), given by tapping Send; you can withdraw it with Delete my data or by writing to us.
 - Crash reports, searches that find nothing and usage counts: your **consent** (Art. 6(1)(a)), given with Allow when the app asks at the end of the setup, as the rules on storing and reading information on your phone require (the ePrivacy Directive, in Czechia § 89(3) of the Electronic Communications Act). Until you allow them nothing of this is kept or sent; you can withdraw the consent any time with the three switches in Settings → Data and privacy. The stored counts are not linked to you.
 - Limits against abuse and the app check: our legitimate interest in keeping the app working and its costs under control (Art. 6(1)(f)).
+- Visits of this website: our legitimate interest in knowing whether people find it and what they read (Art. 6(1)(f)). You can object by writing to us, or block the script in your browser; the website works without it.
 
 ## How long we keep data
 
@@ -117,6 +122,7 @@ This website (miska.ramoo.cz) uses no cookies, no analytics and no fonts or scri
 - Usage counts: 24 months; they are linked to no one, so Delete my data cannot find them. The daily count of sends: 7 days.
 - Emails to support: until the matter is settled, at most 2 years.
 - Data on the phone: until you delete it, delete the app or use Delete my data.
+- Visits of this website: we can see the totals for the past six months in Cloudflare.
 
 ## Deleting your data
 
@@ -124,7 +130,7 @@ This website (miska.ramoo.cz) uses no cookies, no analytics and no fonts or scri
 
 ## Transfers outside the EU
 
-Some providers (Anthropic, RevenueCat, and the parent companies of Google, Supabase and Sentry) are based in the USA. Transfers rely on the EU–US Data Privacy Framework or the European Commission's standard contractual clauses. All of these providers process the data only on our instructions, under a data processing agreement.
+Some providers (Anthropic, RevenueCat, Cloudflare, and the parent companies of Google, Supabase and Sentry) are based in the USA. Transfers rely on the EU–US Data Privacy Framework or the European Commission's standard contractual clauses. All of these providers process the data only on our instructions, under a data processing agreement.
 
 ## Your rights
 

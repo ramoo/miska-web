@@ -11,7 +11,7 @@ alternate_pl: /pl/prywatnosc/
 
 # Zásady ochrany soukromí
 
-<p class="meta">Miska · Poslední změna: 28. 12. 2026</p>
+<p class="meta">Miska · Poslední změna: 2. 1. 2027</p>
 
 Miska je aplikace pro sledování toho, co jíte. Tyto zásady popisují, s jakými údaji aplikace pracuje, kam je posílá a jaká máte práva. Zkráceně: jídla, váha a profil zůstávají ve vašem telefonu. Ven odchází jen to, co je pro danou funkci potřeba: fotka jídla, kterou chcete analyzovat, text jídla, které řeknete nahlas, naskenovaný čárový kód, hlášení problému, které pošlete, a technická hlášení o pádech a anonymní statistiky používání, které můžete vypnout. Nezobrazujeme reklamy a údaje neprodáváme.
 
@@ -92,7 +92,11 @@ Abychom viděli, kde lidé s aplikací přestávají, počítá aplikace několi
 
 ### Tento web
 
-Tento web (miska.ramoo.cz) nepoužívá cookies, analytiku ani písma či skripty z jiných webů. Běží na **GitHub Pages** (GitHub Inc., USA), které jako každý webový server zpracovává vaši IP adresu, aby stránky doručilo a udrželo službu bezpečnou.
+Tento web (miska.ramoo.cz) nepoužívá cookies ani písma z jiných webů. Běží na **GitHub Pages** (GitHub Inc., USA), které jako každý webový server zpracovává vaši IP adresu, aby stránky doručilo a udrželo službu bezpečnou.
+
+Abychom věděli, kolik lidí web navštíví, používáme **Cloudflare Web Analytics** (Cloudflare Inc., USA). Krátký skript od Cloudflare mu pošle adresu stránky, stránku, ze které jste přišli, druh prohlížeče, systému a zařízení a to, jak rychle se stránka načetla. Do vašeho prohlížeče nic neukládá a na jiných webech vás nesleduje. Jako každý webový server přitom Cloudflare vidí vaši IP adresu, ale nepoužívá ji k tomu, aby vás poznal. My vidíme jen souhrny, například počet návštěv podle stránky, země a druhu zařízení. Aplikace tuto službu nepoužívá.
+
+Naše odkazy do Google Play říkají, že jste přišli z tohoto webu a z které jazykové verze, aby nám Google Play mohl ukázat, kolik lidí odsud přišlo. O vás neříkají nic.
 
 ## Proč smíme údaje zpracovávat (právní základ)
 
@@ -101,6 +105,7 @@ Tento web (miska.ramoo.cz) nepoužívá cookies, analytiku ani písma či skript
 - Hlášení problému: náš oprávněný zájem na opravě aplikace, o které píšete (čl. 6 odst. 1 písm. f)). Pokud to, co napíšete nebo ukážete, vypovídá o zdraví, posíláte to s **výslovným souhlasem** (čl. 9 odst. 2 písm. a)), který dáte klepnutím na Odeslat; odvolat ho můžete přes Smazat moje data nebo tím, že nám napíšete.
 - Hlášení o pádech, hledání, které nic nenajde, a statistiky používání: váš **souhlas** (čl. 6 odst. 1 písm. a)), který dáte tlačítkem Povolit, když se aplikace na konci nastavení zeptá, jak to vyžadují pravidla pro ukládání a čtení informací v telefonu (směrnice ePrivacy, v Česku § 89 odst. 3 zákona o elektronických komunikacích). Dokud je nepovolíte, nic z toho se neukládá ani neposílá; souhlas můžete kdykoli odvolat třemi přepínači v Nastavení → Data a soukromí. Uložené počty nejsou spojené s vámi.
 - Limity proti zneužití a ověření aplikace: náš oprávněný zájem na tom, aby aplikace fungovala a její náklady zůstaly pod kontrolou (čl. 6 odst. 1 písm. f)).
+- Návštěvy tohoto webu: náš oprávněný zájem vědět, jestli ho lidé najdou a co na něm čtou (čl. 6 odst. 1 písm. f)). Námitku můžete vznést tím, že nám napíšete, nebo skript zablokujte v prohlížeči; web funguje i bez něj.
 
 ## Jak dlouho údaje uchováváme
 
@@ -117,6 +122,7 @@ Tento web (miska.ramoo.cz) nepoužívá cookies, analytiku ani písma či skript
 - Statistiky používání: 24 měsíců; nejsou spojené s nikým, takže je Smazat moje data nemůže najít. Denní počet odeslání: 7 dní.
 - E-maily podpoře: do vyřízení, nejvýš 2 roky.
 - Data v telefonu: dokud je nesmažete, neodinstalujete aplikaci nebo nepoužijete Smazat moje data.
+- Návštěvy tohoto webu: souhrny vidíme v Cloudflare šest měsíců zpět.
 
 ## Smazání údajů
 
@@ -124,7 +130,7 @@ Tento web (miska.ramoo.cz) nepoužívá cookies, analytiku ani písma či skript
 
 ## Předávání mimo EU
 
-Někteří poskytovatelé (Anthropic, RevenueCat a mateřské společnosti Googlu, Supabase a Sentry) sídlí v USA. Předání se opírá o rámec EU–USA pro ochranu osobních údajů (Data Privacy Framework) nebo o standardní smluvní doložky Evropské komise. Všichni tito poskytovatelé zpracovávají údaje jen podle našich pokynů, na základě smlouvy o zpracování.
+Někteří poskytovatelé (Anthropic, RevenueCat, Cloudflare a mateřské společnosti Googlu, Supabase a Sentry) sídlí v USA. Předání se opírá o rámec EU–USA pro ochranu osobních údajů (Data Privacy Framework) nebo o standardní smluvní doložky Evropské komise. Všichni tito poskytovatelé zpracovávají údaje jen podle našich pokynů, na základě smlouvy o zpracování.
 
 ## Vaše práva
 

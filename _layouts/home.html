@@ -1,7 +1,9 @@
 <!DOCTYPE html>
 {%- assign t = site.data.home[page.lang] -%}
 {%- comment %} A page without store_url (its country does not have the app yet) sends the store buttons to the card at its end, with an e-mail button. {% endcomment -%}
-{%- assign store = t.store_url | default: '#soon' -%}
+{%- comment %} The store link says it comes from this website and from which language version; Play Console counts it under User acquisition. {% endcomment -%}
+{%- assign store = '#soon' -%}
+{%- if t.store_url %}{% assign store = t.store_url | append: '&amp;referrer=utm_source%3Dmiska-web%26utm_medium%3Dwebsite%26utm_campaign%3Dhome-' | append: page.lang %}{% endif -%}
 <html lang="{{ page.lang }}">
 <head>
 {% include head.html %}
@@ -200,5 +202,6 @@
   update();
 })();
 </script>
+{% include analytics.html %}
 </body>
 </html>
