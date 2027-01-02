@@ -10,7 +10,7 @@ alternate_cs: /cs/soukromi/
 
 # Polityka prywatności
 
-<p class="meta">Miska · Ostatnia zmiana: 28.12.2026</p>
+<p class="meta">Miska · Ostatnia zmiana: 2.01.2027</p>
 
 Miska to aplikacja do śledzenia tego, co jesz. Ta polityka opisuje, z jakimi danymi pracuje aplikacja, dokąd je wysyła i jakie masz prawa. W skrócie: twoje posiłki, waga i profil zostają w twoim telefonie. Na zewnątrz trafia tylko to, czego potrzebuje dana funkcja: zdjęcie posiłku, które chcesz przeanalizować, tekst posiłku, który mówisz na głos, zeskanowany kod kreskowy, zgłoszenie problemu, które wysyłasz, oraz techniczne raporty o błędach i anonimowe statystyki użycia, które możesz wyłączyć. Nie wyświetlamy reklam i nie sprzedajemy danych.
 
@@ -91,7 +91,11 @@ Abyśmy widzieli, gdzie ludzie przestają korzystać z aplikacji, liczy ona kilk
 
 ### Ta strona internetowa
 
-Ta strona (miska.ramoo.cz) nie używa plików cookie, analityki ani czcionek czy skryptów z innych stron. Działa na **GitHub Pages** (GitHub Inc., USA), które jak każdy serwer internetowy przetwarza twój adres IP, by dostarczyć strony i utrzymać bezpieczeństwo usługi.
+Ta strona (miska.ramoo.cz) nie używa plików cookie ani czcionek z innych stron. Działa na **GitHub Pages** (GitHub Inc., USA), które jak każdy serwer internetowy przetwarza twój adres IP, by dostarczyć strony i utrzymać bezpieczeństwo usługi.
+
+Aby wiedzieć, ile osób odwiedza stronę, używamy **Cloudflare Web Analytics** (Cloudflare Inc., USA). Mały skrypt Cloudflare wysyła do tej usługi adres strony, stronę, z której do nas trafiasz, rodzaj przeglądarki, systemu i urządzenia oraz to, jak szybko strona się wczytała. Nie zapisuje niczego w twojej przeglądarce i nie śledzi cię na innych stronach. Jak każdy serwer internetowy Cloudflare widzi przy tym twój adres IP, ale nie używa go, by cię rozpoznać. My widzimy tylko sumy, na przykład liczbę odwiedzin według strony, kraju i rodzaju urządzenia. Aplikacja nie używa tej usługi.
+
+Nasze linki do Google Play mówią, że trafiasz tam z tej strony i z której wersji językowej, by Google Play mogło nam pokazać, ile osób stąd przyszło. Nie mówią nic o tobie.
 
 ## Dlaczego możemy przetwarzać dane (podstawa prawna)
 
@@ -100,6 +104,7 @@ Ta strona (miska.ramoo.cz) nie używa plików cookie, analityki ani czcionek czy
 - Zgłoszenia problemów: nasz prawnie uzasadniony interes w naprawie aplikacji, o której piszesz (art. 6 ust. 1 lit. f). Jeśli to, co piszesz lub pokazujesz, ujawnia informacje o zdrowiu, wysyłasz to za **wyraźną zgodą** (art. 9 ust. 2 lit. a), wyrażoną stuknięciem Wyślij; możesz ją wycofać przez Usuń moje dane albo pisząc do nas.
 - Raporty o błędach, wyszukiwania, które nic nie znajdują, i statystyki użycia: twoja **zgoda** (art. 6 ust. 1 lit. a), wyrażona przyciskiem Zezwól, gdy aplikacja zapyta na końcu konfiguracji, jak wymagają tego zasady przechowywania i odczytywania informacji w telefonie (dyrektywa ePrivacy). Dopóki na to nie zezwolisz, nic z tego nie jest zapisywane ani wysyłane; zgodę możesz w każdej chwili wycofać trzema przełącznikami w Ustawieniach → Dane i prywatność. Zapisane liczby nie są powiązane z tobą.
 - Limity przeciw nadużyciom i weryfikacja aplikacji: nasz prawnie uzasadniony interes w tym, by aplikacja działała, a jej koszty były pod kontrolą (art. 6 ust. 1 lit. f).
+- Odwiedziny tej strony: nasz prawnie uzasadniony interes w tym, by wiedzieć, czy ludzie ją znajdują i co na niej czytają (art. 6 ust. 1 lit. f). Możesz wnieść sprzeciw, pisząc do nas, albo zablokować skrypt w przeglądarce; strona działa też bez niego.
 
 ## Jak długo przechowujemy dane
 
@@ -116,6 +121,7 @@ Ta strona (miska.ramoo.cz) nie używa plików cookie, analityki ani czcionek czy
 - Statystyki użycia: 24 miesiące; nie są powiązane z nikim, więc Usuń moje dane nie może ich znaleźć. Dzienna liczba wysyłek: 7 dni.
 - E-maile do wsparcia: do załatwienia sprawy, najwyżej 2 lata.
 - Dane w telefonie: dopóki ich nie usuniesz, nie odinstalujesz aplikacji albo nie użyjesz Usuń moje dane.
+- Odwiedziny tej strony: sumy widzimy w Cloudflare za ostatnie sześć miesięcy.
 
 ## Usuwanie danych
 
@@ -123,7 +129,7 @@ Ta strona (miska.ramoo.cz) nie używa plików cookie, analityki ani czcionek czy
 
 ## Przekazywanie poza UE
 
-Niektórzy dostawcy (Anthropic, RevenueCat oraz spółki matki Google, Supabase i Sentry) mają siedzibę w USA. Przekazywanie opiera się na ramach ochrony danych UE–USA (Data Privacy Framework) albo na standardowych klauzulach umownych Komisji Europejskiej. Wszyscy ci dostawcy przetwarzają dane tylko według naszych poleceń, na podstawie umowy powierzenia przetwarzania.
+Niektórzy dostawcy (Anthropic, RevenueCat, Cloudflare oraz spółki matki Google, Supabase i Sentry) mają siedzibę w USA. Przekazywanie opiera się na ramach ochrony danych UE–USA (Data Privacy Framework) albo na standardowych klauzulach umownych Komisji Europejskiej. Wszyscy ci dostawcy przetwarzają dane tylko według naszych poleceń, na podstawie umowy powierzenia przetwarzania.
 
 ## Twoje prawa
 

@@ -1,0 +1,4 @@
+{%- comment %} Counts visits with Cloudflare Web Analytics: no cookies, nothing kept in the browser. The site token is public, not a secret; an empty one in _config.yml turns the counting off. What it sends is described in the privacy policy, section "This website". {% endcomment -%}
+{%- if site.cloudflare_token and site.cloudflare_token != '' %}
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "{{ site.cloudflare_token }}"}'></script>
+{%- endif %}
