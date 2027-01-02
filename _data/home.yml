@@ -23,7 +23,7 @@ cs:
   steps:
     - [Vyfoťte, "Jedna fotka talíře, i z galerie. Nebo jídlo řekněte nahlas či naskenujte kód.", add, "Přidat jídlo: fotka, hlas nebo čárový kód"]
     - [Zkontrolujte, "Miska navrhne jídla a porce. Jedním klepnutím je upravíte, třeba i to, jak mastné jídlo bylo.", review, "Kontrola jídla z fotky"]
-    - ["Sledujte, co zbývá", "Denní cíl, bílkoviny, tuky a sacharidy na jednom místě.", home, "Přehled dne"]
+    - ["Sledujte, co zbývá", "Denní cíl, bílkoviny, tuky, sacharidy i vláknina na jednom místě.", home, "Přehled dne"]
   food_h2: Ví, co je svíčková
   food_text: V Misce jsou stovky českých jídel, spočítaných podle receptů na obvyklou porci. Gramy si upravíte podle svého talíře. Najdete tu i jídla z oblíbených fast foodů a kaváren.
   hero_photo: svickova
@@ -112,7 +112,7 @@ en:
   steps:
     - [Snap, "One photo of your plate, or one from your gallery. Or say the meal aloud or scan a barcode.", add, "Add meal: photo, voice or barcode"]
     - [Check, "Miska suggests the dishes and portions. Change them with a tap, even how greasy the food was.", review, "Checking a meal from a photo"]
-    - ["See what's left", "Your daily target, protein, fat and carbohydrates in one place.", home, "The day at a glance"]
+    - ["See what's left", "Your daily target, protein, fat, carbohydrates and fiber in one place.", home, "The day at a glance"]
   food_h2: It knows whole dishes
   food_text: You don't have to enter a curry as rice, chicken and oil. Miska has the dish, worked out from a recipe for a usual portion. You set the grams to match your own plate. Burgers, wraps and coffees are there too.
   hero_photo: bolognese
@@ -201,7 +201,7 @@ sk:
   steps:
     - [Odfoťte, "Jedna fotka taniera, aj z galérie. Alebo jedlo povedzte nahlas či naskenujte kód.", add, "Pridať jedlo: fotka, hlas alebo čiarový kód"]
     - [Skontrolujte, "Miska navrhne jedlá a porcie. Jedným ťuknutím ich upravíte, napríklad aj to, aké mastné jedlo bolo.", review, "Kontrola jedla z fotky"]
-    - ["Sledujte, čo zostáva", "Denný cieľ, bielkoviny, tuky a sacharidy na jednom mieste.", home, "Prehľad dňa"]
+    - ["Sledujte, čo zostáva", "Denný cieľ, bielkoviny, tuky, sacharidy aj vláknina na jednom mieste.", home, "Prehľad dňa"]
   food_h2: Vie, čo sú bryndzové halušky
   food_text: Miska pozná slovenské aj české jedlá, spočítané podľa receptov na obvyklú porciu. Gramy si upravíte podľa svojho taniera. Nájdete tu aj hamburgery, wrapy a kávy.
   hero_photo: halusky
@@ -290,7 +290,7 @@ pl:
   steps:
     - [Zrób zdjęcie, "Jedno zdjęcie talerza, także z galerii. Możesz też powiedzieć na głos, co jesz, albo zeskanować kod.", add, "Dodawanie posiłku: zdjęcie, głos lub kod kreskowy"]
     - [Sprawdź, "Miska zaproponuje dania i porcje. Zmienisz je jednym stuknięciem, także to, jak tłuste było danie.", review, "Sprawdzanie posiłku ze zdjęcia"]
-    - ["Zobacz, ile zostało", "Dzienny cel, białko, tłuszcze i węglowodany w jednym miejscu.", home, "Podsumowanie dnia"]
+    - ["Zobacz, ile zostało", "Dzienny cel, białko, tłuszcze, węglowodany i błonnik w jednym miejscu.", home, "Podsumowanie dnia"]
   food_h2: Zna pierogi, bigos i żurek
   food_text: Miska rozpoznaje całe dania, od gołąbków po spaghetti i sushi, policzone według przepisów na zwykłą porcję. Gramy dopasujesz do swojego talerza. Znajdziesz tu też burgery, wrapy i kawy.
   hero_photo: pierogi
