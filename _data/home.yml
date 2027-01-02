@@ -112,7 +112,7 @@ de:
   steps:
     - [Fotografieren, "Ein Foto vom Teller, auch aus der Galerie. Oder du sagst, was du isst, oder scannst einen Barcode.", add, "Essen hinzufügen: Foto, Sprache oder Barcode"]
     - [Prüfen, "Miska schlägt Gerichte und Portionen vor. Du änderst sie mit einem Tippen, auch wie fettig das Essen war.", review, "Eine Mahlzeit aus einem Foto prüfen"]
-    - ["Sehen, was übrig ist", "Dein Tagesziel, Eiweiß, Fett und Kohlenhydrate an einem Ort.", home, "Der Tag auf einen Blick"]
+    - ["Sehen, was übrig ist", "Dein Tagesziel, Eiweiß, Fett, Kohlenhydrate und Ballaststoffe an einem Ort.", home, "Der Tag auf einen Blick"]
   food_h2: Kennt Schnitzel, Gulasch und Käsespätzle
   food_text: Miska kennt ganze Gerichte aus Deutschland und Österreich, von Maultaschen bis Kaiserschmarrn, berechnet nach Rezepten für eine übliche Portion. Die Gramm passt du an deinen Teller an. Burger, Wraps und Kaffee findest du auch.
   hero_photo: bolognese

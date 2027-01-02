@@ -91,7 +91,11 @@ Damit wir sehen, an welcher Stelle Menschen die App nicht weiter nutzen, zählt 
 
 ### Diese Website
 
-Diese Website (miska.ramoo.cz) verwendet keine Cookies, keine Analysedienste und keine Schriften oder Skripte von anderen Websites. Sie läuft auf **GitHub Pages** (GitHub Inc., USA), das wie jeder Webserver deine IP-Adresse verarbeitet, um die Seiten auszuliefern und den Dienst sicher zu halten.
+Diese Website (miska.ramoo.cz) verwendet keine Cookies und keine Schriften von anderen Websites. Sie läuft auf **GitHub Pages** (GitHub Inc., USA), das wie jeder Webserver deine IP-Adresse verarbeitet, um die Seiten auszuliefern und den Dienst sicher zu halten.
+
+Damit wir wissen, wie viele Menschen die Website besuchen, nutzen wir **Cloudflare Web Analytics** (Cloudflare Inc., USA). Ein kleines Skript von Cloudflare sendet die Adresse der Seite, die Seite, von der du kommst, die Art des Browsers, des Systems und des Geräts und wie schnell die Seite geladen wurde. Es speichert nichts in deinem Browser und folgt dir nicht auf andere Websites. Wie jeder Webserver sieht Cloudflare dabei deine IP-Adresse, nutzt sie aber nicht, um dich wiederzuerkennen. Wir sehen nur Summen, zum Beispiel die Zahl der Besuche nach Seite, Land und Art des Geräts. Die App nutzt diesen Dienst nicht.
+
+Unsere Links zu Google Play sagen, dass du von dieser Website kommst und aus welcher Sprachversion, damit Google Play uns zeigen kann, wie viele Menschen von hier kamen. Über dich sagen sie nichts.
 
 ## Warum wir die Daten verarbeiten dürfen (Rechtsgrundlage)
 
@@ -100,6 +104,7 @@ Diese Website (miska.ramoo.cz) verwendet keine Cookies, keine Analysedienste und
 - Problemmeldungen: unser berechtigtes Interesse, die App zu verbessern, zu der du uns schreibst (Art. 6 Abs. 1 Buchst. f). Wenn das, was du schreibst oder zeigst, Angaben über die Gesundheit verrät, sendest du es mit deiner **ausdrücklichen Einwilligung** (Art. 9 Abs. 2 Buchst. a), die du mit dem Tippen auf „Senden“ gibst; du kannst sie mit „Meine Daten löschen“ oder mit einer Nachricht an uns widerrufen.
 - Absturzberichte, Suchen, die nichts finden, und Nutzungszahlen: deine **Einwilligung** (Art. 6 Abs. 1 Buchst. a), die du mit „Erlauben“ gibst, wenn die App am Ende der Einrichtung fragt, wie es die Regeln zum Speichern und Auslesen von Informationen auf deinem Handy verlangen (ePrivacy-Richtlinie, in Deutschland § 25 TDDDG, in Österreich § 165 Abs. 3 TKG 2021). Bevor du sie erlaubst, wird nichts davon gespeichert oder gesendet; du kannst die Einwilligung jederzeit mit den drei Schaltern unter Einstellungen → Daten und Datenschutz widerrufen. Die gespeicherten Zahlen sind nicht mit dir verknüpft.
 - Limits gegen Missbrauch und die Prüfung der App: unser berechtigtes Interesse, dass die App funktioniert und ihre Kosten im Rahmen bleiben (Art. 6 Abs. 1 Buchst. f).
+- Besuche dieser Website: unser berechtigtes Interesse zu wissen, ob Menschen sie finden und was sie lesen (Art. 6 Abs. 1 Buchst. f). Du kannst widersprechen, indem du uns schreibst, oder das Skript in deinem Browser blockieren; die Website funktioniert auch ohne.
 
 ## Wie lange wir Daten behalten
 
@@ -116,6 +121,7 @@ Diese Website (miska.ramoo.cz) verwendet keine Cookies, keine Analysedienste und
 - Nutzungszahlen: 24 Monate; sie sind mit niemandem verknüpft, „Meine Daten löschen“ kann sie also nicht finden. Die Tageszahl der Sendungen: 7 Tage.
 - E-Mails an den Support: bis die Sache erledigt ist, höchstens 2 Jahre.
 - Daten auf dem Handy: bis du sie löschst, die App löschst oder „Meine Daten löschen“ nutzt.
+- Besuche dieser Website: Wir sehen die Summen der letzten sechs Monate bei Cloudflare.
 
 ## Deine Daten löschen
 
@@ -123,7 +129,7 @@ Diese Website (miska.ramoo.cz) verwendet keine Cookies, keine Analysedienste und
 
 ## Übermittlung außerhalb der EU
 
-Einige Anbieter (Anthropic, RevenueCat und die Mutterunternehmen von Google, Supabase und Sentry) haben ihren Sitz in den USA. Die Übermittlung stützt sich auf den EU-US-Datenschutzrahmen (Data Privacy Framework) oder auf die Standardvertragsklauseln der Europäischen Kommission. Alle diese Anbieter verarbeiten die Daten nur nach unseren Weisungen, auf Grundlage eines Vertrags zur Auftragsverarbeitung.
+Einige Anbieter (Anthropic, RevenueCat, Cloudflare und die Mutterunternehmen von Google, Supabase und Sentry) haben ihren Sitz in den USA. Die Übermittlung stützt sich auf den EU-US-Datenschutzrahmen (Data Privacy Framework) oder auf die Standardvertragsklauseln der Europäischen Kommission. Alle diese Anbieter verarbeiten die Daten nur nach unseren Weisungen, auf Grundlage eines Vertrags zur Auftragsverarbeitung.
 
 ## Deine Rechte
 
