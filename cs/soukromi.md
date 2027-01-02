@@ -7,6 +7,7 @@ permalink: /cs/soukromi/
 alternate: /privacy/
 alternate_sk: /sk/sukromie/
 alternate_pl: /pl/prywatnosc/
+alternate_de: /de/datenschutz/
 ---
 
 # Zásady ochrany soukromí

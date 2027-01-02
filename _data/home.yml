@@ -88,6 +88,96 @@ cs:
     - [Funguje bez internetu?, "Vyhledávání a ruční zápis ano, a čárové kódy u výrobků, které už Miska v telefonu má. Rozpoznání fotky nebo vysloveného jídla a dohledání ostatních kódů potřebují připojení."]
     - [Je to lékařská aplikace?, "Ne. Miska dává odhady, které pomáhají jíst s větším rozmyslem. Máte-li zdravotní potíže, poraďte se o stravě s lékařem nebo nutričním terapeutem."]
 
+de:
+  nav_how: So funktioniert’s
+  nav_coaches: Für Coaches und Ernährungsberatung
+  store_url: https://play.google.com/store/apps/details?id=cz.ramoo.miska
+  nav_cta: App laden
+  chips_label: Abschnitte der Seite
+  tag: Für Android
+  h1_before: Kalorien<br>aus einem
+  h1_em: Foto
+  lead: Miska ist ein Kalorienzähler für Android. Du fotografierst dein Mittagessen, und Miska schreibt auf, was auf dem Teller liegt und wie viel das ungefähr ist. Liegt sie daneben, korrigierst du es.
+  play_small: Jetzt bei
+  how_link: So funktioniert’s
+  checks: [Ohne Werbung, Ohne Konto, Einträge nur auf deinem Handy]
+  phone_alt: "Miska: eine Mahlzeit aus einem Foto prüfen"
+  trust:
+    - [cam, Per Foto, "oder per Sprache und Barcode"]
+    - [bowl, Ganze Gerichte, mit geprüften Werten]
+    - [leaf, Ganz in Ruhe, ohne Alarm und schlechtes Gewissen]
+    - [scale, Dein eigenes Ziel, "abnehmen, halten oder zunehmen"]
+  how_h2: So funktioniert’s
+  how_lead: Du musst dein Essen weder wiegen noch in einer Liste suchen.
+  steps:
+    - [Fotografieren, "Ein Foto vom Teller, auch aus der Galerie. Oder du sagst, was du isst, oder scannst einen Barcode.", add, "Essen hinzufügen: Foto, Sprache oder Barcode"]
+    - [Prüfen, "Miska schlägt Gerichte und Portionen vor. Du änderst sie mit einem Tippen, auch wie fettig das Essen war.", review, "Eine Mahlzeit aus einem Foto prüfen"]
+    - ["Sehen, was übrig ist", "Dein Tagesziel, Eiweiß, Fett und Kohlenhydrate an einem Ort.", home, "Der Tag auf einen Blick"]
+  food_h2: Kennt Schnitzel, Gulasch und Käsespätzle
+  food_text: Miska kennt ganze Gerichte aus Deutschland und Österreich, von Maultaschen bis Kaiserschmarrn, berechnet nach Rezepten für eine übliche Portion. Die Gramm passt du an deinen Teller an. Burger, Wraps und Kaffee findest du auch.
+  hero_photo: bolognese
+  dish_photos: [schabowy, gulas, pizza, curry]
+  dishes: [Schnitzel mit Kartoffeln, Gulasch mit Knödeln, Pizza Margherita, Hähnchencurry mit Reis]
+  calm_h2: Wenn du mehr isst,<br>passiert nichts
+  calm_text: Miska zeigt keine roten Zahlen und hält dir keinen Nachschlag vor. Triffst du dein Ziel, lobt sie dich. Morgen zählt sie wieder von vorn.
+  calm:
+    - [leaf, Lob statt Alarm, "Es reicht, wenn du dein Ziel ungefähr triffst."]
+    - [noad, Keine Werbung, "Miska lebt von Abos und nicht von deinen Daten. Das Wichtigste ist gratis."]
+    - [lock, Deine Daten bleiben bei dir, "Ohne Anmeldung. Mahlzeiten, Gewicht und Profil bleiben auf dem Handy."]
+  calm_alt: "Miska im hellen und im dunklen Design"
+  both_looks: Helles und dunkles Design
+  cta_h2: Miska ist da
+  cta_text: Hol sie dir bei Google Play. Das Wichtigste ist gratis.
+  coach_eyebrow: Für Coaches und Ernährungsberatung
+  coach_h3: Planst du Mahlzeiten mit anderen?
+  coach_text: Wir arbeiten an einer Version, in der du siehst, was die Menschen essen, die du betreust, und ihnen einen Plan schickst. Schreib uns, dann hörst du als Erstes davon.
+  coach_link: Das interessiert mich
+  coach_subject: Miska für Coaches und Ernährungsberatung
+  more_eyebrow: Was Miska noch kann
+  more_h2: Wenn du gerade kein Foto machst
+  more:
+    - [barcode, Barcode, "Miska liest ihn auch direkt beim Fotografieren. Ein unbekanntes Produkt fügst du mit einem Foto der Nährwerttabelle hinzu."]
+    - [box, Verpackte Produkte, "Tausende Produkte aus den Läden in deinem Land findest du nach Namen, auch ohne Internet."]
+    - [spoon, Teelöffel und Scheiben, "Portionen gibst du in Teelöffeln, Scheiben oder Stück an. Ganz ohne Waage."]
+    - [mic, Per Sprache, "Sag, was du isst, zum Beispiel „2 Brötchen“."]
+    - [copy, Mit einem Tippen, "Letzte Mahlzeiten und Favoriten oder der ganze gestrige Tag."]
+    - [bolt, Schnell eintragen, Keine Zeit? Trag nur die Kalorien ein.]
+    - [chart, Verlauf, "Drei Monate, Woche für Woche, mit den Tagen im Ziel."]
+    - [calendar, Ein vergessener Tag, "Du trägst ihn später nach, bis zu sechs Tage zurück."]
+    - [scale, Gewicht und Tempo, "Du wählst, wie schnell du ab- oder zunehmen möchtest. Miska verfolgt den Trend und schlägt rechtzeitig ein neues Ziel vor."]
+    - [bell, Erinnerung am Abend, "Sanft und nur, wenn du sie einschaltest."]
+    - [backup, Sicherung, Speichere sie in einer Datei und stell sie auf einem neuen Handy wieder her.]
+    - [palette, Wie du es magst, "Helles und dunkles Design, drei Farbthemen, kcal oder kJ."]
+  price_eyebrow: Gratis und Premium
+  price_h2: Das Wichtigste ist gratis
+  price_lead: Den Preis in deiner Währung zeigt Google Play.
+  free_name: Gratis
+  free_note: für immer
+  free:
+    - Eintragen von Hand, Suche und Barcodes
+    - Nährwerttabelle per Foto
+    - Verlauf, Diagramm und Gewicht
+    - Ein Lebensmittel per Sprache („2 Brötchen“) ohne Limit
+    - 5 Fotoanalysen und 3 ganze Mahlzeiten per Sprache zum Ausprobieren
+  premium_name: Premium
+  premium_note: monatlich oder jährlich
+  premium:
+    - Fotoanalysen ohne Zählen
+    - Spracheingabe, die eine ganze Mahlzeit in einem Satz versteht
+    - Die ersten 7 Tage gratis
+    - Jederzeit bei Google Play kündbar
+  faq_eyebrow: Häufige Fragen
+  faq_h2: Häufige Fragen
+  faq:
+    - [Ist Miska gratis?, "Ja, das Wichtigste ist gratis. Die Fotoanalyse und ganze Mahlzeiten per Sprache kannst du ausprobieren. Mit Premium werden sie nicht gezählt; es gibt nur ein Tageslimit gegen Missbrauch, das in den <a href=\"/de/nutzungsbedingungen/\">Nutzungsbedingungen</a> steht."]
+    - [Gibt es Miska auf Deutsch?, "Bald. Bei Google Play gibt es die App schon auf Englisch und Tschechisch, Deutsch kommt mit einem der nächsten Updates. Die Bilder auf dieser Seite stammen schon aus der deutschen Version."]
+    - [Gibt es eine Version für das iPhone?, "Noch nicht. Miska gibt es vorerst nur für Android, eine Version für das iPhone ist geplant."]
+    - [Brauche ich ein Konto?, Nein. Miska funktioniert ohne Anmeldung und speichert alles auf deinem Handy.]
+    - [Wie genau ist das Ergebnis aus dem Foto?, "Es ist eine Schätzung. Miska erkennt das Gericht und eine übliche Portion und nimmt die Werte aus geprüften Datenbanken. Du prüfst das Ergebnis und änderst die Portion bei Bedarf mit einem Tippen."]
+    - [Was verlässt mein Handy?, "Nur, was nötig ist: das Foto oder der gesprochene Satz, ohne deinen Namen und dein Profil, und beides wird nach der Analyse gelöscht. Dazu anonyme Absturzberichte und Nutzungszahlen, nur wenn du es erlaubst, und in den Einstellungen kannst du sie jederzeit ausschalten. Mehr dazu in der <a href=\"/de/datenschutz/\">Datenschutzerklärung</a>."]
+    - [Geht es ohne Internet?, "Die Suche und das Eintragen von Hand ja, auch Barcodes von Produkten, die Miska schon auf dem Handy hat. Die Analyse eines Fotos oder einer gesprochenen Mahlzeit und die Suche nach anderen Barcodes brauchen eine Verbindung."]
+    - [Ist Miska eine medizinische App?, "Nein. Miska gibt Schätzungen, die dir helfen, bewusster zu essen. Wenn du gesundheitliche Beschwerden hast, sprich über deine Ernährung mit einer Ärztin, einem Arzt oder einer Ernährungsberatung."]
+
 en:
   nav_how: How it works
   nav_coaches: For coaches and nutritionists

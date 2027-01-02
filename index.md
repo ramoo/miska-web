@@ -6,4 +6,5 @@ description: Miska is a calm calorie and macro tracker for Android. Take a photo
 alternate: /cs/
 alternate_sk: /sk/
 alternate_pl: /pl/
+alternate_de: /de/
 ---

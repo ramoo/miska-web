@@ -7,6 +7,7 @@ permalink: /cs/provozovatel/
 alternate: /operator/
 alternate_sk: /sk/prevadzkovatel/
 alternate_pl: /pl/operator/
+alternate_de: /de/impressum/
 ---
 
 # Provozovatel
