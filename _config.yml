@@ -2,7 +2,7 @@
 title: Miska
 url: https://miska.ramoo.cz
 # Site token of Cloudflare Web Analytics (public, it is in every page); empty = visits are not counted.
-cloudflare_token: ""
+cloudflare_token: "979ec401458942cab5d1794156cfe074"
 markdown: kramdown
 kramdown:
   input: GFM
